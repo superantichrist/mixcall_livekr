@@ -1,0 +1,4126 @@
+{
+  "title": "콜 / 믹스 기본 가이드",
+  "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/htmlview#gid=1899659035",
+  "importedAt": "2026-09-09T11:15:21+00:00",
+  "sourceSha256": "795778be31462ac49420029ba3e1b5f1833333bbd407a6f9c10fc48ec6c14e1d",
+  "categories": [
+    {
+      "id": "beginner",
+      "name": "초심자 추천",
+      "sourceName": "초심자 추천 믹스",
+      "gid": "1575793090",
+      "url": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1575793090",
+      "sections": [
+        "초심자 추천용 기본 믹스 목록",
+        "추임새 계열 믹스 목록",
+        "나마콜 계열 응원법 목록"
+      ],
+      "notes": [
+        "※ 영상과 텍스트가 다를 경우 텍스트가 더 정확합니다",
+        "※ 별도 영상은 게시하지 않습니다"
+      ],
+      "resources": [
+        {
+          "label": "기본 믹스들 익히시는 데는 이 영상의 참고도 추천드립니다",
+          "url": "https://youtu.be/BrJbYR_KQmk?si=OEpaF7p0Pp11jiqd"
+        }
+      ],
+      "count": 23
+    },
+    {
+      "id": "intermediate",
+      "name": "중급",
+      "sourceName": "중급 믹스",
+      "gid": "2138940596",
+      "url": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=2138940596",
+      "sections": [
+        "초심자 탈출 중급 믹스 목록",
+        "이엣타이가 계열 변종 목록",
+        "하이세노 계열 변종 목록"
+      ],
+      "notes": [
+        "※ 영상과 텍스트가 다를 경우 텍스트가 더 정확합니다",
+        "※ 기본형과 추임새 외에는 다 변종 형태입니다",
+        "※ 추임새 기본형 외에는 다 변종 형태입니다"
+      ],
+      "count": 29
+    },
+    {
+      "id": "intro",
+      "name": "발동",
+      "sourceName": "발동 계열 믹스 목록",
+      "gid": "262232980",
+      "url": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=262232980",
+      "sections": [
+        "발동 계열 믹스 목록(기본형)",
+        "발동 계열 믹스 목록(48계)",
+        "기타 발동 계열 믹스 목록"
+      ],
+      "notes": [
+        "※ 영상과 텍스트가 다를 경우 텍스트가 더 정확합니다"
+      ],
+      "count": 20
+    },
+    {
+      "id": "advanced",
+      "name": "심화",
+      "sourceName": "심화 믹스",
+      "gid": "903881854",
+      "url": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=903881854",
+      "sections": [
+        "심화 믹스 목록",
+        "각종 언어 계열 믹스 목록"
+      ],
+      "notes": [
+        "※ 영상과 텍스트가 다를 경우 텍스트가 더 정확합니다"
+      ],
+      "count": 30
+    },
+    {
+      "id": "korean",
+      "name": "국내 생성",
+      "sourceName": "국내 생성 믹스",
+      "gid": "1899659035",
+      "url": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1899659035",
+      "sections": [
+        "국내 생성 믹스 목록"
+      ],
+      "notes": [
+        "※ 영상과 텍스트가 다를 경우 텍스트가 더 정확합니다 \n※ 국내 라이브 아이돌의 공연에서 사용된 적이 있는 경우에만 한정해 추가됩니다"
+      ],
+      "count": 16
+    },
+    {
+      "id": "dedicated",
+      "name": "전용",
+      "sourceName": "전용 믹스",
+      "gid": "1684425526",
+      "url": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1684425526",
+      "sections": [
+        "전용 믹스 목록"
+      ],
+      "notes": [
+        "※ 영상과 텍스트가 다를 경우 텍스트가 더 정확합니다 \n※ 국내 라이브 아이돌의 공연에서 사용된 적이 있는 경우에만 한정해 추가됩니다"
+      ],
+      "count": 36
+    },
+    {
+      "id": "variants2024",
+      "name": "변종·기타 ~2024",
+      "sourceName": "변종기타 믹스(~2024)",
+      "gid": "744607641",
+      "url": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=744607641",
+      "sections": [
+        "변종 / 신규 / 기타 믹스 목록"
+      ],
+      "notes": [
+        "※ 영상과 텍스트가 다를 경우 텍스트가 더 정확합니다 \n※ 국내 라이브 아이돌의 공연에서 사용된 적이 있는 경우에만 한정해 추가됩니다"
+      ],
+      "count": 25
+    },
+    {
+      "id": "variants2025",
+      "name": "변종·기타 2025",
+      "sourceName": "변종기타 믹스(2025)",
+      "gid": "417343997",
+      "url": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=417343997",
+      "sections": [
+        "변종 / 신규 / 기타 믹스 목록"
+      ],
+      "notes": [
+        "※ 영상과 텍스트가 다를 경우 텍스트가 더 정확합니다 \n※ 국내 라이브 아이돌의 공연에서 사용된 적이 있는 경우에만 한정해 추가됩니다"
+      ],
+      "count": 13
+    },
+    {
+      "id": "combos",
+      "name": "콤보",
+      "sourceName": "각종 믹스 콤보",
+      "gid": "2038710783",
+      "url": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=2038710783",
+      "sections": [
+        "각종 믹스 콤보 목록"
+      ],
+      "notes": [
+        "※ 2개 이상의 믹스를 자주 연달아 사용하는 패턴을 안내드리는 시트입니다.\n※ 국내 라이브 아이돌의 공연에서 사용된 적이 있는 경우에만 한정해 추가됩니다\t\n※ 현지 원곡 응원법 + 국내 오리곡 응원법만을 기준으로 합니다.\n※ 별도의 영상이 제공되지 않습니다."
+      ],
+      "count": 15
+    }
+  ],
+  "records": [
+    {
+      "id": "beginner-6",
+      "name": "묘혼투스케 발동",
+      "category": "beginner",
+      "section": "초심자 추천용 기본 믹스 목록",
+      "sourceNumber": 1,
+      "sourceRow": 6,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1575793090&range=B6:E6",
+      "text": "묘혼투스케! 캇센토비죠쿄! 쟈쟈! 화이보! 와이파!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "묘혼투스케 발동",
+      "resources": [
+        {
+          "label": "묘혼투스케 발동",
+          "url": "https://youtu.be/1YHmT8Tnx7E"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "beginner-7",
+      "name": "기본 믹스 발동",
+      "category": "beginner",
+      "section": "초심자 추천용 기본 믹스 목록",
+      "sourceNumber": 2,
+      "sourceRow": 7,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1575793090&range=B7:E7",
+      "text": "우랴오이! X4 👏 👏👏 👏👏 쟈-이쿠죠!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "기본 믹스 발동",
+      "resources": [
+        {
+          "label": "기본 믹스 발동",
+          "url": "https://youtu.be/PUNPmCGDrIw"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "beginner-8",
+      "name": "스탠다드 믹스",
+      "category": "beginner",
+      "section": "초심자 추천용 기본 믹스 목록",
+      "sourceNumber": 3,
+      "sourceRow": 8,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1575793090&range=B8:E8",
+      "text": "타이가! 화이야! 사이바! 파이바! 다이바! 바이바! 쟈-쟈!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "스탠다드 믹스",
+      "resources": [
+        {
+          "label": "스탠다드 믹스",
+          "url": "https://youtu.be/XrNe1JiXh3o"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "beginner-9",
+      "name": "일본어 믹스",
+      "category": "beginner",
+      "section": "초심자 추천용 기본 믹스 목록",
+      "sourceNumber": 4,
+      "sourceRow": 9,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1575793090&range=B9:E9",
+      "text": "토라! 히! 진조! 셍이! 아마! 신도! 캇-센!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "일본어 믹스",
+      "resources": [
+        {
+          "label": "일본어 믹스",
+          "url": "https://youtu.be/_w69EgyEqkg"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "beginner-10",
+      "name": "토라히 일본어 믹스",
+      "category": "beginner",
+      "section": "초심자 추천용 기본 믹스 목록",
+      "sourceNumber": 5,
+      "sourceRow": 10,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1575793090&range=B10:E10",
+      "text": "토라토라토라토라X3 토라히! 진조! 셍이! 아마! 신도! 캇센! 토비! 죠쿄!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "토라히 일본어 믹스",
+      "resources": [
+        {
+          "label": "토라히 일본어 믹스",
+          "url": "https://youtu.be/mZbw9Zp90ms"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "beginner-11",
+      "name": "아이누어 믹스 풀",
+      "category": "beginner",
+      "section": "초심자 추천용 기본 믹스 목록",
+      "sourceNumber": 6,
+      "sourceRow": 11,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1575793090&range=B11:E11",
+      "text": "챠페! 아페! 카라! 키나! 라라! 투스케! 위스페! 케시! 시스파~",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "아이누어 믹스 풀",
+      "resources": [
+        {
+          "label": "아이누어 믹스 풀",
+          "url": "https://youtu.be/KcH-CJ9_pK4"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "beginner-12",
+      "name": "혼돈 믹스",
+      "category": "beginner",
+      "section": "초심자 추천용 기본 믹스 목록",
+      "sourceNumber": 7,
+      "sourceRow": 12,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1575793090&range=B12:E12",
+      "text": "와! 와! 와! 와! 와! 와! 와루도 카오스! 쇼교! 코구레! 시구레! 카구라! 콘고산 쇼슈샤!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "혼돈 믹스",
+      "resources": [
+        {
+          "label": "혼돈 믹스",
+          "url": "https://youtu.be/gusk6VcA8bE"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "beginner-13",
+      "name": "가치코이 코죠",
+      "category": "beginner",
+      "section": "초심자 추천용 기본 믹스 목록",
+      "sourceNumber": 8,
+      "sourceRow": 13,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1575793090&range=B13:E13",
+      "text": "이이타이 코토가 아룬다요 얏빠리 ###와 카와이이요\n스키스키 다이스키 얏빠스키 얏또 미츠케타 오히메 사마\n오레가 우마레테 키타 리유 소레와 ###니 데아우 타메\n오레또 잇쇼니 진세 아유모 세카이데 이치방 아이시테루\n아. 이. 시. 테. 루~",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "가치코이 코죠",
+      "resources": [
+        {
+          "label": "가치코이 코죠",
+          "url": "https://youtu.be/gGWpOfDqNSI"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "beginner-18",
+      "name": "하이세노 추임새",
+      "category": "beginner",
+      "section": "추임새 계열 믹스 목록",
+      "sourceNumber": 1,
+      "sourceRow": 18,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1575793090&range=B18:E18",
+      "text": "아~ 후후~ 👏👏 후우후우 하이하이세노! 하이세노! 오이 오이 오이오이오이오이!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "하이세노 추임새",
+      "resources": [
+        {
+          "label": "하이세노 추임새",
+          "url": "https://youtu.be/VqwqliGcATg"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "beginner-19",
+      "name": "아이아이 추임새",
+      "category": "beginner",
+      "section": "추임새 계열 믹스 목록",
+      "sourceNumber": 2,
+      "sourceRow": 19,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1575793090&range=B19:E19",
+      "text": "아이아이아이아이 모 잇카이 아이아이아이아이 아이아이아이아이",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "아이아이 추임새",
+      "resources": [
+        {
+          "label": "아이아이 추임새",
+          "url": "https://youtu.be/v35dzuvgt6Q"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "beginner-20",
+      "name": "아이아이 늘리기(나고야 아이아이)",
+      "category": "beginner",
+      "section": "추임새 계열 믹스 목록",
+      "sourceNumber": 3,
+      "sourceRow": 20,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1575793090&range=B20:E20",
+      "text": "아이아이아이아이 X4",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "바로가기",
+      "resources": [
+        {
+          "label": "바로가기",
+          "url": "https://youtu.be/zRlLA5MEW8Q?si=c_dHTu0_dRkihTrX&t=77"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "beginner-21",
+      "name": "아이시테루 아이아이",
+      "category": "beginner",
+      "section": "추임새 계열 믹스 목록",
+      "sourceNumber": 4,
+      "sourceRow": 21,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1575793090&range=B21:E21",
+      "text": "아!  x6 아이시테루! 아이아이아이아이 아이시테루!  아이아이아이아이 아이시테루!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "아이시테루 아이아이",
+      "resources": [
+        {
+          "label": "아이시테루 아이아이",
+          "url": "https://youtu.be/ohVMEu0mRCw"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "beginner-22",
+      "name": "오잉구 추임새(PPPH)",
+      "category": "beginner",
+      "section": "추임새 계열 믹스 목록",
+      "sourceNumber": 5,
+      "sourceRow": 22,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1575793090&range=B22:E22",
+      "text": "발동 : 민나데 잇쇼니 오잉구! / 오~ 후후 X N회 or 오~ 👏👏 X N회",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "오잉구 추임새(PPPH)",
+      "resources": [
+        {
+          "label": "오잉구 추임새(PPPH)",
+          "url": "https://youtu.be/W8tqOnYLxQ8"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "beginner-28",
+      "name": "기본형",
+      "category": "beginner",
+      "section": "나마콜 계열 응원법 목록",
+      "sourceNumber": 1,
+      "sourceRow": 28,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1575793090&range=B28:E28",
+      "text": "아, 아, 아~ ###!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "beginner-29",
+      "name": "오레노 콜",
+      "category": "beginner",
+      "section": "나마콜 계열 응원법 목록",
+      "sourceNumber": 2,
+      "sourceRow": 29,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1575793090&range=B29:E29",
+      "text": "###~ ###~ 오 레 노 ###!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "beginner-30",
+      "name": "반복형",
+      "category": "beginner",
+      "section": "나마콜 계열 응원법 목록",
+      "sourceNumber": 3,
+      "sourceRow": 30,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1575793090&range=B30:E30",
+      "text": "###~! ###~! ###~! ###~! (보통 4회)",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "beginner-31",
+      "name": "러블리 콜",
+      "category": "beginner",
+      "section": "나마콜 계열 응원법 목록",
+      "sourceNumber": 4,
+      "sourceRow": 31,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1575793090&range=B31:E31",
+      "text": "L O V E 러블리 ###!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "beginner-32",
+      "name": "오마에가 이치방",
+      "category": "beginner",
+      "section": "나마콜 계열 응원법 목록",
+      "sourceNumber": 5,
+      "sourceRow": 32,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1575793090&range=B32:E32",
+      "text": "오마에가 이치방 오마에가 이치방 오 레 노 ###!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "beginner-33",
+      "name": "이야이야 콜",
+      "category": "beginner",
+      "section": "나마콜 계열 응원법 목록",
+      "sourceNumber": 6,
+      "sourceRow": 33,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1575793090&range=B33:E33",
+      "text": "이야이야이야이야 맛떼맛떼맛떼맛떼 오 레 노 ###!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "beginner-34",
+      "name": "카와이 콜",
+      "category": "beginner",
+      "section": "나마콜 계열 응원법 목록",
+      "sourceNumber": 7,
+      "sourceRow": 34,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1575793090&range=B34:E34",
+      "text": "###(가) 카와이 초 카와이!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "beginner-35",
+      "name": "오레노 반복 콜",
+      "category": "beginner",
+      "section": "나마콜 계열 응원법 목록",
+      "sourceNumber": 8,
+      "sourceRow": 35,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1575793090&range=B35:E35",
+      "text": "오레노 오레노, 오레노 오레노, 오 레 노 ###!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "beginner-36",
+      "name": "쵸제츠 카와이",
+      "category": "beginner",
+      "section": "나마콜 계열 응원법 목록",
+      "sourceNumber": 9,
+      "sourceRow": 36,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1575793090&range=B36:E36",
+      "text": "쵸제츠 카와이! ###!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "beginner-37",
+      "name": "프린세스 콜",
+      "category": "beginner",
+      "section": "나마콜 계열 응원법 목록",
+      "sourceNumber": 10,
+      "sourceRow": 37,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1575793090&range=B37:E37",
+      "text": "오 레노 프린세스! ###!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "intermediate-5",
+      "name": "스탠다드 믹스 풀",
+      "category": "intermediate",
+      "section": "초심자 탈출 중급 믹스 목록",
+      "sourceNumber": 1,
+      "sourceRow": 5,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=2138940596&range=B5:E5",
+      "text": "타이가! 화이야! 사이바! 파이바! 다이바! 바이바! 쟈-쟈! 화이보~👏와이파!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "스탠다드 믹스 풀",
+      "resources": [
+        {
+          "label": "스탠다드 믹스 풀",
+          "url": "https://youtu.be/05SNvMNL6Zg"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "intermediate-6",
+      "name": "스탠다드 배속",
+      "category": "intermediate",
+      "section": "초심자 탈출 중급 믹스 목록",
+      "sourceNumber": 2,
+      "sourceRow": 6,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=2138940596&range=B6:E6",
+      "text": "타이가화이야사이바파이바다이바바이바쟈쟈!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "스탠다드 배속",
+      "resources": [
+        {
+          "label": "스탠다드 배속",
+          "url": "https://youtu.be/YpTzy8JrjC0"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "intermediate-7",
+      "name": "일본어 믹스 풀",
+      "category": "intermediate",
+      "section": "초심자 탈출 중급 믹스 목록",
+      "sourceNumber": 3,
+      "sourceRow": 7,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=2138940596&range=B7:E7",
+      "text": "토라! 히! 진조! 셍이! 아마! 신도! 캇-센! 토비! 죠~쿄!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "일본어 믹스 풀",
+      "resources": [
+        {
+          "label": "일본어 믹스 풀",
+          "url": "https://youtu.be/bIMcHLdAbZ4"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "intermediate-8",
+      "name": "일본어 믹스 배속",
+      "category": "intermediate",
+      "section": "초심자 탈출 중급 믹스 목록",
+      "sourceNumber": 4,
+      "sourceRow": 8,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=2138940596&range=B8:E8",
+      "text": "토라히진조셍이아마신도캇센!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "일본어 믹스 배속",
+      "resources": [
+        {
+          "label": "일본어 믹스 배속",
+          "url": "https://youtu.be/1Xk1HDbH8ZQ"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "intermediate-9",
+      "name": "아이누어 믹스",
+      "category": "intermediate",
+      "section": "초심자 탈출 중급 믹스 목록",
+      "sourceNumber": 5,
+      "sourceRow": 9,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=2138940596&range=B9:E9",
+      "text": "챠페! 아페! 카라! 키나! 라라! 투스케! 묘혼투스케!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "아이누어 믹스",
+      "resources": [
+        {
+          "label": "아이누어 믹스",
+          "url": "https://youtu.be/f9L9P5pCGNA"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "intermediate-10",
+      "name": "혼돈 믹스 풀",
+      "category": "intermediate",
+      "section": "초심자 탈출 중급 믹스 목록",
+      "sourceNumber": 6,
+      "sourceRow": 10,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=2138940596&range=B10:E10",
+      "text": "와! 와! 와! 와! 와! 와! 와루도 카오스! 쇼교! 코구레! 시구레! 카구라! 콘고산 쇼슈샤! 코쿤 무죠우 세카이 콘톤!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "혼돈 믹스 풀",
+      "resources": [
+        {
+          "label": "혼돈 믹스 풀",
+          "url": "https://youtu.be/e5saimfKNT8?si=tIJtfo1rA-hLHGPO"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "intermediate-11",
+      "name": "역혼돈 믹스",
+      "category": "intermediate",
+      "section": "초심자 탈출 중급 믹스 목록",
+      "sourceNumber": 7,
+      "sourceRow": 11,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=2138940596&range=B11:E11",
+      "text": "쇼! 쇼! 쇼! 쇼! 쇼! 쇼! 쇼슈샤! 콘고산! 카구라! 시구레! 코구레! 쇼교! 와루도 카오스!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "역혼돈 믹스",
+      "resources": [
+        {
+          "label": "역혼돈 믹스",
+          "url": "https://youtu.be/9UQxQ13k6gc?si=I5oOgzlKCms5S-f1"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "intermediate-12",
+      "name": "가변산렌 믹스",
+      "category": "intermediate",
+      "section": "초심자 탈출 중급 믹스 목록",
+      "sourceNumber": 8,
+      "sourceRow": 12,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=2138940596&range=B12:E12",
+      "text": "진조 화이야 화이보 와이파 타이가 타이가 타타타타 타이가\n챠페아페 카라키나 챠페아페 카라키나 묘혼투스케! 👏 와이파!\n화이야 화이야 토라토라 카라키나 챠페아페 화마 아마아마 쟈스파\n토라타이가 토라타이가 진조 셍이 이엣타이가!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "가변산렌 믹스",
+      "resources": [
+        {
+          "label": "가변산렌 믹스",
+          "url": "https://youtu.be/_AnZXe-HjIQ"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "intermediate-13",
+      "name": "치키파 믹스",
+      "category": "intermediate",
+      "section": "초심자 탈출 중급 믹스 목록",
+      "sourceNumber": 9,
+      "sourceRow": 13,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=2138940596&range=B13:E13",
+      "text": "라이온 토라 치타! 라타라타 라토라타!\n사이 고릴라 죠! 사고죠~ 사고죠~\n에요(에요) 에요(에요) 에요(에요) 에요(에요) 캡사이신테 싯떼루?\n에요 카타데 시보칸!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "치키파 믹스",
+      "resources": [
+        {
+          "label": "치키파 믹스",
+          "url": "https://youtu.be/Kp7GZP2MNb0"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "intermediate-14",
+      "name": "아이누어 일본어 가변",
+      "category": "intermediate",
+      "section": "초심자 탈출 중급 믹스 목록",
+      "sourceNumber": 10,
+      "sourceRow": 14,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=2138940596&range=B14:E14",
+      "text": "위스페 케시 챠페챠페챠페 챠페아페카라키나 카라아페 챠페\n죠쿄토비죠쿄 토라토라토라 토라히진조셍이아마신도캇센",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "아이누어 일본어 가변",
+      "resources": [
+        {
+          "label": "아이누어 일본어 가변",
+          "url": "https://youtu.be/ld_EgHDplOw?si=c0UJQjnZjEeYg631"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "intermediate-15",
+      "name": "아이누어 일본어 가변 풀",
+      "category": "intermediate",
+      "section": "초심자 탈출 중급 믹스 목록",
+      "sourceNumber": 11,
+      "sourceRow": 15,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=2138940596&range=B15:E15",
+      "text": "위스페 케시 챠페챠페챠페 챠페아페카라키나 카라아페 챠페\n죠쿄토비죠쿄 토라토라토라 토라히진조셍이아마신도캇센\n토비, 죠~쿄~!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "intermediate-16",
+      "name": "빵 믹스",
+      "category": "intermediate",
+      "section": "초심자 탈출 중급 믹스 목록",
+      "sourceNumber": 12,
+      "sourceRow": 16,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=2138940596&range=B16:E16",
+      "text": "빵 빵 빵 빵 포켓몬 빵 프렛슈 브렛도 이토 빵\n마츠타카코 마츠타카코 야마자키 하루노 빵 마츠리",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "빵 믹스",
+      "resources": [
+        {
+          "label": "빵 믹스",
+          "url": "https://youtu.be/-4JSchleRCE"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "intermediate-17",
+      "name": "비스마르크 코죠",
+      "category": "intermediate",
+      "section": "초심자 탈출 중급 믹스 목록",
+      "sourceNumber": 13,
+      "sourceRow": 17,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=2138940596&range=B17:E17",
+      "text": "타카마루요 타카마루요 타카마루 히쿠마루 비스마르크\n시지마루 아루신도 카즈단스 니하이 오(👏)하이!\n칸 츄 하이! 우롱 하이! 나츄라루 하이! 아이 캔 플라이!(오시 점프 1회)",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "비스마르크 코죠",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "intermediate-18",
+      "name": "호그와트 믹스",
+      "category": "intermediate",
+      "section": "초심자 탈출 중급 믹스 목록",
+      "sourceNumber": 14,
+      "sourceRow": 18,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=2138940596&range=B18:E18",
+      "text": "말포이 말포이 말포이 말포이 아~ 그리핀도르!\n아시오 레다쿠토 루모스! 윙가디우무 레비오사\n아나타노와, 레디오사! 익스펙토 파토로나무\n토무 리도루 토무 리도루 보루데모돗떼 싯떼루?",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "호그와트 믹스",
+      "resources": [
+        {
+          "label": "호그와트 믹스",
+          "url": "https://youtu.be/XapBj2AzuYc"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "intermediate-19",
+      "name": "호그와트 믹스 풀",
+      "category": "intermediate",
+      "section": "초심자 탈출 중급 믹스 목록",
+      "sourceNumber": 15,
+      "sourceRow": 19,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=2138940596&range=B19:E19",
+      "text": "말포이 말포이 말포이 말포이 아~ 그리핀도르!\n아시오 레다쿠토 루모스! 윙가디우무 레비오사\n아나타노와, 레디오사! 익스펙토 파토로나무\n토무 리도루 토무 리도루 보루데모돗떼 싯떼루?\n(허마이오니 그레인져!)",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "intermediate-20",
+      "name": "카와이 콜",
+      "category": "intermediate",
+      "section": "초심자 탈출 중급 믹스 목록",
+      "sourceNumber": 16,
+      "sourceRow": 20,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=2138940596&range=B20:E20",
+      "text": "###가 카와이 초 카와이! (N회 반복 / \"가\"를 생략한 버전이 좀 더 쉽습니다)",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "카와이 콜",
+      "resources": [
+        {
+          "label": "카와이 콜",
+          "url": "https://youtu.be/5Q3L9EuLjO4"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "intermediate-21",
+      "name": "삼각함수 믹스 단축",
+      "category": "intermediate",
+      "section": "초심자 탈출 중급 믹스 목록",
+      "sourceNumber": 17,
+      "sourceRow": 21,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=2138940596&range=B21:E21",
+      "text": "오레토 오마에노 아카이 이토 오레노 오레노 ###!\n이야이야이야이야 이야이야이야이야 오. 레. 노 ###!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "intermediate-22",
+      "name": "삼각함수 믹스 풀",
+      "category": "intermediate",
+      "section": "초심자 탈출 중급 믹스 목록",
+      "sourceNumber": 18,
+      "sourceRow": 22,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=2138940596&range=B22:E22",
+      "text": "(기본 믹스 발동 후)\n오레토 오마에노 아카이 이토 오레노 오레노 ###!\n이야이야이야이야 이야이야이야이야 오. 레. 노 ###!\n사인 코사인 탄젠트! 트라이앙구루 도리마!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "삼각함수 믹스",
+      "resources": [
+        {
+          "label": "삼각함수 믹스",
+          "url": "https://youtu.be/pOY0emQOh8k"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "intermediate-23",
+      "name": "원장 믹스",
+      "category": "intermediate",
+      "section": "초심자 탈출 중급 믹스 목록",
+      "sourceNumber": 19,
+      "sourceRow": 23,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=2138940596&range=B23:E23",
+      "text": "화이보! 와이파! 화마! 쟈스파! 화이파! 쿠파! 이에스 쿠레이파!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "원장 믹스",
+      "resources": [
+        {
+          "label": "원장 믹스",
+          "url": "https://youtu.be/_AnZXe-HjIQ"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "intermediate-24",
+      "name": "에타나루 콜",
+      "category": "intermediate",
+      "section": "초심자 탈출 중급 믹스 목록",
+      "sourceNumber": 20,
+      "sourceRow": 24,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=2138940596&range=B24:E24",
+      "text": "이엣! 망게! 에타나루!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "에타나루 콜",
+      "resources": [
+        {
+          "label": "에타나루 콜",
+          "url": "https://youtu.be/Aug6_gH8hGU"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "intermediate-29",
+      "name": "이엣타이가 기본형",
+      "category": "intermediate",
+      "section": "이엣타이가 계열 변종 목록",
+      "sourceNumber": 1,
+      "sourceRow": 29,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=2138940596&range=B29:E29",
+      "text": "이엣타이가!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "intermediate-30",
+      "name": "이엣타이가 추임새",
+      "category": "intermediate",
+      "section": "이엣타이가 계열 변종 목록",
+      "sourceNumber": 2,
+      "sourceRow": 30,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=2138940596&range=B30:E30",
+      "text": "이엣타이가 화이보 와이파!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "이엣타이가 추임새",
+      "resources": [
+        {
+          "label": "이엣타이가 추임새",
+          "url": "https://youtu.be/nF6GYKvP1x0"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "intermediate-31",
+      "name": "이엣타이가 반복형",
+      "category": "intermediate",
+      "section": "이엣타이가 계열 변종 목록",
+      "sourceNumber": 3,
+      "sourceRow": 31,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=2138940596&range=B31:E31",
+      "text": "이엣타이가! 이엣타이가! 이엣타이가 화이보 와이파!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "intermediate-32",
+      "name": "이엣타이가 부정형",
+      "category": "intermediate",
+      "section": "이엣타이가 계열 변종 목록",
+      "sourceNumber": 4,
+      "sourceRow": 32,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=2138940596&range=B32:E32",
+      "text": "이엣타이가! 이엣타이가! 이야이야이야이야! 이엣타이가!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "intermediate-33",
+      "name": "이엣타이가 단축형",
+      "category": "intermediate",
+      "section": "이엣타이가 계열 변종 목록",
+      "sourceNumber": 5,
+      "sourceRow": 33,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=2138940596&range=B33:E33",
+      "text": "이엣, 이엣, 이엣타이가!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "intermediate-38",
+      "name": "하이세노 추임새",
+      "category": "intermediate",
+      "section": "하이세노 계열 변종 목록",
+      "sourceNumber": 1,
+      "sourceRow": 38,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=2138940596&range=B38:E38",
+      "text": "아~ 후후~ 👏👏 후우후우 하이하이세노! 하이세노! 오이 오이 오이오이오이오이!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "하이세노 추임새",
+      "resources": [
+        {
+          "label": "하이세노 추임새",
+          "url": "https://youtu.be/VqwqliGcATg"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "intermediate-39",
+      "name": "하이세노 발동 생략",
+      "category": "intermediate",
+      "section": "하이세노 계열 변종 목록",
+      "sourceNumber": 2,
+      "sourceRow": 39,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=2138940596&range=B39:E39",
+      "text": "(보통 박수 6회로 박자 잡음) 하이세노! 오이 오이 오이오이오이오이!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "intermediate-40",
+      "name": "하이세노 함성 추가",
+      "category": "intermediate",
+      "section": "하이세노 계열 변종 목록",
+      "sourceNumber": 3,
+      "sourceRow": 40,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=2138940596&range=B40:E40",
+      "text": "우랴오이! X4 오~이! 오이오이오이오이!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "키라키라 포지티브 참고",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "intermediate-41",
+      "name": "하이세노 완전 생략",
+      "category": "intermediate",
+      "section": "하이세노 계열 변종 목록",
+      "sourceNumber": 4,
+      "sourceRow": 41,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=2138940596&range=B41:E41",
+      "text": "오이 오이 오이오이오이오이!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "메론 소다 참고",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "intro-5",
+      "name": "묘혼투스케 발동",
+      "category": "intro",
+      "section": "발동 계열 믹스 목록(기본형)",
+      "sourceNumber": 1,
+      "sourceRow": 5,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=262232980&range=B5:E5",
+      "text": "묘혼투스케! 캇센토비죠쿄! 쟈쟈! 화이보! 와이파!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "묘혼투스케 발동",
+      "resources": [
+        {
+          "label": "묘혼투스케 발동",
+          "url": "https://youtu.be/1YHmT8Tnx7E"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "intro-6",
+      "name": "기본 믹스 발동",
+      "category": "intro",
+      "section": "발동 계열 믹스 목록(기본형)",
+      "sourceNumber": 2,
+      "sourceRow": 6,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=262232980&range=B6:E6",
+      "text": "우랴오이! X4 👏 👏👏 👏👏 쟈-(/샤-)이쿠죠!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "기본 믹스 발동",
+      "resources": [
+        {
+          "label": "기본 믹스 발동",
+          "url": "https://youtu.be/PUNPmCGDrIw"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "intro-11",
+      "name": "기본 발동",
+      "category": "intro",
+      "section": "발동 계열 믹스 목록(48계)",
+      "sourceNumber": 1,
+      "sourceRow": 11,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=262232980&range=B11:E11",
+      "text": "우랴오이! X4 아~ 욧샤 이쿠죠!",
+      "origin": "기본 믹스 발동",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "intro-12",
+      "name": "중간 발동 1",
+      "category": "intro",
+      "section": "발동 계열 믹스 목록(48계)",
+      "sourceNumber": 2,
+      "sourceRow": 12,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=262232980&range=B12:E12",
+      "text": "우랴오이! X4 아~ 모 잇쵸 이쿠죠!",
+      "origin": "기본 믹스 발동",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "intro-13",
+      "name": "중간 발동 2",
+      "category": "intro",
+      "section": "발동 계열 믹스 목록(48계)",
+      "sourceNumber": 3,
+      "sourceRow": 13,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=262232980&range=B13:E13",
+      "text": "우랴오이! X4 아~ 마다마다 이쿠죠!",
+      "origin": "기본 믹스 발동",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "intro-14",
+      "name": "마지막 발동 1",
+      "category": "intro",
+      "section": "발동 계열 믹스 목록(48계)",
+      "sourceNumber": 4,
+      "sourceRow": 14,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=262232980&range=B14:E14",
+      "text": "우랴오이! X4 아~ 라스트 이쿠죠!",
+      "origin": "기본 믹스 발동",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "intro-15",
+      "name": "마지막 발동 2",
+      "category": "intro",
+      "section": "발동 계열 믹스 목록(48계)",
+      "sourceNumber": 5,
+      "sourceRow": 15,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=262232980&range=B15:E15",
+      "text": "우랴오이! X4 아~ 사이고 이쿠죠!",
+      "origin": "기본 믹스 발동",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "intro-20",
+      "name": "괘법 르네시떼 발동",
+      "category": "intro",
+      "section": "기타 발동 계열 믹스 목록",
+      "sourceNumber": 1,
+      "sourceRow": 20,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=262232980&range=B20:E20",
+      "text": "괘법 르네시떼! 합천일류국밥! 부산! 사상! 와이파!",
+      "origin": "괘법 르네시떼 발동",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [
+        {
+          "label": "괘법 르네시떼 발동",
+          "url": "https://youtu.be/kzGU98cfJTQ"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "intro-21",
+      "name": "동구리타케시 발동",
+      "category": "intro",
+      "section": "기타 발동 계열 믹스 목록",
+      "sourceNumber": 2,
+      "sourceRow": 21,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=262232980&range=B21:E21",
+      "text": "C3PO! R2D2! DTKC! 동구리타케시!",
+      "origin": "동구리타케시 발동",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [
+        {
+          "label": "동구리타케시 발동",
+          "url": "https://youtu.be/6bvY8Muyh4w"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "intro-22",
+      "name": "타이가 발동 당겨치기",
+      "category": "intro",
+      "section": "기타 발동 계열 믹스 목록",
+      "sourceNumber": 3,
+      "sourceRow": 22,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=262232980&range=B22:E22",
+      "text": "타이 타타타이 타이가 화이야! (이후 이어서 스탠다드 풀)",
+      "origin": "바로가기",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [
+        {
+          "label": "바로가기",
+          "url": "https://youtube.com/shorts/DLSYhQFde7E?si=8nhzxDfQ5aAHY2LL"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "intro-23",
+      "name": "발동 생략 당겨치기",
+      "category": "intro",
+      "section": "기타 발동 계열 믹스 목록",
+      "sourceNumber": 4,
+      "sourceRow": 23,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=262232980&range=B23:E23",
+      "text": "(우랴오이 + 박수 침묵) 타이가 화이야! (이후 이어서 스탠다드 풀)",
+      "origin": "바로가기",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [
+        {
+          "label": "바로가기",
+          "url": "https://youtu.be/8BsBVW_h0I0?si=o17LIrpA1sWrDd0f&t=16"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "intro-24",
+      "name": "쟈 쟈 발동",
+      "category": "intro",
+      "section": "기타 발동 계열 믹스 목록",
+      "sourceNumber": 5,
+      "sourceRow": 24,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=262232980&range=B24:E24",
+      "text": "우랴오이! X4 아~ 쟈~ 쟈!",
+      "origin": "기본 믹스 발동",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [
+        {
+          "label": "기본 믹스 발동",
+          "url": "https://youtu.be/-GlpObZ-VDo?si=Ugg5lDXRij-0ziu-&t=65"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "intro-25",
+      "name": "우랴오이 단독 발동",
+      "category": "intro",
+      "section": "기타 발동 계열 믹스 목록",
+      "sourceNumber": 6,
+      "sourceRow": 25,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=262232980&range=B25:E25",
+      "text": "우랴오이! X6 쟈~ 이쿠죠!",
+      "origin": "기본 믹스 발동",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [
+        {
+          "label": "기본 믹스 발동",
+          "url": "https://youtu.be/jdtDtFkqym8?si=YxoqbmMJzhu72Cuq&t=18"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "intro-26",
+      "name": "묘혼투스케 발동 삼연",
+      "category": "intro",
+      "section": "기타 발동 계열 믹스 목록",
+      "sourceNumber": 7,
+      "sourceRow": 26,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=262232980&range=B26:E26",
+      "text": "묘혼투스케! 캇센토비죠쿄! 쟈쟈! 화이보! 와이파! 이야이야~\n묘혼투스케! 캇센토비죠쿄! 쟈쟈! 화이보! 와이파! 이야이야~\n묘혼투스케! 캇센토비죠쿄! 쟈쟈! 화이보! 와이파!",
+      "origin": "묘혼투스케 발동 삼연",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [
+        {
+          "label": "묘혼투스케 발동 삼연",
+          "url": "https://youtu.be/J0Ra0bMQYbM"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "intro-27",
+      "name": "아이코메 전용 발동",
+      "category": "intro",
+      "section": "기타 발동 계열 믹스 목록",
+      "sourceNumber": 8,
+      "sourceRow": 27,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=262232980&range=B27:E27",
+      "text": "모에모에큥! 모에모에큥! 👏 👏👏 👏👏 쟈-(/샤-)이쿠죠!",
+      "origin": "기본 믹스 발동",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "intro-28",
+      "name": "네코챤스 전용 발동",
+      "category": "intro",
+      "section": "기타 발동 계열 믹스 목록",
+      "sourceNumber": 9,
+      "sourceRow": 28,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=262232980&range=B28:E28",
+      "text": "우랴오이! X4 민나데 잇쇼니~ 냥! 냥!",
+      "origin": "기본 믹스 발동",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "intro-29",
+      "name": "하츠칸덴 전용 발동",
+      "category": "intro",
+      "section": "기타 발동 계열 믹스 목록",
+      "sourceNumber": 10,
+      "sourceRow": 29,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=262232980&range=B29:E29",
+      "text": "기묘루칼날! 가치코이 발사! 유코! 리코! 미야미!",
+      "origin": "기본 믹스 발동",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "intro-30",
+      "name": "요오소오 전용 발동",
+      "category": "intro",
+      "section": "기타 발동 계열 믹스 목록",
+      "sourceNumber": 11,
+      "sourceRow": 30,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=262232980&range=B30:E30",
+      "text": "하이세노! 치노스미레! 이로타와 슈우코! 링링! 푼! 요오소오!",
+      "origin": "묘혼투스케 발동",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "intro-31",
+      "name": "엑시던트 전용 발동",
+      "category": "intro",
+      "section": "기타 발동 계열 믹스 목록",
+      "sourceNumber": 12,
+      "sourceRow": 31,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=262232980&range=B31:E31",
+      "text": "하이세노! 토리파이탄! 마제소바쇼유! 지로! 츠케! 이에케!",
+      "origin": "묘혼투스케 발동",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "intro-32",
+      "name": "네오픽쿠 전용 발동",
+      "category": "intro",
+      "section": "기타 발동 계열 믹스 목록",
+      "sourceNumber": 13,
+      "sourceRow": 32,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=262232980&range=B32:E32",
+      "text": "원투혼벽서!  아마이토시온! 나인 히마! 레쓰고!",
+      "origin": "묘혼투스케 발동",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "advanced-5",
+      "name": "고져스 코죠",
+      "category": "advanced",
+      "section": "심화 믹스 목록",
+      "sourceNumber": 1,
+      "sourceRow": 5,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=903881854&range=B5:E5",
+      "text": "이이타이 코토가 레볼루션 얏빠리 키미와 판타스틱 원츄 원츄 얏빠스키 얏토 미츠케타 데스티니 오레가 우마레타 캄보디아 소레와 오마에토 파라구아이 오레토 잇쇼니 진세이 아라스카 세카이데 이치방 마다가스카르",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "고져스 코죠",
+      "resources": [
+        {
+          "label": "고져스 코죠",
+          "url": "https://youtu.be/b6ESUgu9sGY"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "advanced-6",
+      "name": "캡틴 츠바사",
+      "category": "advanced",
+      "section": "심화 믹스 목록",
+      "sourceNumber": 2,
+      "sourceRow": 6,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=903881854&range=B6:E6",
+      "text": "키타키타키타키타 와이테키타 타이가 타이가 타이가 숏또 토라타이 토라타이 토라타이가 진조 셍이 이엣타이가 쟈쟈 쟈쟈 바리바리보 스토스토스토스토 스토라이커 칼 하인츠 슈나이더 스카이 러브 허리케인",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "캡틴 츠바사",
+      "resources": [
+        {
+          "label": "캡틴 츠바사",
+          "url": "https://youtu.be/v_8iubiA3gw"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "advanced-7",
+      "name": "용수로 믹스(탄보 믹스)",
+      "category": "advanced",
+      "section": "심화 믹스 목록",
+      "sourceNumber": 3,
+      "sourceRow": 7,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=903881854&range=B7:E7",
+      "text": "요스이로, 콤바인, 단보노 요스가! 👏 오카시이! 노린교, 스이산교, 사카나노 요스모! 👏 오카시이!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "용수로 믹스",
+      "resources": [
+        {
+          "label": "용수로 믹스",
+          "url": "https://youtu.be/QNjoFLuF1os"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "advanced-8",
+      "name": "마다 이카나이",
+      "category": "advanced",
+      "section": "심화 믹스 목록",
+      "sourceNumber": 4,
+      "sourceRow": 8,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=903881854&range=B8:E8",
+      "text": "우랴오이! X4 아~~ 마다 이카나이! (N회 반복) 이츠 이쿠노? 이마데쇼! 👏 👏👏 👏👏 쟈~ 이쿠죠!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "마다 이카나이",
+      "resources": [
+        {
+          "label": "마다 이카나이",
+          "url": "https://youtu.be/rLHp0yytsq0"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "advanced-9",
+      "name": "가치코이 가변 코죠",
+      "category": "advanced",
+      "section": "심화 믹스 목록",
+      "sourceNumber": 5,
+      "sourceRow": 9,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=903881854&range=B9:E9",
+      "text": "이이타이 코토가 화이보 와이파 얏빠리 타이가 타타타타 타이가 스키스키 다이스키 차페아페카라나 얏토 미츠케타 👏 와이파! 오레가 우마레타 토라토라 카라키나 소레와 ###토 아마아마 쟈스파 오레토 잇쇼니 토라타이가 세카이데 이치방 이엣타이가",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "가치코이 가변 코죠",
+      "resources": [
+        {
+          "label": "가치코이 가변 코죠",
+          "url": "https://youtu.be/Jx8j3dPjsuc"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "advanced-10",
+      "name": "얼티메이트 믹스",
+      "category": "advanced",
+      "section": "심화 믹스 목록",
+      "sourceNumber": 6,
+      "sourceRow": 10,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=903881854&range=B10:E10",
+      "text": "이이타이 코토가 화이보 말포이 얏빠리 ### 그리핀 타이가 아쿠시오 챠페아페 얏빠 스키 윙가 투스케 오히메사마 화이야 오레토 레비오사 카라키나 소레와 화마 파토로나무 오레토 타이가 토무리도루 보루데모톳테 이엣타이가",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "얼티메이트 믹스",
+      "resources": [
+        {
+          "label": "얼티메이트 믹스",
+          "url": "https://youtu.be/KcgSJwkY6ek"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "advanced-11",
+      "name": "배속 삼연 믹스(Short ver)",
+      "category": "advanced",
+      "section": "심화 믹스 목록",
+      "sourceNumber": 7,
+      "sourceRow": 11,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=903881854&range=B11:E11",
+      "text": "(기본 믹스 발동 후) 타이가화이야사이바파이바다이바바이바쟈쟈!\n토라히진조셍이아마신도캇센!\n챠페! 아페! 카라! 키나! 라라! 투스케! 위스페! 케시! 시스파~",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "advanced-12",
+      "name": "배속 삼연 믹스(Full ver)",
+      "category": "advanced",
+      "section": "심화 믹스 목록",
+      "sourceNumber": 8,
+      "sourceRow": 12,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=903881854&range=B12:E12",
+      "text": "(기본 믹스 발동 후)\n타이가화이야사이바파이바다이바바이바쟈쟈!(X2)\n토라히진조셍이아마신도캇센!(X2)\n챠페! 아페! 카라! 키나! 라라! 투스케! 위스페! 케시! 시스파~",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "배속 삼연 믹스",
+      "resources": [
+        {
+          "label": "배속 삼연 믹스",
+          "url": "https://youtu.be/PEhcG4bFbbg"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "advanced-13",
+      "name": "감정봉행 믹스(유치원생 일반)",
+      "category": "advanced",
+      "section": "심화 믹스 목록",
+      "sourceNumber": 9,
+      "sourceRow": 13,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=903881854&range=B13:E13",
+      "text": "구 쵸키 빠데 구 쵸키 빠데 나니 츠쿠로 나니 츠쿠로 미기테가 빠데 히다리테모 빠데 간죠부교니 오마카세 아레~",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "감정봉행 믹스(유치원생 일반)",
+      "resources": [
+        {
+          "label": "감정봉행 믹스(유치원생 일반)",
+          "url": "https://youtu.be/9ssrkxMNonk"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "advanced-14",
+      "name": "동요 믹스(유치원생 가변)",
+      "category": "advanced",
+      "section": "심화 믹스 목록",
+      "sourceNumber": 10,
+      "sourceRow": 14,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=903881854&range=B14:E14",
+      "text": "구 쵸키 빠데 구 쵸키 빠데 나니 츠쿠로 나니 츠쿠로                                         미기테가 빠데 히다리테모 빠데 묘혼투스케! 👏 와이파!                          오오키나 쿠리노 키노 시타데 ###토 와루도 카오스!                                    쇼교! 코구레! 시구레! 카구라! 콘고산 쇼슈샤!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "동요 믹스(유치원생 가변)",
+      "resources": [
+        {
+          "label": "동요 믹스(유치원생 가변)",
+          "url": "https://youtu.be/EWtTVG_rhxo"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "advanced-15",
+      "name": "비스마르크 코죠 가변",
+      "category": "advanced",
+      "section": "심화 믹스 목록",
+      "sourceNumber": 11,
+      "sourceRow": 15,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=903881854&range=B15:E15",
+      "text": "칸! 젠! 세이! 이키! 젯타이료이키 니하이 오하이! 칸 츄 하이! 우롱 하이! 나츄라루 하이! 아푸르 파이! 산카쿠 초코파이 엔제루 파이! 타오파이파이! 파울 플라이! 피쳐 플라이! 캐쳐 플라이! 센터 플라이! 아이캔 플라이!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "비스마르크 코죠 가변",
+      "resources": [
+        {
+          "label": "비스마르크 코죠 가변",
+          "url": "https://youtu.be/hPuJiCy8RDs"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "advanced-16",
+      "name": "가변삼연 2형",
+      "category": "advanced",
+      "section": "심화 믹스 목록",
+      "sourceNumber": 12,
+      "sourceRow": 16,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=903881854&range=B16:E16",
+      "text": "진조 화마 셍이 쟈스파! 다이바 다이바 다다다다 다이바! 토라히죠쿄토비 토라히죠쿄토비 묘혼투스케! 👏 스토라이파! 파이타 파이타 진조 챠페아페 죠쿄토비 사이다 카라키나 와이파 아마 다이바 아마 다이바 와루도 카오스 이엣다이바!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "가변삼연 2형",
+      "resources": [
+        {
+          "label": "가변삼연 2형",
+          "url": "https://youtu.be/v-pLEJDs19E"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "advanced-17",
+      "name": "운치 가변 믹스",
+      "category": "advanced",
+      "section": "심화 믹스 목록",
+      "sourceNumber": 13,
+      "sourceRow": 17,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=903881854&range=B17:E17",
+      "text": "화이보 와이파! 와와와와 와이파! 화마 쟈스파! 쟈쟈쟈쟈 쟈스파! \n화이파 쿠파! 쿠쿠쿠쿠 쿠파! 이에스 쿠레이파! 이에 이에스 쿠레이파! \n라이가 파이타 라라라라 라이가! 사이다 화인다 사사사사 사이다!\n도라이바 베이베! 도도도도 도라이바! 쟈쟈! 쟈쟈! 바리바리보! \n스토스토스토스토 스토라이파!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "운치 가변 믹스",
+      "resources": [
+        {
+          "label": "운치 가변 믹스",
+          "url": "https://youtu.be/p6-exe6zQMU"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "advanced-18",
+      "name": "유리코 코죠",
+      "category": "advanced",
+      "section": "심화 믹스 목록",
+      "sourceNumber": 14,
+      "sourceRow": 18,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=903881854&range=B18:E18",
+      "text": "이노치오 마모루 스테이 호무 미쯔데스 미쯔데스 미미미미 미쯔데스  큐 교 요세이 가이슈츠 지슈크 카이모노 밋카니 👏 잇카이! 젯따이 사케요 오바슛토 민나데 마모로 소셜 디스턴트 와타시토 잇쇼니 오우치데 오도로 도쿄 토치지 이엣 유리코!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "유리코 코죠",
+      "resources": [
+        {
+          "label": "유리코 코죠",
+          "url": "https://youtu.be/ZUsxXFYWIX0"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "advanced-19",
+      "name": "앗체레 종막 쟈파 가변",
+      "category": "advanced",
+      "section": "심화 믹스 목록",
+      "sourceNumber": 15,
+      "sourceRow": 19,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=903881854&range=B19:E19",
+      "text": "노죠! 마이! 우미우! 쵸! 죠쿄토비캇센신도 아마셍이진조히! 토라! 히! 토라! 히! 토라 토라 토라 토라 토라히진조셍이아마신도! 아마신 아마신 아마신도! 아마셍 아마셍 진조 히! 토라히진조셍이! 👏 아마! 신도! 캇센! 토비! 죠쿄! 쵸! 우미우! 마이! 노죠!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "앗체레 종막 쟈파 가변",
+      "resources": [
+        {
+          "label": "앗체레 종막 쟈파 가변",
+          "url": "https://youtu.be/bdXJRPLJR3o"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "advanced-20",
+      "name": "동구리타케시 발동",
+      "category": "advanced",
+      "section": "심화 믹스 목록",
+      "sourceNumber": 16,
+      "sourceRow": 20,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=903881854&range=B20:E20",
+      "text": "C3PO! R2D2! TKDC! 동구리타케시!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "동구리타케시 발동",
+      "resources": [
+        {
+          "label": "동구리타케시 발동",
+          "url": "https://youtu.be/6bvY8Muyh4w"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "advanced-21",
+      "name": "치이카와 믹스",
+      "category": "advanced",
+      "section": "심화 믹스 목록",
+      "sourceNumber": 17,
+      "sourceRow": 21,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=903881854&range=B21:E21",
+      "text": "와! 와! 와! 와! 와! 와! 와~\n와와와와와와 와~\n와! 와! 와! 와! 와! 와! 와와와와~",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "바로가기",
+      "resources": [
+        {
+          "label": "바로가기",
+          "url": "https://x.com/avstgk/status/1789546167849865669"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "advanced-22",
+      "name": "와이파 가변산렌",
+      "category": "advanced",
+      "section": "심화 믹스 목록",
+      "sourceNumber": 18,
+      "sourceRow": 22,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=903881854&range=B22:E22",
+      "text": "진조 화이야 화이보 와이파 타이가 타이가 타타타타 타이가 챠페아페 카라키나 챠페아페 카라키나 묘혼투스케! 👏 와이파! 👏와이파~👏와이파~ 이야이야이야이야 👏와이파~ 👏와이파~ 👏와이파~ 진조 셍이 이엣 와이파",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "와이파 가변산렌",
+      "resources": [
+        {
+          "label": "와이파 가변산렌",
+          "url": "https://youtu.be/3_BRRYRS_WQ"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "advanced-23",
+      "name": "일본어 배속 역배속 삼연",
+      "category": "advanced",
+      "section": "심화 믹스 목록",
+      "sourceNumber": 19,
+      "sourceRow": 23,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=903881854&range=B23:E23",
+      "text": "토라히진조셍이아마신도캇센토비죠쿄토비캇센신도아마셍이진조히!\n토라! 히! 진조! 셍이! 아마! 신도! 캇-센!\n(보통 셍이까지만 하고 민나데 잇쇼니 ##쨩 코루!로 넘어감)",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "바로가기",
+      "resources": [
+        {
+          "label": "바로가기",
+          "url": "https://youtube.com/shorts/dM9PiLXD4yc?si=bCzlLtrd7JQ1vyP5"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "advanced-24",
+      "name": "묘혼투스케 와이파 믹스",
+      "category": "advanced",
+      "section": "심화 믹스 목록",
+      "sourceNumber": 20,
+      "sourceRow": 24,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=903881854&range=B24:E24",
+      "text": "묘혼투스케! 👏 X9 와이파!\n묘혼투스케! 👏 X9 와이파!\n묘혼투스케! 👏 X9 와이파!\n챠페 아페 토라 히 묘혼 투스케 진조 화이야 화이보 와이파!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "묘혼투스케 와이파 믹스",
+      "resources": [
+        {
+          "label": "묘혼투스케 와이파 믹스",
+          "url": "https://youtu.be/FdGut_XmkCE"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "advanced-29",
+      "name": "스페인어 믹스",
+      "category": "advanced",
+      "section": "각종 언어 계열 믹스 목록",
+      "sourceNumber": 1,
+      "sourceRow": 29,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=903881854&range=B29:E29",
+      "text": "(발동부 바-모스!) 티구레! 훼고! 시베루! 피브라! 부조! 비브라루! 헤루세이!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "스페인어 믹스",
+      "resources": [
+        {
+          "label": "스페인어 믹스",
+          "url": "https://youtu.be/dBivFi8Gwfc"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "advanced-30",
+      "name": "스페인어 믹스 풀",
+      "category": "advanced",
+      "section": "각종 언어 계열 믹스 목록",
+      "sourceNumber": 2,
+      "sourceRow": 30,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=903881854&range=B30:E30",
+      "text": "(발동부 바-모스!) 티구레! 훼고! 시베루! 피브라! 부조! 비브라루! 헤루세이! 보라레! 림피아 파라부리사스~!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "스페인어 믹스",
+      "resources": [
+        {
+          "label": "스페인어 믹스",
+          "url": "https://youtu.be/dBivFi8Gwfc"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "advanced-31",
+      "name": "우라스페 믹스",
+      "category": "advanced",
+      "section": "각종 언어 계열 믹스 목록",
+      "sourceNumber": 3,
+      "sourceRow": 31,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=903881854&range=B31:E31",
+      "text": "(발동부 : 바- 모스!) 티구레 훼고 시베루 피브라 부조 비브라루 시레나 디오사 나비다 레노 앙헤르 세니시엔타 에스판시온 파이스데라스 마라비쟈스",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "우라스페 믹스",
+      "resources": [
+        {
+          "label": "우라스페 믹스",
+          "url": "https://youtu.be/lTDiPz07Z1Q"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "advanced-32",
+      "name": "한국어 믹스",
+      "category": "advanced",
+      "section": "각종 언어 계열 믹스 목록",
+      "sourceNumber": 4,
+      "sourceRow": 32,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=903881854&range=B32:E32",
+      "text": "(발동부 : 자, 가~자!) 호랑이! 불! 인조! 섬유! 해녀! 진동! 화학섬유!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "advanced-33",
+      "name": "한국어 믹스 풀",
+      "category": "advanced",
+      "section": "각종 언어 계열 믹스 목록",
+      "sourceNumber": 5,
+      "sourceRow": 33,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=903881854&range=B33:E33",
+      "text": "(발동부 : 자, 가~자!) 호랑이! 불! 인조! 섬유! 해녀! 진동! 화학섬유! 날다~ 제거!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "advanced-34",
+      "name": "도이치어 믹스",
+      "category": "advanced",
+      "section": "각종 언어 계열 믹스 목록",
+      "sourceNumber": 6,
+      "sourceRow": 34,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=903881854&range=B34:E34",
+      "text": "게엔비아!(발동) 티거! 포이엘! 쿤스트! 피버! 타우쳐! 슈빙구! 훼미화자!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "바로가기",
+      "resources": [
+        {
+          "label": "바로가기",
+          "url": "https://youtube.com/shorts/OoC0tifVV3s?si=g-fA_aZa_XAaKol8"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "advanced-35",
+      "name": "도이치어 믹스 풀",
+      "category": "advanced",
+      "section": "각종 언어 계열 믹스 목록",
+      "sourceNumber": 7,
+      "sourceRow": 35,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=903881854&range=B35:E35",
+      "text": "게엔비아!(발동) 티거! 포이엘! 쿤스트! 피버! 타우쳐! 슈빙구! 훼미화자! 휘리겐! 칼 하인츠 슈나이더!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "advanced-36",
+      "name": "우라도이치 믹스",
+      "category": "advanced",
+      "section": "각종 언어 계열 믹스 목록",
+      "sourceNumber": 8,
+      "sourceRow": 36,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=903881854&range=B36:E36",
+      "text": "게엔비아!(발동) 티거! 포이엘! 쿤스트! 피버! 타우쳐! 슈빙구! 훼미화자! 휘리겐! 바자티건! 제윤구화! 게틴! 봐이나하텐! 렌! 헤르만칼츠! 칼 하인츠 슈나이더!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "advanced-37",
+      "name": "이탈리아어 믹스",
+      "category": "advanced",
+      "section": "각종 언어 계열 믹스 목록",
+      "sourceNumber": 9,
+      "sourceRow": 37,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=903881854&range=B37:E37",
+      "text": "안디아모!(발동) 티구레! 포코! 레플리칸테! 피브라! 바론바로! 비브라멘토!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "advanced-38",
+      "name": "이탈리아어 믹스 풀",
+      "category": "advanced",
+      "section": "각종 언어 계열 믹스 목록",
+      "sourceNumber": 10,
+      "sourceRow": 38,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=903881854&range=B38:E38",
+      "text": "안디아모!(발동) 티구레! 포코! 레플리칸테! 피브라! 바론바로! 비브라멘토! 테크노보라레! 아스트랏시오네!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "korean-5",
+      "name": "괘법 르네시떼 발동",
+      "category": "korean",
+      "section": "국내 생성 믹스 목록",
+      "sourceNumber": 1,
+      "sourceRow": 5,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1899659035&range=B5:F5",
+      "text": "괘법 르네시떼! 합천일류국밥! 부산! 사상! 와이파!",
+      "origin": "묘혼투스케 발동",
+      "note": "",
+      "referenceLabel": "괘법 르네시떼 발동",
+      "resources": [
+        {
+          "label": "괘법 르네시떼 발동",
+          "url": "https://youtu.be/kzGU98cfJTQ"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "korean-6",
+      "name": "아이코메 전용 발동",
+      "category": "korean",
+      "section": "국내 생성 믹스 목록",
+      "sourceNumber": 2,
+      "sourceRow": 6,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1899659035&range=B6:F6",
+      "text": "모에모에큥! 모에모에큥! 👏 👏👏 👏👏 쟈-(/샤-)이쿠죠!",
+      "origin": "묘혼투스케 발동",
+      "note": "",
+      "referenceLabel": "기본 믹스 발동",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "korean-7",
+      "name": "네코챤스 전용 발동",
+      "category": "korean",
+      "section": "국내 생성 믹스 목록",
+      "sourceNumber": 3,
+      "sourceRow": 7,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1899659035&range=B7:F7",
+      "text": "우랴오이! X4 민나데 잇쇼니~ 냥! 냥!",
+      "origin": "묘혼투스케 발동",
+      "note": "",
+      "referenceLabel": "기본 믹스 발동",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "korean-8",
+      "name": "하츠칸덴 전용 발동",
+      "category": "korean",
+      "section": "국내 생성 믹스 목록",
+      "sourceNumber": 4,
+      "sourceRow": 8,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1899659035&range=B8:F8",
+      "text": "기묘루칼날! 가치코이 발사! 유코! 리코! 미야미!",
+      "origin": "묘혼투스케 발동",
+      "note": "",
+      "referenceLabel": "기본 믹스 발동",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "korean-9",
+      "name": "요오소오 전용 발동",
+      "category": "korean",
+      "section": "국내 생성 믹스 목록",
+      "sourceNumber": 5,
+      "sourceRow": 9,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1899659035&range=B9:F9",
+      "text": "하이세노! 치노스미레! 이로타와 슈우코! 링링! 푼! 요오소오!",
+      "origin": "묘혼투스케 발동",
+      "note": "",
+      "referenceLabel": "묘혼투스케 발동",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "korean-10",
+      "name": "엑시던트 전용 발동",
+      "category": "korean",
+      "section": "국내 생성 믹스 목록",
+      "sourceNumber": 6,
+      "sourceRow": 10,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1899659035&range=B10:F10",
+      "text": "하이세노! 토리파이탄! 마제소바쇼유! 지로! 츠케! 이에케!",
+      "origin": "묘혼투스케 발동",
+      "note": "",
+      "referenceLabel": "묘혼투스케 발동",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "korean-11",
+      "name": "네오픽쿠 전용 발동",
+      "category": "korean",
+      "section": "국내 생성 믹스 목록",
+      "sourceNumber": 7,
+      "sourceRow": 11,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1899659035&range=B11:F11",
+      "text": "원투혼벽서!  아마이토시온! 나인 히마! 레쓰고!",
+      "origin": "묘혼투스케 발동",
+      "note": "",
+      "referenceLabel": "묘혼투스케 발동",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "korean-12",
+      "name": "라무네 믹스",
+      "category": "korean",
+      "section": "국내 생성 믹스 목록",
+      "sourceNumber": 8,
+      "sourceRow": 12,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1899659035&range=B12:F12",
+      "text": "우랴오이!X4 와~ 👏🏻👏🏻 라무네다~\n리치 망고 소다팡\n토 모 리 라쿠 포 요 팡!",
+      "origin": "기본 믹스 발동 + 스탠다드 믹스",
+      "note": "",
+      "referenceLabel": "바로가기",
+      "resources": [
+        {
+          "label": "바로가기",
+          "url": "https://x.com/PPOYO_official/status/1796445716761763914"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "korean-13",
+      "name": "성심당 빵 믹스",
+      "category": "korean",
+      "section": "국내 생성 믹스 목록",
+      "sourceNumber": 9,
+      "sourceRow": 13,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1899659035&range=B13:F13",
+      "text": "빵 빵 빵 빵 성심당 빵 빵중의 빵은 성심당 빵 \n튀김소보로~ 튀김소보로~ 볼케이노 홈런왕 카카오 순정!",
+      "origin": "빵 믹스",
+      "note": "",
+      "referenceLabel": "성심당 빵 믹스",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "korean-14",
+      "name": "카게레루 빵 믹스",
+      "category": "korean",
+      "section": "국내 생성 믹스 목록",
+      "sourceNumber": 10,
+      "sourceRow": 14,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1899659035&range=B14:F14",
+      "text": "빵빵빵빵 카게레루 빵 (힘내자!)\n빵 중의 빵은 카게레루 빵 (힘내자!)\n이브빵 하나 츠루빵 하나\n소라빵 하나 더 빵 마츠리",
+      "origin": "빵 믹스",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "korean-15",
+      "name": "프페랜드 빵 믹스(v1)",
+      "category": "korean",
+      "section": "국내 생성 믹스 목록",
+      "sourceNumber": 11,
+      "sourceRow": 15,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1899659035&range=B15:F15",
+      "text": "빵빵빵빵 프페랜드 빵\n레에마이 유리코 엔쨩빵\n죽을레에밍 죽을레에밍\n유리코와 엔쨩의 빵 마츠리",
+      "origin": "빵 믹스",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "korean-16",
+      "name": "프페랜드 빵 믹스(v2)",
+      "category": "korean",
+      "section": "국내 생성 믹스 목록",
+      "sourceNumber": 12,
+      "sourceRow": 16,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1899659035&range=B16:F16",
+      "text": "빵빵빵빵 프페랜드 빵\n레마율코 엘사마 루카 빵\n죽을레에밍 죽을레에밍\n엘루카와 율코의 빵 마츠리",
+      "origin": "빵 믹스",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "korean-17",
+      "name": "이호테우 빵 믹스",
+      "category": "korean",
+      "section": "국내 생성 믹스 목록",
+      "sourceNumber": 13,
+      "sourceRow": 17,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1899659035&range=B17:F17",
+      "text": "빵빵빵빵 연세 크림빵\n버터 베이커리의 명란 소금빵\n합정 모카번 홍대 크루키\n이호테우 미나의 빵마츠리",
+      "origin": "빵 믹스",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "korean-18",
+      "name": "ZZZ평화 믹스",
+      "category": "korean",
+      "section": "국내 생성 믹스 목록",
+      "sourceNumber": 14,
+      "sourceRow": 18,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1899659035&range=B18:F18",
+      "text": "와! X6 와루도 피스!\n이노리! 호토케! 히카쿠카! 도토쿠! 지젠카츠도! 달라이 라마! \n이이쿠니 츠쿠로 제제젯토!",
+      "origin": "세계평화 믹스 풀",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "korean-19",
+      "name": "오니비 빵 믹스",
+      "category": "korean",
+      "section": "국내 생성 믹스 목록",
+      "sourceNumber": 15,
+      "sourceRow": 19,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1899659035&range=B19:F19",
+      "text": "빵빵빵빵 오니비빵\n세상에서 쩰맛있는 오니비빵\n미우빵하나 루루빵하나\n맛있게 먹으면 제로칼로리~~~",
+      "origin": "빵 믹스",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "korean-20",
+      "name": "마이마츠 빵 믹스",
+      "category": "korean",
+      "section": "국내 생성 믹스 목록",
+      "sourceNumber": 16,
+      "sourceRow": 20,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1899659035&range=B20:F20",
+      "text": "빵빵빵빵 키나코빵~ \n날아라 날아라 나낫치~\n노현무치세~ 노현무치세~\n미카콜라 마이마츠 빵 마츠리",
+      "origin": "빵 믹스",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "dedicated-5",
+      "name": "나나란도 스탠다드 믹스",
+      "category": "dedicated",
+      "section": "전용 믹스 목록",
+      "sourceNumber": 1,
+      "sourceRow": 5,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1684425526&range=B5:F5",
+      "text": "샤이니! 파이어! 스타! 워터! 네이쳐! 윈드! 러블리!",
+      "origin": "나나란도 고유 믹스",
+      "note": "",
+      "referenceLabel": "바로가기",
+      "resources": [
+        {
+          "label": "바로가기",
+          "url": "https://youtube.com/shorts/BISVSV8Kp9o?si=jO3FiwbHVM1UZcw2"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "dedicated-6",
+      "name": "나나란도 일본어 믹스",
+      "category": "dedicated",
+      "section": "전용 믹스 목록",
+      "sourceNumber": 2,
+      "sourceRow": 6,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1684425526&range=B6:F6",
+      "text": "요우! 엔! 세이! 스이! 료쿠! 후우! 아이 나나란도!",
+      "origin": "나나란도 고유 믹스",
+      "note": "",
+      "referenceLabel": "바로가기",
+      "resources": [
+        {
+          "label": "바로가기",
+          "url": "https://youtube.com/shorts/oxs9fB8lu88?si=7H2BKJb4aCWKVzQL"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "dedicated-7",
+      "name": "나나란도 아이누어 믹스",
+      "category": "dedicated",
+      "section": "전용 믹스 목록",
+      "sourceNumber": 3,
+      "sourceRow": 7,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1684425526&range=B7:F7",
+      "text": "츄푸! 우휴이! 칸나! 왓카! 카무이! 에라! 카타이롯케!",
+      "origin": "나나란도 고유 믹스",
+      "note": "",
+      "referenceLabel": "바로가기",
+      "resources": [
+        {
+          "label": "바로가기",
+          "url": "https://youtu.be/k3dALBjPeV4?si=Nc-F1taOJbbkVP5n&t=36"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "dedicated-8",
+      "name": "나나세 믹스",
+      "category": "dedicated",
+      "section": "전용 믹스 목록",
+      "sourceNumber": 4,
+      "sourceRow": 8,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1684425526&range=B8:F8",
+      "text": "하이세노! 오 후후 X2\n오오키나 코에데\n오 후후 X3 이치 니 산 시 고 로쿠 나나세!",
+      "origin": "최상급 패러독스",
+      "note": "",
+      "referenceLabel": "참고영상 바로가기",
+      "resources": [
+        {
+          "label": "참고영상 바로가기",
+          "url": "https://youtu.be/zvvwqoIuaPQ?si=kq8_VlJ0IfRuJNmx"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "dedicated-9",
+      "name": "니게나이 스탠다드 변종",
+      "category": "dedicated",
+      "section": "전용 믹스 목록",
+      "sourceNumber": 5,
+      "sourceRow": 9,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1684425526&range=B9:F9",
+      "text": "타이가화이야사이바파이바! 타이가! 화이야! 사이바! 파이바! \n타이가화이야사이바파이바다이바바이바쟈쟈!",
+      "origin": "니게나이 전용",
+      "note": "",
+      "referenceLabel": "참고영상 바로가기",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "dedicated-10",
+      "name": "니게나이 일본어 변종",
+      "category": "dedicated",
+      "section": "전용 믹스 목록",
+      "sourceNumber": 6,
+      "sourceRow": 10,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1684425526&range=B10:F10",
+      "text": "토라히진조셍이! 토라! 히! 진조! 셍이!\n토라히진조셍이아마신도캇센!",
+      "origin": "니게나이 국내 전용",
+      "note": "",
+      "referenceLabel": "참고영상 바로가기",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "dedicated-11",
+      "name": "니게나이 아이누어 변종",
+      "category": "dedicated",
+      "section": "전용 믹스 목록",
+      "sourceNumber": 7,
+      "sourceRow": 11,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1684425526&range=B11:F11",
+      "text": "챠페아페카라키나! 챠페! 아페! 카라! 키나!\n챠페아페카라키나라라투스케묘혼투스케!",
+      "origin": "니게나이 국내 전용",
+      "note": "",
+      "referenceLabel": "참고영상 바로가기",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "dedicated-12",
+      "name": "로켓단 코죠",
+      "category": "dedicated",
+      "section": "전용 믹스 목록",
+      "sourceNumber": 8,
+      "sourceRow": 12,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1684425526&range=B12:F12",
+      "text": "난까 칸다토 이와레타라\n코타에테 아게루가 요노 나사케\n세카이노 헤이와오 마모루 타메\n와스타! 와스타! 월드스탠다드!",
+      "origin": "최상급 패러독스",
+      "note": "",
+      "referenceLabel": "바로가기",
+      "resources": [
+        {
+          "label": "바로가기",
+          "url": "https://youtube.com/shorts/c7kqHERo3Kc?si=Kvwjam7YBRcxjYCk"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "dedicated-13",
+      "name": "모리 미츠코 믹스",
+      "category": "dedicated",
+      "section": "전용 믹스 목록",
+      "sourceNumber": 9,
+      "sourceRow": 13,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1684425526&range=B13:F13",
+      "text": "이이타이 코토와... 나이! 모리 미츠코! 모리 미츠코!\n민나데 잇쇼니 에브리바디 패션! 응-! 응-! 응-! 응!\n소라카라 미테테네 미츠코 상! 아타나노 나마에오 사케비마스!\n모리 미츠코! 모리 미츠코! 바치카와 텐시노 모리 미츠코!",
+      "origin": "나미다이로보시 전용",
+      "note": "",
+      "referenceLabel": "모리 미츠코 믹스",
+      "resources": [
+        {
+          "label": "모리 미츠코 믹스",
+          "url": "https://youtu.be/tXsM1LG1_9Q"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "dedicated-14",
+      "name": "사쿠마 스탠다드 믹스",
+      "category": "dedicated",
+      "section": "전용 믹스 목록",
+      "sourceNumber": 10,
+      "sourceRow": 14,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1684425526&range=B14:F14",
+      "text": "타이가! 화이야! 썬더! 워터! 네이쳐! 포이즌! 사쿠마!",
+      "origin": "DROP 고유 믹스",
+      "note": "",
+      "referenceLabel": "바로가기",
+      "resources": [
+        {
+          "label": "바로가기",
+          "url": "https://youtu.be/w3X63TbTIiM?si=4IYan0NXTOYCvGrM&t=30"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "dedicated-15",
+      "name": "사쿠마 일본어 믹스",
+      "category": "dedicated",
+      "section": "전용 믹스 목록",
+      "sourceNumber": 11,
+      "sourceRow": 15,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1684425526&range=B15:F15",
+      "text": "요우! 엔! 라이! 스이! 료쿠! 도쿠! 사쿠마토죠우쇼!",
+      "origin": "DROP 고유 믹스",
+      "note": "",
+      "referenceLabel": "바로가기",
+      "resources": [
+        {
+          "label": "바로가기",
+          "url": "https://youtu.be/w3X63TbTIiM?si=4IYan0NXTOYCvGrM&t=30"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "dedicated-16",
+      "name": "사쿠마 아이누어 믹스",
+      "category": "dedicated",
+      "section": "전용 믹스 목록",
+      "sourceNumber": 12,
+      "sourceRow": 16,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1684425526&range=B16:F16",
+      "text": "츄푸! 우휴이! 칸나! 왓카! 카무이! 스루쿠! 사쿠마호푼파!",
+      "origin": "DROP 고유 믹스",
+      "note": "",
+      "referenceLabel": "바로가기",
+      "resources": [
+        {
+          "label": "바로가기",
+          "url": "https://youtu.be/w3X63TbTIiM?si=4IYan0NXTOYCvGrM&t=30"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "dedicated-17",
+      "name": "섬광8 코죠",
+      "category": "dedicated",
+      "section": "전용 믹스 목록",
+      "sourceNumber": 13,
+      "sourceRow": 17,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1684425526&range=B17:F17",
+      "text": "아노히 에가이타 유메노 치즈 소라에토 이마 테오 타다게\n얏츠노 히카리오 아츠메루요 이코제 사이고노 스테에지에\n젠신젠레 토비다시테 카가야쿠 아스니 츠이테이쿠\n오와라누 보쿠라노 모노가타리 토마루나 보쿠라노 센코 에이토",
+      "origin": "섬광8 전용",
+      "note": "",
+      "referenceLabel": "섬광8 코죠",
+      "resources": [
+        {
+          "label": "섬광8 코죠",
+          "url": "https://youtu.be/YCB6XJgyTdQ"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "dedicated-18",
+      "name": "십이지 믹스",
+      "category": "dedicated",
+      "section": "전용 믹스 목록",
+      "sourceNumber": 14,
+      "sourceRow": 18,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1684425526&range=B18:F18",
+      "text": "네! 우시! 토라! 우! 네 우시 토라 우! 👏 타츠미!\n우마! 히츠! 사루! 토리! 우마 히츠 사루 토리! 👏 이누이!",
+      "origin": "에토에토세토라 전용",
+      "note": "",
+      "referenceLabel": "십이지 믹스",
+      "resources": [
+        {
+          "label": "십이지 믹스",
+          "url": "https://youtu.be/alzW0AFOJFo"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "dedicated-19",
+      "name": "삼품 믹스",
+      "category": "dedicated",
+      "section": "전용 믹스 목록",
+      "sourceNumber": 15,
+      "sourceRow": 19,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1684425526&range=B19:F19",
+      "text": "하이세노! 오 후후 X2\n오오키나 코에데\n오 후후 X3 이치 니 이치 니 이치 니 산 핀!",
+      "origin": "최상급 패러독스",
+      "note": "",
+      "referenceLabel": "참고영상 바로가기",
+      "resources": [
+        {
+          "label": "참고영상 바로가기",
+          "url": "https://youtu.be/zvvwqoIuaPQ?si=sV6lJmOuFKELhX5M&t=77"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "dedicated-20",
+      "name": "쌀 믹스",
+      "category": "dedicated",
+      "section": "전용 믹스 목록",
+      "sourceNumber": 16,
+      "sourceRow": 20,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1684425526&range=B20:F20",
+      "text": "마이 마이 마이 마이 니혼마이\n하쿠마이 겐마이 킨가마이\n고시히카리 고시히카리\n오레노 ○○니 히토메보레!",
+      "origin": "빵 믹스",
+      "note": "",
+      "referenceLabel": "바로가기",
+      "resources": [
+        {
+          "label": "바로가기",
+          "url": "https://www.youtube.com/shorts/DnmBGAzovgU?si=WgisfIsryyO6HDNe"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "dedicated-21",
+      "name": "아이우에오 코죠",
+      "category": "dedicated",
+      "section": "전용 믹스 목록",
+      "sourceNumber": 17,
+      "sourceRow": 21,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1684425526&range=B21:F21",
+      "text": "이이타이 코토가 아이우에오 얏빠리 키미와 카키쿠케코\n스키스키 다이스키 사시스세소 얏토 미츠케타 타치츠테토\n오레가 우마레테 나니누네노 소레와 ###니 하히후헤호\n오레토 잇쇼니 마미무메모 세카이데 이치방 라리루레로\n와~  오~  응!",
+      "origin": "완전무적 아이우에오 전용",
+      "note": "",
+      "referenceLabel": "참고 영상 바로가기",
+      "resources": [
+        {
+          "label": "참고 영상 바로가기",
+          "url": "https://youtu.be/crzoyN8ijUA?si=-NMLrI70AOKeuKD0&t=504"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "dedicated-22",
+      "name": "오레모 아이시테루\n(하트 선글라스 코죠)",
+      "category": "dedicated",
+      "section": "전용 믹스 목록",
+      "sourceNumber": 18,
+      "sourceRow": 22,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1684425526&range=B22:F22",
+      "text": "오레모~ 오레모~\n오레모 ###(쨩/가) 다이스키다\n이야이야이야이야 이야이야이야이야\n스키토 이우요리 아 이 시 테 루",
+      "origin": "하트 선글라스 전용 믹스",
+      "note": "",
+      "referenceLabel": "참고 영상 바로가기",
+      "resources": [
+        {
+          "label": "참고 영상 바로가기",
+          "url": "https://youtu.be/drpHsKSTkIc?si=1u5K3hPahfEJoibd&t=260"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "dedicated-23",
+      "name": "오츠노키 콜",
+      "category": "dedicated",
+      "section": "전용 믹스 목록",
+      "sourceNumber": 19,
+      "sourceRow": 23,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1684425526&range=B23:F23",
+      "text": "오츠노키~ 오츠노키~\n혼토와 다레카니 츠타에타이\n혼토와~ 혼토와~\n타니마와 나이케도 타니마유리\n오츠노키~ 오츠노키~(발동으로 이어짐)",
+      "origin": "스타 튠 전용 믹스",
+      "note": "",
+      "referenceLabel": "참고영상 바로가기",
+      "resources": [
+        {
+          "label": "참고영상 바로가기",
+          "url": "https://youtu.be/0vxHedpGQ4Y?si=EQ0NUvJ8g6KAJKCE"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "dedicated-24",
+      "name": "챠페토라타이가",
+      "category": "dedicated",
+      "section": "전용 믹스 목록",
+      "sourceNumber": 20,
+      "sourceRow": 24,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1684425526&range=B24:F24",
+      "text": "챠페챠페챠페챠페 X3 챠페 토라타이가!\n챠페 아페 카라 키나 라라 투스케 묘혼투스케!",
+      "origin": "오야스미 렌아이 모드",
+      "note": "",
+      "referenceLabel": "토라히 일본어 변종",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "dedicated-25",
+      "name": "코이코브라 믹스",
+      "category": "dedicated",
+      "section": "전용 믹스 목록",
+      "sourceNumber": 21,
+      "sourceRow": 25,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1684425526&range=B25:F25",
+      "text": "죠세-쥬-료쿠 묘혼 투스케 \n스이신 렌보 묘혼 이치즈\n묘혼 소우가 신친 도우키\n니샤타쿠이츠 묘혼 투스케\n토라히진조셍이아마신도캇센토비\n죠쿄토비캇센신도아마셍이진조히\n토라 히 진조 셍이 아마 신도 캇센토비죠쿄",
+      "origin": "코이코브라 전용 믹스",
+      "note": "",
+      "referenceLabel": "참고영상 바로가기",
+      "resources": [
+        {
+          "label": "참고영상 바로가기",
+          "url": "https://youtu.be/d09WpvEgao0?si=G4NzaZKzt0ndzH5a&t=455"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "dedicated-26",
+      "name": "타케밍 베트남 믹스",
+      "category": "dedicated",
+      "section": "전용 믹스 목록",
+      "sourceNumber": 22,
+      "sourceRow": 26,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1684425526&range=B26:F26",
+      "text": "쟈쟈! 화이보! 와이파! 헤루세이! 카이저! 바모스!\n이자나기! 이엣 이자나미! 챠카다! 소뮤! 보라루!\n제고! 화셴! 라오후! 쥰토이세! \n티가루! 챠이! 키바루! 소이! 투-란! 론! 소이톤호프!",
+      "origin": "파트타임드리머 아웃트로",
+      "note": "",
+      "referenceLabel": "바로가기",
+      "resources": [
+        {
+          "label": "바로가기",
+          "url": "https://youtube.com/shorts/RCThyR9glgo?si=kUR1ZwFDtJk9GEmb"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "dedicated-27",
+      "name": "토키오리 머메이드 믹스",
+      "category": "dedicated",
+      "section": "전용 믹스 목록",
+      "sourceNumber": 23,
+      "sourceRow": 27,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1684425526&range=B27:F27",
+      "text": "죠쿄! 토비! 캇센! 신도! 아마! 셍이! 신도진조히! 토라! 히! 토라! 히! 죠쿄죠쿄죠쿄죠쿄! 토라히진조셍이! 아마! 신도! 캇센! 토비! 죠쿄! 쵸! 우미우! 마이! 노죠!",
+      "origin": "스타 샤인 파크",
+      "note": "",
+      "referenceLabel": "토키오리 머메이드 믹스",
+      "resources": [
+        {
+          "label": "토키오리 머메이드 믹스",
+          "url": "https://youtu.be/lRuq3YCYhFI"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "dedicated-28",
+      "name": "포이포이팟 전용 쟈파가변",
+      "category": "dedicated",
+      "section": "전용 믹스 목록",
+      "sourceNumber": 24,
+      "sourceRow": 28,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1684425526&range=B28:F28",
+      "text": "노죠! 마이! 우미우! 쵸! 죠쿄토비캇센신도 아마셍이진조히!\n토라! 히! 토라! 히! 토라 토라 토라 토라 토라히진조셍이아마신도!\n아마신 아마신 아마신도! 아마셍 아마셍 진조 히! \n토라히진조셍이아마신도캇센토비죠코토비캇센신도아마셍이진조히!\n토라! 히! 토라! 히! 토라 토라 토라 토라 토라히진조셍이아마신도!\n아마신 아마신 아마신도! 아마셍 아마셍 진조 히!\n토라히진조셍이! 👏 아마! 신도! 캇센! 토비! 죠쿄! 쵸! 우미우! 마이! 노죠!",
+      "origin": "앗체레 종막 쟈파 가변",
+      "note": "",
+      "referenceLabel": "포이포이팟 전용 쟈파가변",
+      "resources": [
+        {
+          "label": "포이포이팟 전용 쟈파가변",
+          "url": "https://youtu.be/XpkoeAUhUY4"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "dedicated-29",
+      "name": "피요가오 믹스",
+      "category": "dedicated",
+      "section": "전용 믹스 목록",
+      "sourceNumber": 25,
+      "sourceRow": 29,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1684425526&range=B29:F29",
+      "text": "삐요삐요삐요삐요 삐요삐요삐요삐요 아~ 삐요가오!\n토치기노 메이산? 👏 아사미! 이치고 요리모? 👏 아사미!\n교자 요리모? 👏 아사미! 삐요삐요삐요삐요 삐요가오!\n아지사 바시지미 아지사바시지미 아. 사. 미. 쨩",
+      "origin": "컬러풀 스타라이트 전용",
+      "note": "",
+      "referenceLabel": "피요가오 믹스",
+      "resources": [
+        {
+          "label": "피요가오 믹스",
+          "url": "https://youtu.be/X1b6oAi20oQ?si=KXrc525ScZ9ZhIwD&t=184"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "dedicated-30",
+      "name": "하라주쿠 서니데이 믹스",
+      "category": "dedicated",
+      "section": "전용 믹스 목록",
+      "sourceNumber": 26,
+      "sourceRow": 30,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1684425526&range=B30:F30",
+      "text": "토라 히 진조!  아마 셍이! 캇센 토비~! 죠~~쿄!",
+      "origin": "하라주쿠 서니데이 전용",
+      "note": "",
+      "referenceLabel": "하라주쿠 서니데이 믹스",
+      "resources": [
+        {
+          "label": "하라주쿠 서니데이 믹스",
+          "url": "https://youtu.be/W9V1E3-6_BQ"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "dedicated-31",
+      "name": "하이타테키 코죠",
+      "category": "dedicated",
+      "section": "전용 믹스 목록",
+      "sourceNumber": 27,
+      "sourceRow": 31,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1684425526&range=B31:F31",
+      "text": "잇쇼니 도오 히나타 봇코\n오렌지 페코 노미나가라\n네에 네에 싯테루? 고노 오챠\n오렌지 잇테 나인다와",
+      "origin": "하이타테키 전용",
+      "note": "",
+      "referenceLabel": "하이타테키 코죠",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "dedicated-32",
+      "name": "my lxxx 코죠",
+      "category": "dedicated",
+      "section": "전용 믹스 목록",
+      "sourceNumber": 28,
+      "sourceRow": 32,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1684425526&range=B32:F32",
+      "text": "판츠오 누기스테데스 토로오이 겐키인토 유우토오세에 욧테랏샤이 미테랏샤이 신세에아이도루켄큐우카이\n이츠데모 도코데모 오이카케루 레스 쿠다사이 키스 쿠다사이",
+      "origin": "my lxxx 전용",
+      "note": "",
+      "referenceLabel": "my lxxx 코죠",
+      "resources": [
+        {
+          "label": "my lxxx 코죠",
+          "url": "https://youtu.be/3TNU43Vbrpo"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "dedicated-33",
+      "name": "UFO UFO 믹스",
+      "category": "dedicated",
+      "section": "전용 믹스 목록",
+      "sourceNumber": 29,
+      "sourceRow": 33,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1684425526&range=B33:F33",
+      "text": "옷빠이 망꼬 망꼬 찡꼬! X3",
+      "origin": "UFO UFO 전용",
+      "note": "",
+      "referenceLabel": "UFO UFO 믹스",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "dedicated-34",
+      "name": "맥도날드 믹스",
+      "category": "dedicated",
+      "section": "전용 믹스 목록",
+      "sourceNumber": 30,
+      "sourceRow": 34,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1684425526&range=B34:F34",
+      "text": "베이컨 에그 마꾸산도!\n치키치 치키치 치키치키치키치!\n산카쿠초코파이! 마꾸푸라리!\n해피 세트!👏 에그치!\n다부치 다부치 스파키치 테리타마\n너겟토 쉐이크 시나몬 멜츠\n에비필레오~ 치킨필레오~\n마꾸노 네우에오 야메사세로!",
+      "origin": "키미키미버거 전용",
+      "note": "",
+      "referenceLabel": "맥도날드 믹스",
+      "resources": [
+        {
+          "label": "맥도날드 믹스",
+          "url": "https://x.com/kurimanju_1220/status/1622135373894914049"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "dedicated-35",
+      "name": "디어스테 믹스",
+      "category": "dedicated",
+      "section": "전용 믹스 목록",
+      "sourceNumber": 31,
+      "sourceRow": 35,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1684425526&range=B35:F35",
+      "text": "모모! 쿠리! 이모! 치치! 이모토! 아부라 단보루!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "디어스테 믹스",
+      "resources": [
+        {
+          "label": "디어스테 믹스",
+          "url": "https://youtu.be/I3qmoXsoiVM"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "dedicated-36",
+      "name": "48식 일본어 믹스",
+      "category": "dedicated",
+      "section": "전용 믹스 목록",
+      "sourceNumber": 32,
+      "sourceRow": 36,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1684425526&range=B36:F36",
+      "text": "토라! 히! 진조! 셍이! 아마! 신도! 캇센토비죠쿄!",
+      "origin": "일본어 믹스",
+      "note": "",
+      "referenceLabel": "참고영상 바로가기",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "dedicated-37",
+      "name": "유치원생 와이파 믹스",
+      "category": "dedicated",
+      "section": "전용 믹스 목록",
+      "sourceNumber": 33,
+      "sourceRow": 37,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1684425526&range=B37:F37",
+      "text": "\"구 쵸키 빠데 구 쵸키 빠데 나니 츠쿠로 나니 츠쿠로\n미기테가 빠데 히다리테모 빠데 묘혼투스케! 👏 와이파!\n👏와이파~👏와이파~ 이야이야이야이야 👏와이파~\n👏와이파~ 👏와이파~ 진조 셍이 이엣 와이파\"",
+      "origin": "츄라란레이서",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "dedicated-38",
+      "name": "카나캬리 믹스",
+      "category": "dedicated",
+      "section": "전용 믹스 목록",
+      "sourceNumber": 34,
+      "sourceRow": 38,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1684425526&range=B38:F38",
+      "text": "데스티네이션!\n슬로모션!\n콤비네이션!\n그라듀에이션!\n인비테이션!\n템프테이션!\n레볼루션!\n카나시미.. 캘리브레이션!!!!",
+      "origin": "카나시미 캘리브레이션",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "dedicated-39",
+      "name": "왓쇼이 스탠다드",
+      "category": "dedicated",
+      "section": "전용 믹스 목록",
+      "sourceNumber": 35,
+      "sourceRow": 39,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1684425526&range=B39:F39",
+      "text": "타이가! 화이야! 사이바! 파이바! 다이바! 바이바! 왓쇼이왓쇼이!",
+      "origin": "아토노마츠리",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "dedicated-40",
+      "name": "왓쇼이 일본어",
+      "category": "dedicated",
+      "section": "전용 믹스 목록",
+      "sourceNumber": 36,
+      "sourceRow": 40,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=1684425526&range=B40:F40",
+      "text": "토라! 히! 진조! 셍이! 아마! 신도! 왓쇼이왓쇼이!",
+      "origin": "아토노마츠리",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "variants2024-5",
+      "name": "가치코이 나마콜 코죠",
+      "category": "variants2024",
+      "section": "변종 / 신규 / 기타 믹스 목록",
+      "sourceNumber": 1,
+      "sourceRow": 5,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=744607641&range=B5:F5",
+      "text": "이이타이 코토가 (오시팀) ### 얏빠리 카와이 (오시팀) ###\n스키스키 다이스키 (오시팀) ### 얏토 미츠케타(오시팀) ###\n오레가 우마레테 (오시팀) ### 소레와 ###니 (오시팀) ###\n오레토 잇쇼니 (오시팀) ### 세카이데 이치방 (오시팀) ###\n(오시팀) ###",
+      "origin": "가치코이 코죠 / 다루이히",
+      "note": "",
+      "referenceLabel": "참고 영상 링크",
+      "resources": [
+        {
+          "label": "참고 영상 링크",
+          "url": "https://youtu.be/WF_3p4fJVH4?si=anaYT4O94c4uS7pW&t=130"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "variants2024-6",
+      "name": "가치코이 코죠 영식",
+      "category": "variants2024",
+      "section": "변종 / 신규 / 기타 믹스 목록",
+      "sourceNumber": 2,
+      "sourceRow": 6,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=744607641&range=B6:F6",
+      "text": "###니 데아에타 아노히카라 무네니 이타쿠 코이코코로\n이마 오보에루노와 ###다케 사아 사사게요 다이텐시\n오레가 우마레테 키타 리유 소레와 ###니 데아우 타메\n오레또 잇쇼니 진세 아유모 세카이데 이치방 아이시테루\n아. 이. 시. 테. 루~",
+      "origin": "가치코이 코죠",
+      "note": "",
+      "referenceLabel": "가치코이 코죠 영식",
+      "resources": [
+        {
+          "label": "가치코이 코죠 영식",
+          "url": "https://youtube.com/shorts/Jm5KSXVnaQw?si=c4kD5r_G06iJP_GS"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "variants2024-7",
+      "name": "가치코이 코죠 진",
+      "category": "variants2024",
+      "section": "변종 / 신규 / 기타 믹스 목록",
+      "sourceNumber": 3,
+      "sourceRow": 7,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=744607641&range=B7:F7",
+      "text": "이이타이 코토가 아루케레도 우마쿠 코토바니 데키나쿠테\n스키스키 메오 미테 이에타나라 콘나니 쿠루시쿠 나이노카나\n보쿠가 코레카라 이키루 리유 ##노 에가오가 미타이카라\n보쿠다케노 키미쟈 나이케레도 키미다케노 보쿠데 이타이인다\n이. 타. 이. 인. 다",
+      "origin": "가치코이 코죠",
+      "note": "",
+      "referenceLabel": "가치코이 코죠 진",
+      "resources": [
+        {
+          "label": "가치코이 코죠 진",
+          "url": "https://youtu.be/dcnzuRS3PZ0"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "variants2024-8",
+      "name": "단보 코죠 삼연",
+      "category": "variants2024",
+      "section": "변종 / 신규 / 기타 믹스 목록",
+      "sourceNumber": 4,
+      "sourceRow": 8,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=744607641&range=B8:F8",
+      "text": "노린교, 스이산교, 사카나노 요스가! 👏 오카시이! \n고시히카리! 사사니시키! 이야이야이이야 마테마테마테마테! \n요스이로, 콤바인, 단보노 요스가! 👏 오카시이!",
+      "origin": "용수로 믹스",
+      "note": "",
+      "referenceLabel": "단보 코죠 삼연",
+      "resources": [
+        {
+          "label": "단보 코죠 삼연",
+          "url": "https://youtu.be/HoaP7OexkC8"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "variants2024-9",
+      "name": "동구리타케시 치키파 믹스",
+      "category": "variants2024",
+      "section": "변종 / 신규 / 기타 믹스 목록",
+      "sourceNumber": 5,
+      "sourceRow": 9,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=744607641&range=B9:F9",
+      "text": "사이! 판다! 하시비로코! 우에노 도부츠엔노 라인업푸!",
+      "origin": "치키파 4절로 사용",
+      "note": "",
+      "referenceLabel": "동구리타케시 치키파 믹스",
+      "resources": [
+        {
+          "label": "동구리타케시 치키파 믹스",
+          "url": "https://youtu.be/1UsDm7uQd1k"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "variants2024-10",
+      "name": "멘헤라 코죠",
+      "category": "variants2024",
+      "section": "변종 / 신규 / 기타 믹스 목록",
+      "sourceNumber": 6,
+      "sourceRow": 10,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=744607641&range=B10:F10",
+      "text": "이이타이 코토가 아룬다요! 모라하라 DV 스토커!\n스키스키 다이스키 못토시테! 멘헤라 코죠 고잇쇼니\n와타시가 우마레테 키타 리유 오모타이 아이오 모라우 타메\n와타시토 잇쇼니 케에야쿠 카와소 세카이데 이치방 아이시테네?\n아. 이. 시. 테. 네",
+      "origin": "가치코이 코죠 변종",
+      "note": "",
+      "referenceLabel": "멘헤라 코죠",
+      "resources": [
+        {
+          "label": "멘헤라 코죠",
+          "url": "https://youtu.be/9FrKCHqiU2o"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "variants2024-11",
+      "name": "모 잇카이 연결",
+      "category": "variants2024",
+      "section": "변종 / 신규 / 기타 믹스 목록",
+      "sourceNumber": 7,
+      "sourceRow": 11,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=744607641&range=B11:F11",
+      "text": "모 잇카이! 모 잇카이! (스탠다드 or 일본어 배속)",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "variants2024-12",
+      "name": "묘혼도라이바 발동",
+      "category": "variants2024",
+      "section": "변종 / 신규 / 기타 믹스 목록",
+      "sourceNumber": 8,
+      "sourceRow": 12,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=744607641&range=B12:F12",
+      "text": "묘혼 도라이바! 캇센토비 라이가!\n쟈 쟈 쟈 쟈 바리바리보!\n스토스토스토스토 스토라이파!",
+      "origin": "묘혼투스케 발동",
+      "note": "",
+      "referenceLabel": "바로가기",
+      "resources": [
+        {
+          "label": "바로가기",
+          "url": "https://youtube.com/shorts/OIR1F7yBY9E?si=rZ-25XNoT0lP9UQI"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "variants2024-13",
+      "name": "묘혼투스케 발동 삼연",
+      "category": "variants2024",
+      "section": "변종 / 신규 / 기타 믹스 목록",
+      "sourceNumber": 9,
+      "sourceRow": 13,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=744607641&range=B13:F13",
+      "text": "묘혼투스케! 캇센토비죠쿄! 쟈쟈! 화이보! 와이파! 이야이야~\n묘혼투스케! 캇센토비죠쿄! 쟈쟈! 화이보! 와이파! 이야이야~\n묘혼투스케! 캇센토비죠쿄! 쟈쟈! 화이보! 와이파!",
+      "origin": "구 네키루 SE(~2021)",
+      "note": "",
+      "referenceLabel": "묘혼투스케 발동 삼연",
+      "resources": [
+        {
+          "label": "묘혼투스케 발동 삼연",
+          "url": "https://youtu.be/J0Ra0bMQYbM"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "variants2024-14",
+      "name": "스탠다드 배속 역배속",
+      "category": "variants2024",
+      "section": "변종 / 신규 / 기타 믹스 목록",
+      "sourceNumber": 10,
+      "sourceRow": 14,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=744607641&range=B14:F14",
+      "text": "타이가화이야사이바파이바다이바바이바쟈쟈\n쟈쟈바이바다이바파이바사이바화이야타이가",
+      "origin": "스탠다드 배속",
+      "note": "",
+      "referenceLabel": "참고영상 바로가기",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "variants2024-15",
+      "name": "일본어 배속 역배속",
+      "category": "variants2024",
+      "section": "변종 / 신규 / 기타 믹스 목록",
+      "sourceNumber": 11,
+      "sourceRow": 15,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=744607641&range=B15:F15",
+      "text": "토라히진조셍이아마신도캇센토비죠쿄토비캇센신도아마셍이진조히!",
+      "origin": "일본어 배속",
+      "note": "",
+      "referenceLabel": "참고영상 바로가기",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "variants2024-16",
+      "name": "세계평화 믹스",
+      "category": "variants2024",
+      "section": "변종 / 신규 / 기타 믹스 목록",
+      "sourceNumber": 12,
+      "sourceRow": 16,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=744607641&range=B16:F16",
+      "text": "와! X6 와루도 피스! 이노리! 호토케! 히카쿠카! 도토쿠! 지젠카츠도! 달라이 라마!",
+      "origin": "유우키가 타리나이",
+      "note": "",
+      "referenceLabel": "세계평화 믹스",
+      "resources": [
+        {
+          "label": "세계평화 믹스",
+          "url": "https://youtu.be/-rT9mad_9xk"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "variants2024-17",
+      "name": "세계평화 믹스 풀",
+      "category": "variants2024",
+      "section": "변종 / 신규 / 기타 믹스 목록",
+      "sourceNumber": 13,
+      "sourceRow": 17,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=744607641&range=B17:F17",
+      "text": "와! X6 와루도 피스! 이노리! 호토케! 히카쿠카! 도토쿠! 지젠카츠도! 달라이 라마! 이이쿠니 츠쿠로 가마쿠라 바쿠후!",
+      "origin": "세계 평화 믹스",
+      "note": "",
+      "referenceLabel": "세계평화 믹스 풀",
+      "resources": [
+        {
+          "label": "세계평화 믹스 풀",
+          "url": "https://youtu.be/nDWEDWgeBhQ"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "variants2024-18",
+      "name": "쌀 믹스",
+      "category": "variants2024",
+      "section": "변종 / 신규 / 기타 믹스 목록",
+      "sourceNumber": 14,
+      "sourceRow": 18,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=744607641&range=B18:F18",
+      "text": "마이 마이 마이 마이 니혼마이\n하쿠마이 겐마이 킨가마이\n고시히카리 고시히카리\n오레노 ○○니 히토메보레!",
+      "origin": "빵 믹스",
+      "note": "",
+      "referenceLabel": "바로가기",
+      "resources": [
+        {
+          "label": "바로가기",
+          "url": "https://www.youtube.com/shorts/DnmBGAzovgU?si=WgisfIsryyO6HDNe"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "variants2024-19",
+      "name": "역 세계평화 믹스",
+      "category": "variants2024",
+      "section": "변종 / 신규 / 기타 믹스 목록",
+      "sourceNumber": 15,
+      "sourceRow": 19,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=744607641&range=B19:F19",
+      "text": "다! X6 달라이 라마! 지젠카츠도! 도토쿠! 히카후카! 호토케! 이노리! 와루도 피스!",
+      "origin": "세계 평화 믹스",
+      "note": "",
+      "referenceLabel": "역 세계평화 믹스",
+      "resources": [
+        {
+          "label": "역 세계평화 믹스",
+          "url": "https://youtu.be/t15uLAZNk5I"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "variants2024-20",
+      "name": "원장 배속 믹스",
+      "category": "variants2024",
+      "section": "변종 / 신규 / 기타 믹스 목록",
+      "sourceNumber": 16,
+      "sourceRow": 20,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=744607641&range=B20:F20",
+      "text": "화이보와이파화마쟈스파화이파쿠파이에스쿠레이파!",
+      "origin": "원장 믹스",
+      "note": "",
+      "referenceLabel": "원장 배속 믹스",
+      "resources": [
+        {
+          "label": "원장 배속 믹스",
+          "url": "https://youtu.be/y8tNH7sI0_s"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "variants2024-21",
+      "name": "이나즈마 일레븐 믹스",
+      "category": "variants2024",
+      "section": "변종 / 신규 / 기타 믹스 목록",
+      "sourceNumber": 17,
+      "sourceRow": 21,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=744607641&range=B21:F21",
+      "text": "키타 키타 키타 키타 굿또 키타 타이가 타이가 타이가 도라이브\n화이야 화이야 토네이도 이카리노 텟츠이 이엣타이가!\n쟈쟈 쟈쟈 데스 스피어 스토 스토 스토 스토라이커\n키-라 필즈 곳또 브레이크 그란도 화이야 이그니션!",
+      "origin": "캡틴 츠바사 믹스",
+      "note": "",
+      "referenceLabel": "이나즈마 일레븐 믹스",
+      "resources": [
+        {
+          "label": "이나즈마 일레븐 믹스",
+          "url": "https://youtu.be/sVryjsw1Ydk"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "variants2024-22",
+      "name": "토키오리 머메이드 믹스",
+      "category": "variants2024",
+      "section": "변종 / 신규 / 기타 믹스 목록",
+      "sourceNumber": 18,
+      "sourceRow": 22,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=744607641&range=B22:F22",
+      "text": "죠쿄! 토비! 캇센! 신도! 아마! 셍이! 신도진조히! 토라! 히! 토라! 히! 죠쿄죠쿄죠쿄죠쿄! 토라히진조셍이! 아마! 신도! 캇센! 토비! 죠쿄! 쵸! 우미우! 마이! 노죠!",
+      "origin": "스타 샤인 파크",
+      "note": "",
+      "referenceLabel": "토키오리 머메이드 믹스",
+      "resources": [
+        {
+          "label": "토키오리 머메이드 믹스",
+          "url": "https://youtube.com/shorts/rXiXWQgqIug?si=PH07Dubus6pqnFSN"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "variants2024-23",
+      "name": "못또 못또",
+      "category": "variants2024",
+      "section": "변종 / 신규 / 기타 믹스 목록",
+      "sourceNumber": 19,
+      "sourceRow": 23,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=744607641&range=B23:F23",
+      "text": "아이 캔 플라이! 유 캔 플라이!\n위 캔 플라이! 못또못또! (반복)",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "참고영상 바로가기",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "variants2024-24",
+      "name": "와카게노 이타리",
+      "category": "variants2024",
+      "section": "변종 / 신규 / 기타 믹스 목록",
+      "sourceNumber": 20,
+      "sourceRow": 24,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=744607641&range=B24:F24",
+      "text": "와카게노~ 이타리토~ \n이완 바카리노 겡끼요사, 아이!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "와카게노 이타리",
+      "resources": [
+        {
+          "label": "와카게노 이타리",
+          "url": "https://www.youtube.com/shorts/2x_r84j2ckQ"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "variants2024-25",
+      "name": "쯔나가리 타이가",
+      "category": "variants2024",
+      "section": "변종 / 신규 / 기타 믹스 목록",
+      "sourceNumber": 21,
+      "sourceRow": 25,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=744607641&range=B25:F25",
+      "text": "쯔나가리 타이! 쯔나가리 타이! 얏빠리 ###또 쯔나가리 타이! 쯔나가리 타이! 쯔나가리 타이! 쯔나가리타이까라 쯔나가리 타이가! 화이야! 사이바! 파이바 다이바! 바이바! 쟈쟈! 화이보! 인죠! 쟈스파! 비브라루! 캇센! 이엣 나루다 화보리아스파!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "쯔나가리 타이가",
+      "resources": [
+        {
+          "label": "쯔나가리 타이가",
+          "url": "https://youtu.be/mOkl8qBfifM"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "variants2024-26",
+      "name": "전조 믹스",
+      "category": "variants2024",
+      "section": "변종 / 신규 / 기타 믹스 목록",
+      "sourceNumber": 22,
+      "sourceRow": 26,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=744607641&range=B26:F26",
+      "text": "테! X6 텐쵸스루죠!테! X6 텐쵸스루죠!\n텐쵸! X6 텐쵸스루죠!\n라스사비 텐쵸~!",
+      "origin": "카와이다케쟈 다메데스까",
+      "note": "",
+      "referenceLabel": "전조 믹스",
+      "resources": [
+        {
+          "label": "전조 믹스",
+          "url": "https://www.tiktok.com/@otakuhaisyakirai/video/7426326640138915090"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "variants2024-27",
+      "name": "원장 운치",
+      "category": "variants2024",
+      "section": "변종 / 신규 / 기타 믹스 목록",
+      "sourceNumber": 23,
+      "sourceRow": 27,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=744607641&range=B27:F27",
+      "text": "화이보 와이파! 와와와와 와이파! 화마 쟈스파! 쟈쟈쟈쟈 쟈스파!\n화이파 쿠파! 쿠쿠쿠쿠 쿠파! 이에스 쿠레이파! 이에 이에스 쿠레이파!",
+      "origin": "원장 믹스 + 운치화(化)",
+      "note": "",
+      "referenceLabel": "원장 운치",
+      "resources": [
+        {
+          "label": "원장 운치",
+          "url": "https://youtube.com/shorts/bEpGFm_aQ4I?si=xCvfW_i6feXA1CXX"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "variants2024-28",
+      "name": "야미 운치",
+      "category": "variants2024",
+      "section": "변종 / 신규 / 기타 믹스 목록",
+      "sourceNumber": 24,
+      "sourceRow": 28,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=744607641&range=B28:F28",
+      "text": "라이가 파이타 라라라라 라이가! 사이다 화인다 사사사사 사이다!\n도라이바 베이베! 도도도도 도라이바! 쟈쟈! 쟈쟈! 바리바리보! \n스토스토스토스토 스토라이파!",
+      "origin": "야미 믹스 + 운치화(化)",
+      "note": "",
+      "referenceLabel": "야미 운치",
+      "resources": [
+        {
+          "label": "야미 운치",
+          "url": "https://youtube.com/shorts/2DON54Jgt2s?si=p0YFicgmYSsrOd4r"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "variants2024-29",
+      "name": "단손 믹스",
+      "category": "variants2024",
+      "section": "변종 / 신규 / 기타 믹스 목록",
+      "sourceNumber": 25,
+      "sourceRow": 29,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=744607641&range=B29:F29",
+      "text": "단손! 휘자키! 투자 데사 자콘사!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "variants2025-5",
+      "name": "타케밍 오리지널",
+      "category": "variants2025",
+      "section": "변종 / 신규 / 기타 믹스 목록",
+      "sourceNumber": 1,
+      "sourceRow": 5,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=417343997&range=B5:F5",
+      "text": "쟈쟈! 화이보! 와이파! 헤루세이!\n카이저! 바모스! 이자나기! 이엣 이자나미!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "바로가기(스탠다드 끝나고)",
+      "resources": [
+        {
+          "label": "바로가기(스탠다드 끝나고)",
+          "url": "https://x.com/motimoti_1467/status/1532907471005974528"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "variants2025-6",
+      "name": "하나비",
+      "category": "variants2025",
+      "section": "변종 / 신규 / 기타 믹스 목록",
+      "sourceNumber": 2,
+      "sourceRow": 6,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=417343997&range=B6:F6",
+      "text": "고! 욘! 산니이치!\n키쿠! 보탄! 타키! 하치!\n센린 요우라쿠 카무로기쿠!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "바로가기",
+      "resources": [
+        {
+          "label": "바로가기",
+          "url": "https://youtube.com/shorts/J0bZHSwedkg?si=qSbhVmk853bLIOEm"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "variants2025-7",
+      "name": "이로하우타 믹스",
+      "category": "variants2025",
+      "section": "변종 / 신규 / 기타 믹스 목록",
+      "sourceNumber": 3,
+      "sourceRow": 7,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=417343997&range=B7:F7",
+      "text": "텐카무소노 오타케비데\n요우카란만 사키마코레\n쿄란레이부노 나노모토니\n사가세테 미세요 아이노 하나",
+      "origin": "아토노마츠리 / 이로하우타 코죠",
+      "note": "",
+      "referenceLabel": "바로가기(35초부터)",
+      "resources": [
+        {
+          "label": "바로가기(35초부터)",
+          "url": "https://x.com/uN1h5/status/1849786238233989505"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "variants2025-8",
+      "name": "이로하우타 코죠",
+      "category": "variants2025",
+      "section": "변종 / 신규 / 기타 믹스 목록",
+      "sourceNumber": 4,
+      "sourceRow": 8,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=417343997&range=B8:F8",
+      "text": "이로하니 오에도 치리누루오\n와가요 다레조 츠네나란\n우이노 오쿠야마 쿄우 코에테\n아사키 유메미지 요이모세즈\n텐카모소노 오타케비데\n고노 요가 오와루 소노히마데\n쿄란레이부노 나노모토니\n사가세테 미세마스 아이노 하나",
+      "origin": "이로하우타 믹스의 원본",
+      "note": "",
+      "referenceLabel": "바로가기",
+      "resources": [
+        {
+          "label": "바로가기",
+          "url": "https://youtube.com/shorts/-M9vFTj_6L8?si=qYmTVIvUFsjI1411"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "variants2025-9",
+      "name": "하나아라시 믹스",
+      "category": "variants2025",
+      "section": "변종 / 신규 / 기타 믹스 목록",
+      "sourceNumber": 5,
+      "sourceRow": 9,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=417343997&range=B9:F9",
+      "text": "사쿠라! 츠바키! 아야메! 쿠로유리!\n카에데! 스이렌카키츠바타!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "바로가기",
+      "resources": [
+        {
+          "label": "바로가기",
+          "url": "https://www.tiktok.com/@zennipponchekitarinai/video/7237105936576367874"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "variants2025-10",
+      "name": "도이치 3연",
+      "category": "variants2025",
+      "section": "변종 / 신규 / 기타 믹스 목록",
+      "sourceNumber": 6,
+      "sourceRow": 10,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=417343997&range=B10:F10",
+      "text": "티거! 포이엘! 쿤스트! 피버!\n타우쳐! 슈빙구! 훼미화자! 휘리겐!\n바자티건! 제윤구화! 게틴! 봐이나하텐!\n앗셴풋텔! 분다란드! 훈케! 후란메!\n포라-스셰테룬! 푸레야-덴! 헤르만칼츠!\n칼 하인츠 슈나이더!",
+      "origin": "도이치어 믹스",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "variants2025-11",
+      "name": "쇼트 가치코이 코죠",
+      "category": "variants2025",
+      "section": "변종 / 신규 / 기타 믹스 목록",
+      "sourceNumber": 7,
+      "sourceRow": 11,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=417343997&range=B11:F11",
+      "text": "\"이이타이 코토가 아룬다요 얏빠리 ###와 카와이이요\n스키스키 다이스키 얏빠스키세카이데 이치방 아이시테루\n아. 이. 시. 테. 루~\"",
+      "origin": "가치코이 코죠",
+      "note": "",
+      "referenceLabel": "바로가기",
+      "resources": [
+        {
+          "label": "바로가기",
+          "url": "https://youtube.com/shorts/iG42IVW6hKY?si=MSyfmm7vCEmcQnPP"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "variants2025-12",
+      "name": "오치사비 간밧떼",
+      "category": "variants2025",
+      "section": "변종 / 신규 / 기타 믹스 목록",
+      "sourceNumber": 8,
+      "sourceRow": 12,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=417343997&range=B12:F12",
+      "text": "### 오치사비 간밧떼!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "바로가기",
+      "resources": [
+        {
+          "label": "바로가기",
+          "url": "https://youtube.com/shorts/kE24LvuynfE?si=6bRveZ63MGq9i4BJ"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "variants2025-13",
+      "name": "일체대 믹스",
+      "category": "variants2025",
+      "section": "변종 / 신규 / 기타 믹스 목록",
+      "sourceNumber": 9,
+      "sourceRow": 13,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=417343997&range=B13:F13",
+      "text": "렛츠-고 닛타이다이 \n닛타다이 닛타다이 닛타다이 후!\n닛타다이 닛타다이 닛타다이 후!\n닛타다이 닛타다이 닛타다이 후!\n렛츠-고 닛타이다이!",
+      "origin": "하레토케 앗파레 재패니즈",
+      "note": "",
+      "referenceLabel": "바로가기",
+      "resources": [
+        {
+          "label": "바로가기",
+          "url": "https://youtube.com/shorts/UH7X4Jj8CgM?si=0l8zU44WSMgS0GN2"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "variants2025-14",
+      "name": "포르투갈어 믹스",
+      "category": "variants2025",
+      "section": "변종 / 신규 / 기타 믹스 목록",
+      "sourceNumber": 10,
+      "sourceRow": 14,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=417343997&range=B14:F14",
+      "text": "(발동)바모스카레라!\n디구루 포크 아루치휘샤루 피브라\n페스카도라 뷔브라사오 아루고다오\n보아루 에쿠스쿠루일!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "바로가기",
+      "resources": [
+        {
+          "label": "바로가기",
+          "url": "https://youtube.com/shorts/yRE2FqwvGj4?si=s28wbWR_jbAiK5xP"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "variants2025-15",
+      "name": "역포르투갈어 믹스",
+      "category": "variants2025",
+      "section": "변종 / 신규 / 기타 믹스 목록",
+      "sourceNumber": 11,
+      "sourceRow": 15,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=417343997&range=B15:F15",
+      "text": "(발동)에쿠스쿠루일!\n보아루 아루고다오 뷔브라사오 페스카도라\n피브라 아루치휘샤루 포크\n디구루 바모스카레라!",
+      "origin": "샤우트 아웃트로",
+      "note": "",
+      "referenceLabel": "바로가기",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "variants2025-16",
+      "name": "역우라스페",
+      "category": "variants2025",
+      "section": "변종 / 신규 / 기타 믹스 목록",
+      "sourceNumber": 12,
+      "sourceRow": 16,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=417343997&range=B16:F16",
+      "text": "(발동)마라비쟈스!\n파이스데라스 에스판시온 세니시엔타 앙헤르 레노\n나비다 디오사 시레나 비브라루 부조 피브라\n훼고 티구레 바- 모스!",
+      "origin": "우라스페",
+      "note": "",
+      "referenceLabel": "바로가기",
+      "resources": [],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "variants2025-17",
+      "name": "푼푸쿠 사무라이",
+      "category": "variants2025",
+      "section": "변종 / 신규 / 기타 믹스 목록",
+      "sourceNumber": 13,
+      "sourceRow": 17,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=417343997&range=B17:F17",
+      "text": "푼푸쿠 사무라이 돗치 이쿠\n푼푸쿠 사무라이 돗치 이쿠\n푼푸쿠 사무라이 돗치 이쿠\n푼푸쿠 사무라이 서쿠루 케이!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "바로가기",
+      "resources": [
+        {
+          "label": "바로가기",
+          "url": "https://youtu.be/jwaF4Vg4tKY?si=x-ooGRe7VWntFI4n&t=56"
+        }
+      ],
+      "ingredients": [],
+      "example": ""
+    },
+    {
+      "id": "combos-5",
+      "name": "히아신스 콤보",
+      "category": "combos",
+      "section": "각종 믹스 콤보 목록",
+      "sourceNumber": 1,
+      "sourceRow": 5,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=2038710783&range=B5:H5",
+      "text": "우랴오이! X4 👏 👏👏 👏👏 쟈-이쿠죠!\n타이가! 화이야! 사이바! 파이바! 다이바! 바이바! 쟈-쟈!\n토라! 히! 진조! 셍이! 아마! 신도! 캇-센!\n챠페! 아페! 카라! 키나! 라라! 투스케! 묘혼투스케!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [],
+      "ingredients": [
+        "기본 믹스 발동",
+        "스탠다드 믹스",
+        "일본어 믹스",
+        "아이누어 믹스"
+      ],
+      "example": "히아신스"
+    },
+    {
+      "id": "combos-6",
+      "name": "니게로! 콤보",
+      "category": "combos",
+      "section": "각종 믹스 콤보 목록",
+      "sourceNumber": 2,
+      "sourceRow": 6,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=2038710783&range=B6:H6",
+      "text": "우랴오이! X4 👏 👏👏 👏👏 쟈-이쿠죠!\n타이가! 화이야! 사이바! 파이바! 다이바! 바이바! 쟈-쟈!\n토라! 히! 진조! 셍이! 아마! 신도! 캇-센!\n챠페! 아페! 카라! 키나! 라라! 투스케! 위스페! 케시! 시스파~",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [],
+      "ingredients": [
+        "기본 믹스 발동",
+        "스탠다드 믹스",
+        "일본어 믹스",
+        "아이누어 믹스 풀"
+      ],
+      "example": "니게로!"
+    },
+    {
+      "id": "combos-7",
+      "name": "에이에이오! 콤보",
+      "category": "combos",
+      "section": "각종 믹스 콤보 목록",
+      "sourceNumber": 3,
+      "sourceRow": 7,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=2038710783&range=B7:H7",
+      "text": "위스페 케시 챠페챠페챠페 챠페아페카라키나 카라아페 챠페\n죠쿄토비죠쿄 토라토라토라 토라히진조셍이아마신도캇센\n\n진조 화이야 화이보 와이파 타이가 타이가 타타타타 타이가\n챠페아페 카라키나 챠페아페 카라키나 묘혼투스케! 👏 와이파!\n화이야 화이야 토라토라 카라키나 챠페아페 화마 아마아마 쟈스파\n토라타이가 토라타이가 진조 셍이 이엣타이가!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [],
+      "ingredients": [
+        "아이누어 일본어 가변",
+        "가변산렌"
+      ],
+      "example": "에이에이오!"
+    },
+    {
+      "id": "combos-8",
+      "name": "샤우트 콤보",
+      "category": "combos",
+      "section": "각종 믹스 콤보 목록",
+      "sourceNumber": 4,
+      "sourceRow": 8,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=2038710783&range=B8:H8",
+      "text": "우랴오이! X4 👏 👏👏 👏👏 게-엔비아!\n티거! 포이엘! 쿤스트! 피버! (캔슬)\n우랴오이! X4 👏 👏👏 👏👏 게-엔비아!\n티거! 포이엘! 쿤스트! 👏 👏👏 👏👏 안디아모!\n티구레! 포코! 레플리칸테! 피브라! 바론바로! 비브라멘토! \n테크노보라레! 아스트랏시오네!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [],
+      "ingredients": [
+        "기본 믹스 발동",
+        "도이치어 믹스",
+        "도이치어 믹스",
+        "이태리어 믹스 풀"
+      ],
+      "example": "샤우트"
+    },
+    {
+      "id": "combos-9",
+      "name": "렌아이 쿠노이치 콤보",
+      "category": "combos",
+      "section": "각종 믹스 콤보 목록",
+      "sourceNumber": 5,
+      "sourceRow": 9,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=2038710783&range=B9:H9",
+      "text": "토라토라토라토라X3 토라히! 진조! 셍이! 아마! 신도! 캇센! 토비! 죠쿄!\n모 잇카이! 모 잇카이!\n토라히진조셍이아마신도캇센!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [],
+      "ingredients": [
+        "토라히 일본어 믹스",
+        "모 잇카이 연결",
+        "일본어 믹스 배속"
+      ],
+      "example": "렌아이 쿠노이치"
+    },
+    {
+      "id": "combos-10",
+      "name": "여름에게 콤보",
+      "category": "combos",
+      "section": "각종 믹스 콤보 목록",
+      "sourceNumber": 6,
+      "sourceRow": 10,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=2038710783&range=B10:H10",
+      "text": "우랴오이! X4 👏 👏👏 👏👏 쟈-이쿠죠!\n라이온 토라 치타! 라타라타 라토라타!\n사이 고릴라 죠! 사고죠~ 사고죠~\n에요(에요) 에요(에요) 에요(에요) 에요(에요) 캡사이신테 싯떼루?\n에요 카타데 시보칸!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [],
+      "ingredients": [
+        "기본 믹스 발동",
+        "치키파 믹스 풀"
+      ],
+      "example": "여름에게"
+    },
+    {
+      "id": "combos-11",
+      "name": "아이돌라이프부스터팩 콤보",
+      "category": "combos",
+      "section": "각종 믹스 콤보 목록",
+      "sourceNumber": 7,
+      "sourceRow": 11,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=2038710783&range=B11:H11",
+      "text": "우랴오이! X4 👏 👏👏 👏👏 바-모스!\n티구레! 훼고! 시베루! 피브라! 부조! 비브라루! 헤루세이!\n보라레! 림피아 파라부리사스!\n칼! 하인츠! 슈나이더!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [],
+      "ingredients": [
+        "기본 믹스 발동",
+        "스페인어 믹스 풀",
+        "도이치어 믹스 풀(후렴만)"
+      ],
+      "example": "아이돌라이프부스터팩"
+    },
+    {
+      "id": "combos-12",
+      "name": "슈팅 스타 콤보",
+      "category": "combos",
+      "section": "각종 믹스 콤보 목록",
+      "sourceNumber": 8,
+      "sourceRow": 12,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=2038710783&range=B12:H12",
+      "text": "우랴오이! X4 아~ 욧샤 이쿠죠!\n타이가! 화이야! 사이바! 파이바! 다이바! 바이바! 쟈-쟈!\n토라! 히! 진조! 셍이! 아마! 신도! 캇센토비죠쿄!\n챠페! 아페! 카라! 키나! 라라! 투스케! 묘혼투스케!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [],
+      "ingredients": [
+        "48식 발동",
+        "스탠다드 믹스",
+        "48식 일본어 믹스",
+        "아이누어 믹스"
+      ],
+      "example": "슈팅 스타"
+    },
+    {
+      "id": "combos-13",
+      "name": "마네쥬 콤보",
+      "category": "combos",
+      "section": "각종 믹스 콤보 목록",
+      "sourceNumber": 9,
+      "sourceRow": 13,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=2038710783&range=B13:H13",
+      "text": "우랴오이! X4 👏 👏👏 👏👏 쟈-이쿠죠!\n타이가! 화이야! 사이바! 파이바! 다이바! 바이바! 쟈-쟈!\n화이보! 와이파! 화마! 쟈스파! 화이파! 쿠파! 이에스쿠레이파!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [],
+      "ingredients": [
+        "기본 믹스 발동",
+        "스탠다드 믹스",
+        "원장 믹스"
+      ],
+      "example": "마네쥬"
+    },
+    {
+      "id": "combos-14",
+      "name": "마하 드라이브 타임 콤보",
+      "category": "combos",
+      "section": "각종 믹스 콤보 목록",
+      "sourceNumber": 10,
+      "sourceRow": 14,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=2038710783&range=B14:H14",
+      "text": "우랴오이! X4 👏 👏👏 👏👏 쟈-이쿠죠!\n타이가! 화이야! 사이바! 파이바! 다이바! 바이바! 쟈-쟈!\n토라! 히! 진조! 셍이! 아마! 신도! 캇-센!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [],
+      "ingredients": [
+        "기본 믹스 발동",
+        "스탠다드 믹스",
+        "일본어 믹스"
+      ],
+      "example": "마하 드라이브 타임"
+    },
+    {
+      "id": "combos-15",
+      "name": "키라키라 포지티브 콤보",
+      "category": "combos",
+      "section": "각종 믹스 콤보 목록",
+      "sourceNumber": 11,
+      "sourceRow": 15,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=2038710783&range=B15:H15",
+      "text": "우랴오이! X4 👏 👏👏 👏👏 쟈-이쿠죠!\n토라! 히! 진조! 셍이! 아마! 신도! 캇-센!\n챠페! 아페! 카라! 키나! 라라! 투스케! 묘혼투스케!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [],
+      "ingredients": [
+        "기본 믹스 발동",
+        "일본어 믹스",
+        "아이누어 믹스"
+      ],
+      "example": "키라키라 포지티브"
+    },
+    {
+      "id": "combos-16",
+      "name": "섬광 8 / 48계 곡들 콤보",
+      "category": "combos",
+      "section": "각종 믹스 콤보 목록",
+      "sourceNumber": 12,
+      "sourceRow": 16,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=2038710783&range=B16:H16",
+      "text": "\"우랴오이! X4 👏 👏👏 👏👏 쟈-이쿠죠!\n타이가! 화이야! 사이바! 파이바! 다이바! 바이바! 쟈-쟈!\n토라! 히! 진조! 셍이! 아~ 샤 이쿠죠!\n타이가! 화이야! 사이바! 파이바! 다이바! 바이바! 쟈-쟈!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [],
+      "ingredients": [
+        "기본 믹스 발동",
+        "스탠다드 믹스",
+        "일본어 믹스",
+        "스탠다드 믹스"
+      ],
+      "example": "섬광 8 / 48계 곡들\n일본발 정보에서 2.5연이\n언급되면 이 콤보입니다"
+    },
+    {
+      "id": "combos-17",
+      "name": "콜 사이고마데 이에루카나 콤보",
+      "category": "combos",
+      "section": "각종 믹스 콤보 목록",
+      "sourceNumber": 13,
+      "sourceRow": 17,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=2038710783&range=B17:H17",
+      "text": "타이가화이야사이바파이바다이바바이바쟈쟈!\n토라히진조셍이아마신도캇센!\n챠페아페카라키나라라투스케위스파!\n화이보와이파화마쟈스파화이파쿠파이에스쿠레이파!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [],
+      "ingredients": [
+        "스탠다드 배속",
+        "일본어 배속",
+        "아이누어 배속",
+        "원장 배속"
+      ],
+      "example": "콜 사이고마데 이에루카나"
+    },
+    {
+      "id": "combos-18",
+      "name": "VS(데비안) 콤보",
+      "category": "combos",
+      "section": "각종 믹스 콤보 목록",
+      "sourceNumber": 14,
+      "sourceRow": 18,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=2038710783&range=B18:H18",
+      "text": "화이보 와이파! 와와와와 와이파! 화마 쟈스파! 쟈쟈쟈쟈 쟈스파!\n화이파 쿠파! 쿠쿠쿠쿠 쿠파! 이에스 쿠레이파! 이에 이에스 쿠레이파!\n라이가 파이타 라라라라 라이가! 사이다 화인다 사사사사 사이다!\n도라이바 베이베! 도도도도 도라이바! 쟈쟈! 바리보! 스토라이퍼!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [],
+      "ingredients": [
+        "원장 운치",
+        "야미 운치"
+      ],
+      "example": "VS(데비안)"
+    },
+    {
+      "id": "combos-19",
+      "name": "아토노마츠리 콤보",
+      "category": "combos",
+      "section": "각종 믹스 콤보 목록",
+      "sourceNumber": 15,
+      "sourceRow": 19,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/edit#gid=2038710783&range=B19:H19",
+      "text": "사쿠라! 츠바키! 아야메! 쿠로유리!\n카에데! 스이렌! 카키츠바타!\n키쿠! 보탄! 타키! 하치!\n센린 요우라쿠 카무로기쿠!",
+      "origin": "",
+      "note": "",
+      "referenceLabel": "",
+      "resources": [],
+      "ingredients": [
+        "하나아라시 믹스",
+        "하나비 믹스"
+      ],
+      "example": "아토노마츠리"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f8f9fc">
+  <meta name="description" content="국내 라이브 아이돌 콜·믹스 가이드. 이름, 기억나는 구절, 초성으로 찾고 큰 글씨로 읽어보세요.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <title>콜·믹스 사전</title>
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./styles.css">
+  <script>
+    try { const p = JSON.parse(localStorage.getItem('mixcall.preferences') || '{}');
+      document.documentElement.dataset.theme = p.theme || 'auto';
+      if (Number.isFinite(p.fontSize)) document.documentElement.style.setProperty('--chant-size', Math.max(18, Math.min(34, p.fontSize)) / 16 + 'rem');
+    } catch { document.documentElement.dataset.theme = 'auto'; }
+  </script>
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#results">검색 결과로 건너뛰기</a>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="콜·믹스 사전 홈"><span class="brand-mark" aria-hidden="true">M</span><span>콜·믹스 <b>사전</b></span></a>
+    <button class="quiet" id="settings-open">읽기 설정 <span aria-hidden="true">Aa</span></button>
+  </header>
+  <main class="workspace">
+    <section class="search-area" aria-labelledby="search-heading">
+      <div class="heading-row"><h1 id="search-heading">기억나는 한 구절로 찾기</h1><span id="offline-status" class="status" hidden>오프라인</span></div>
+      <p class="intro" id="data-summary">콜·믹스 자료를 불러오고 있습니다.</p>
+      <form role="search" id="search-form" autocomplete="off">
+        <div class="searchbox"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg>
+          <label class="sr-only" for="query">믹스명, 팀명, 구절 또는 초성 검색</label>
+          <input id="query" type="search" placeholder="믹스명, 팀명, 기억나는 구절…" enterkeyhint="search" autocapitalize="none" spellcheck="false">
+          <button id="clear-query" class="icon-button" type="button" aria-label="검색어 지우기" hidden>×</button>
+        </div>
+      </form>
+      <div class="search-hints"><span>이렇게 찾아보세요</span><button data-query="가변산렌">가변산렌</button><button data-query="빵 믹스">빵 믹스</button><button data-query="미야미">미야미</button><button data-query="ㅎㄷ">ㅎㄷ</button></div>
+    </section>
+    <section class="browse" aria-label="콜·믹스 찾아보기">
+      <div class="filterbar">
+        <div class="view-switch" role="group" aria-label="전체 또는 즐겨찾기"><button id="all-view" aria-pressed="true">전체</button><button id="saved-view" aria-pressed="false">즐겨찾기 <span id="saved-count">0</span></button></div>
+        <label class="category-field"><span class="sr-only">분류 선택</span><select id="category"><option value="all">전체 분류</option></select></label>
+      </div>
+      <div id="kind-filters" class="kind-filters" role="group" aria-label="종류 필터"><button data-kind="all" aria-pressed="true">모든 종류</button><button data-kind="intro" aria-pressed="false">발동</button><button data-kind="kojo" aria-pressed="false">코죠</button><button data-kind="call" aria-pressed="false">나마콜·추임새</button><button data-kind="language" aria-pressed="false">언어 계열</button><button data-kind="combo" aria-pressed="false">콤보</button></div>
+      <div class="result-toolbar"><p id="result-count" role="status" aria-live="polite">불러오는 중…</p><label class="sort-field"><span class="sr-only">정렬 순서</span><select id="sort"><option value="source">원본 순</option><option value="name">가나다 순</option></select></label></div>
+      <div id="active-category" class="category-note" hidden></div>
+      <div id="results" class="results" tabindex="-1"></div>
+      <div id="empty" class="empty" hidden><h2 id="empty-title">검색 결과가 없습니다.</h2><p id="empty-text">더 짧은 구절로 검색하거나 분류를 바꿔보세요.</p><div id="suggestions"></div><button class="secondary" id="reset-filters">전체 항목 보기</button></div>
+      <div id="load-error" class="empty" hidden><h2>자료를 불러오지 못했습니다.</h2><p>인터넷 연결을 확인한 후 다시 시도해 주세요.</p><button class="primary" id="retry-load">다시 불러오기</button></div>
+      <button class="secondary more-button" id="load-more" hidden>더 보기</button>
+    </section>
+    <footer class="footer"><p>원문·참고 영상 <a id="source-link" href="https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/htmlview#gid=1899659035" target="_blank" rel="noopener noreferrer">콜 / 믹스 기본 가이드 ↗</a></p><p id="source-date"></p><p class="source-notice">원본 안내: 영상과 텍스트가 다르면 텍스트를 우선합니다.</p></footer>
+  </main>
+
+  <dialog id="reader" class="reader" aria-labelledby="reader-title">
+    <header class="reader-top"><span class="reader-label">콜 읽기</span><button id="reader-close" class="close-button" aria-label="읽기 닫기">닫기 <span aria-hidden="true">×</span></button></header>
+    <div class="reader-scroll" id="reader-scroll"><div class="reader-content">
+      <div id="reader-tags" class="tags"></div><h2 id="reader-title"></h2><p id="reader-origin" class="reader-origin"></p>
+      <div class="reader-actions"><button id="reader-save" class="secondary">☆ 즐겨찾기</button><button id="reader-copy" class="secondary">내용 복사</button><button id="reader-share" class="secondary">공유</button></div>
+      <div id="reader-components" class="components" hidden></div>
+      <div class="read-controls"><div class="segmented" role="group" aria-label="읽기 방식"><button id="read-mode" aria-pressed="true">읽기</button><button id="practice-mode" aria-pressed="false">한 줄씩 연습</button></div><button id="original-toggle" class="quiet" aria-pressed="false">원문 보기</button></div>
+      <p id="name-applied" class="small-note" hidden></p>
+      <div id="chant" class="chant" aria-label="콜 전문"></div>
+      <div id="practice-controls" class="practice-controls" hidden><p id="practice-progress" role="status"></p><button id="reveal-line" class="primary">첫 구절 보기</button><button id="restart-practice" class="quiet">다시 연습</button></div>
+      <p id="reading-note" class="small-note">읽기 쉽게 줄을 나눴습니다. 실제 박자는 참고 영상을 확인하세요.</p>
+      <div id="reader-note" class="reader-note" hidden></div>
+      <section id="reader-resources" class="reader-section"></section>
+      <section id="reader-related" class="reader-section"></section>
+      <details class="source-details"><summary>원본 위치·표기 확인</summary><div id="reader-sources"></div></details>
+    </div></div>
+  </dialog>
+
+  <dialog id="settings" class="settings" aria-labelledby="settings-title"><div class="settings-inner">
+    <div class="heading-row"><h2 id="settings-title">편하게 읽기</h2><button id="settings-close" class="icon-button" aria-label="설정 닫기">×</button></div>
+    <fieldset><legend>콜 글자 크기</legend><div class="font-control"><button id="font-smaller" class="secondary" aria-label="글자 작게">A−</button><output id="font-label">22px</output><button id="font-larger" class="secondary" aria-label="글자 크게">A＋</button></div><p class="font-preview">타이가! 화이야! 와이파!</p></fieldset>
+    <fieldset><legend>화면</legend><div id="theme-controls" class="segmented" role="group" aria-label="화면 테마"><button data-theme="auto">자동</button><button data-theme="light">밝게</button><button data-theme="dark">어둡게</button></div></fieldset>
+    <fieldset><legend><label for="oshi-name">콜에 넣을 이름</label></legend><input id="oshi-name" type="text" maxlength="24" placeholder="예: 해온" autocomplete="off"><p class="small-note">원문의 ##·### 자리에만 적용됩니다. 원문 보기는 그대로 유지됩니다.</p></fieldset>
+    <details><summary>아이폰 홈 화면에 추가하기</summary><p>Safari의 공유 버튼 → ‘홈 화면에 추가’를 선택하세요. 한 번 불러온 뒤에는 인터넷 없이도 검색하고 읽을 수 있습니다.</p></details>
+    <p class="small-note">즐겨찾기와 읽기 설정은 이 브라우저에 저장됩니다.</p>
+  </div></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <div id="update-banner" class="update-banner" hidden><span>새 버전이 준비됐습니다.</span><button id="apply-update">새로 적용</button></div>
+  <noscript><p class="empty">검색 기능을 사용하려면 JavaScript를 켜주세요. <a href="https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/htmlview#gid=1899659035">원본 가이드 열기</a></p></noscript>
+</body>
+</html>
