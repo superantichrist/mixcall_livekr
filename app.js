@@ -60,6 +60,7 @@ function readURL() {
 function render() {
   if (!data) return;
   $('#mix-view').hidden=view!=='mixes';$('#songs-view').hidden=view!=='songs';$('#sources-view').hidden=view!=='sources';
+  $('.skip').href=view==='songs'?'#song-results':view==='sources'?'#account-results':'#results';
   document.querySelectorAll('[data-view]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.view===view));
   document.querySelectorAll('[data-song-scope]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.songScope===songScope));
   $('#clear-query').hidden=!filters.query;

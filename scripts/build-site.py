@@ -34,4 +34,7 @@ self.addEventListener('fetch',event=>{{
 }});
 '''
 (OUT / "sw.js").write_text(worker)
+# GitHub's existing branch deployment also runs in this repository.
+# Keep the same worker at the root so either deployment has offline assets.
+(ROOT / "sw.js").write_text(worker)
 print(json.dumps({"assets": len(FILES), "source_records": len(data["records"]), "version": version, "output": str(OUT)}))

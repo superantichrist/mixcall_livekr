@@ -42,6 +42,6 @@ python3 scripts/build-site.py
 
 ## 배포
 
-`main` 변경 시 GitHub Actions가 필요한 공개 파일만 `_site`에 모아 GitHub Pages로 배포합니다. 저장소의 Pages 게시 소스는 GitHub Actions입니다. 의존성 설치나 API 키는 필요하지 않습니다.
+`main` 변경 시 GitHub Actions가 필요한 공개 파일만 `_site`에 모아 GitHub Pages로 배포합니다. 기존 브랜치 배포도 실행되는 저장소이므로 두 경로 모두 사용할 수 있도록 생성된 `sw.js`를 루트에도 보관합니다. 공개 파일 수정 후 `python3 scripts/build-site.py`를 실행하고 갱신된 `sw.js`까지 함께 커밋하세요. 워크플로는 이 파일의 일치 여부도 확인합니다. 의존성 설치나 API 키는 필요하지 않습니다.
 
 개발 시 `python3 -m http.server`로 저장소 루트를 열 수 있습니다. 오프라인 서비스 워커는 HTTPS 배포 환경에서 등록됩니다.
