@@ -23,6 +23,8 @@ jobs:
         run: |
           node --check app.js
           node --check search.mjs
+          node --check voice.mjs
+          node --test tests/core.test.mjs
           python3 scripts/build-site.py
       - uses: actions/upload-pages-artifact@v4
         with:

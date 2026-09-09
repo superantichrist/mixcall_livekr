@@ -32,7 +32,7 @@
       <form role="search" id="search-form" autocomplete="off">
         <div class="searchbox"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg>
           <label class="sr-only" for="query">믹스명, 팀명, 구절 또는 초성 검색</label>
-          <input id="query" type="search" placeholder="믹스명, 팀명, 기억나는 구절…" enterkeyhint="search" autocapitalize="none" spellcheck="false">
+          <input id="query" type="search" maxlength="300" placeholder="믹스명, 팀명, 기억나는 구절…" enterkeyhint="search" autocapitalize="none" spellcheck="false">
           <button id="clear-query" class="icon-button" type="button" aria-label="검색어 지우기" hidden>×</button>
         </div>
       </form>
@@ -55,13 +55,27 @@
   </main>
 
   <dialog id="reader" class="reader" aria-labelledby="reader-title">
-    <header class="reader-top"><span class="reader-label">콜 읽기</span><button id="reader-close" class="close-button" aria-label="읽기 닫기">닫기 <span aria-hidden="true">×</span></button></header>
+    <header class="reader-top"><span class="reader-label">콜 읽기</span><div class="reader-top-actions"><button id="reader-settings" class="quiet" aria-label="읽기 설정 열기">Aa 설정</button><button id="reader-close" class="close-button" aria-label="읽기 닫기">닫기 <span aria-hidden="true">×</span></button></div></header>
     <div class="reader-scroll" id="reader-scroll"><div class="reader-content">
       <div id="reader-tags" class="tags"></div><h2 id="reader-title"></h2><p id="reader-origin" class="reader-origin"></p>
       <div class="reader-actions"><button id="reader-save" class="secondary">☆ 즐겨찾기</button><button id="reader-copy" class="secondary">내용 복사</button><button id="reader-share" class="secondary">공유</button></div>
       <div id="reader-components" class="components" hidden></div>
-      <div class="read-controls"><div class="segmented" role="group" aria-label="읽기 방식"><button id="read-mode" aria-pressed="true">읽기</button><button id="practice-mode" aria-pressed="false">한 줄씩 연습</button></div><button id="original-toggle" class="quiet" aria-pressed="false">원문 보기</button></div>
+      <div class="read-controls"><div class="segmented" role="group" aria-label="읽기 방식"><button id="read-mode" aria-pressed="true">읽기</button><button id="practice-mode" aria-pressed="false">한 줄씩</button><button id="voice-mode" aria-pressed="false">🎙 말로 연습</button></div><button id="original-toggle" class="quiet" aria-pressed="false">원문 보기</button></div>
       <p id="name-applied" class="small-note" hidden></p>
+      <section id="voice-panel" class="voice-panel" aria-label="음성 인식 연습" hidden>
+        <div class="voice-toolbar"><label><span class="sr-only">음성 연습 범위</span><select id="voice-scope"><option value="line">한 구절씩</option><option value="full">전체 이어서</option></select></label><label class="hide-target"><input id="voice-hide" type="checkbox"> 문장 가리기</label></div>
+        <p id="voice-position" class="voice-position"></p>
+        <p id="voice-target" class="voice-target"></p>
+        <button id="voice-start" class="primary mic-button" aria-pressed="false">🎙 말하기 시작</button>
+        <p id="voice-state" class="voice-state" role="status" aria-live="polite">시작을 누른 뒤 마이크가 켜지면 말하세요.</p>
+        <label class="transcript-label" for="voice-transcript">인식된 문장 <span>직접 수정 가능</span></label>
+        <textarea id="voice-transcript" rows="3" maxlength="1600" placeholder="여기를 눌러 키보드 마이크로 받아써도 됩니다." spellcheck="false"></textarea>
+        <button id="voice-compare" class="secondary">이 문장으로 비교</button>
+        <div id="voice-result" class="voice-result" hidden><div class="voice-score-row"><strong id="voice-score"></strong><span id="voice-score-label">인식문과의 글자 일치율</span></div><p class="small-note">밑줄은 빠졌거나 다르게 인식된 부분입니다.</p><p id="voice-diff" class="voice-diff"></p><p id="voice-extra" class="small-note" hidden></p></div>
+        <div class="voice-navigation"><button id="voice-prev" class="secondary">이전 구절</button><button id="voice-next" class="secondary">다음 구절 →</button></div>
+        <p id="voice-help" class="small-note">한국어 인식으로 비교합니다. 고유명사는 인식이 틀릴 수 있어 문장을 수정할 수 있습니다. 직접 인식이 안 되면 Safari에서 열거나 키보드 마이크를 이용하세요.</p>
+        <details class="voice-info"><summary>비교 방법·음성 처리</summary><p>공백·문장부호와 박수·괄호 지시문을 제외하고 비교합니다. ‘타이거/타이가’, ‘파이어/화이야’ 등 일부 표기 차이를 보정합니다. 숫자로 적힌 반복은 최대 12회까지 연습 문장에 반영합니다.</p><p>점수는 인식된 글자의 유사도이며 발음이나 박자를 판정하지 않습니다. 음성 인식은 브라우저 제공 서비스를 사용하므로 인터넷 연결이 필요할 수 있습니다. 이 사이트는 녹음 파일을 저장하지 않습니다.</p></details>
+      </section>
       <div id="chant" class="chant" aria-label="콜 전문"></div>
       <div id="practice-controls" class="practice-controls" hidden><p id="practice-progress" role="status"></p><button id="reveal-line" class="primary">첫 구절 보기</button><button id="restart-practice" class="quiet">다시 연습</button></div>
       <p id="reading-note" class="small-note">읽기 쉽게 줄을 나눴습니다. 실제 박자는 참고 영상을 확인하세요.</p>

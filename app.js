@@ -1,6 +1,8 @@
 import {normalize, groupRecords, searchRecords, suggestions, readingLines, relatedRecords} from './search.mjs';
+import {VoicePractice} from './voice.mjs';
 
 const $ = selector => document.querySelector(selector);
+const voice = new VoicePractice($('#voice-panel'));
 const escapeHTML = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const readLocal = (key, fallback) => { try { return JSON.parse(localStorage.getItem(key)) ?? fallback; } catch { return fallback; } };
 const loadedPrefs = readLocal('mixcall.preferences', {});
@@ -11,6 +13,7 @@ prefs.name = typeof prefs.name === 'string' ? prefs.name.slice(0,24) : '';
 const stored = readLocal('mixcall.saved', []);
 const saved = new Set(Array.isArray(stored) ? stored : []);
 let data, records = [], matches = [], current = null, pageSize = 30, practice = false, revealed = 0, original = false;
+let voiceMode = false;
 let toastTimer, lastFocused;
 const filters = {query:'', category:'all', kind:'all', savedOnly:false, sort:'source', saved};
 
@@ -93,6 +96,7 @@ function openReader(id, changeURL=true) {
   const record = records.find(r => r.sourceIds.includes(id));
   if (!record) { if (location.hash) toast('해당 항목을 찾지 못했습니다.'); return; }
   const wasOpen = $('#reader').open;
+  voice.deactivate();voiceMode=false;voice.setText(personalized(record.text));
   current=record; practice=false; revealed=0; original=false;
   if (!wasOpen) lastFocused=document.activeElement;
   if (changeURL) {
@@ -119,6 +123,7 @@ function openReader(id, changeURL=true) {
   if (!wasOpen) $('#reader-close').focus({preventScroll:true});
 }
 function closeReaderFromURL() {
+  voice.deactivate();voiceMode=false;
   $('#reader').close(); document.body.classList.remove('modal-open'); current=null;
   if(lastFocused?.isConnected) lastFocused.focus({preventScroll:true});
 }
@@ -136,11 +141,13 @@ function decorateLine(line) {
 }
 function renderChant() {
   if (!current) return;
-  $('#read-mode').setAttribute('aria-pressed',!practice);
+  $('#read-mode').setAttribute('aria-pressed',!practice&&!voiceMode);
   $('#practice-mode').setAttribute('aria-pressed',practice);
+  $('#voice-mode').setAttribute('aria-pressed',voiceMode);
   $('#original-toggle').setAttribute('aria-pressed',original);
   $('#original-toggle').textContent=original?'편한 줄바꿈':'원문 보기';
-  $('#original-toggle').disabled=practice;
+  $('#original-toggle').disabled=practice||voiceMode;
+  $('#chant').hidden=voiceMode;
   const text=original?current.text:personalized(current.text);
   const lines=readingLines(text).filter(line=>!practice||line.trim());
   $('#chant').classList.toggle('original',original);
@@ -150,9 +157,9 @@ function renderChant() {
   $('#practice-progress').textContent=`${Math.min(revealed,lines.length)} / ${lines.length}구절`;
   $('#reveal-line').textContent=revealed===0?'첫 구절 보기':revealed>=lines.length?'모두 확인했습니다':'다음 구절 보기';
   $('#reveal-line').disabled=revealed>=lines.length;
-  $('#reading-note').hidden=original;
-  $('#name-applied').hidden=original||!prefs.name||!/#{2,}/.test(current.text);
-  $('#name-applied').textContent=`이름 적용: ${prefs.name}`;
+  $('#reading-note').hidden=original||voiceMode;
+  $('#name-applied').hidden=original||(!prefs.name&&!voiceMode)||!/#{2,}/.test(current.text);
+  $('#name-applied').textContent=prefs.name?`이름 적용: ${prefs.name}`:'Aa 설정에서 이름을 넣으면 이름 부분도 연습할 수 있습니다.';
 }
 async function copyText(text,message='복사했습니다.') {
   try { await navigator.clipboard.writeText(text); toast(message); }
@@ -209,22 +216,26 @@ $('#reader-share').addEventListener('click',async()=>{
   if(navigator.share)try{await navigator.share({title:current.name,url:url.href});return;}catch(e){if(e.name==='AbortError')return;}
   await copyText(url.href,'항목 링크를 복사했습니다.');
 });
-$('#read-mode').addEventListener('click',()=>{practice=false;renderChant();});
-$('#practice-mode').addEventListener('click',()=>{practice=true;original=false;revealed=0;renderChant();});
+$('#read-mode').addEventListener('click',()=>{voice.deactivate();voiceMode=false;practice=false;renderChant();});
+$('#practice-mode').addEventListener('click',()=>{voice.deactivate();voiceMode=false;practice=true;original=false;revealed=0;renderChant();});
+$('#voice-mode').addEventListener('click',()=>{if(!current)return;practice=false;original=false;voiceMode=true;voice.setText(personalized(current.text));voice.activate();renderChant();});
 $('#reveal-line').addEventListener('click',()=>{revealed++;renderChant();});
 $('#restart-practice').addEventListener('click',()=>{revealed=0;renderChant();});
 $('#original-toggle').addEventListener('click',()=>{original=!original;renderChant();});
 $('#settings-open').addEventListener('click',()=>{$('#settings').showModal();document.body.classList.add('modal-open');});
+$('#reader-settings').addEventListener('click',()=>{voice.cancel();$('#settings').showModal();});
 $('#settings-close').addEventListener('click',()=>$('#settings').close());
 $('#settings').addEventListener('close',()=>{if(!$('#reader').open)document.body.classList.remove('modal-open');});
 $('#settings').addEventListener('click',e=>{if(e.target===$('#settings'))$('#settings').close();});
 $('#font-smaller').addEventListener('click',()=>{prefs.fontSize=Math.max(18,prefs.fontSize-2);applyPreferences();persist('mixcall.preferences',prefs);});
 $('#font-larger').addEventListener('click',()=>{prefs.fontSize=Math.min(34,prefs.fontSize+2);applyPreferences();persist('mixcall.preferences',prefs);});
-$('#oshi-name').addEventListener('input',e=>{prefs.name=e.target.value.trim().slice(0,24);persist('mixcall.preferences',prefs);render();renderChant();});
+$('#oshi-name').addEventListener('input',e=>{prefs.name=e.target.value.trim().slice(0,24);persist('mixcall.preferences',prefs);if(current)voice.setText(personalized(current.text));render();renderChant();});
 window.addEventListener('popstate',()=>{if(data){readURL();render();showFromHash();}});
 window.addEventListener('hashchange',()=>{if(data)showFromHash();});
 window.addEventListener('storage',event=>{if(event.key==='mixcall.saved'){const other=readLocal('mixcall.saved',[]);saved.clear();if(Array.isArray(other))other.forEach(id=>saved.add(id));render();if(current)updateReaderSave();}});
 document.addEventListener('keydown',event=>{if(event.key==='/'&&!document.querySelector('dialog[open]')&&!['INPUT','TEXTAREA','SELECT'].includes(document.activeElement.tagName)){event.preventDefault();$('#query').focus();}});
+document.addEventListener('visibilitychange',()=>{if(document.hidden)voice.cancel();});
+window.addEventListener('pagehide',()=>voice.cancel());
 function networkStatus() {$('#offline-status').hidden=navigator.onLine;}
 window.addEventListener('online',networkStatus);window.addEventListener('offline',networkStatus);networkStatus();
 async function load() {
