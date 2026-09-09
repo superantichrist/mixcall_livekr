@@ -561,6 +561,128 @@
       "checkedAt": "2026-09-09",
       "note": "ZZZ 공개 워크북의 Stardust story 탭 가이드·텍스트 열 확인. 구간 시각은 미검증입니다.",
       "access": "본문 확인"
+    },
+    {
+      "id": "zzz-encore-2025-1213",
+      "label": "앙코루 시테 -! · 2025-12-13 공연 시트",
+      "url": "https://docs.google.com/spreadsheets/d/1H4E3LqjjofEUMeKCREEmbrPPseUheoceKvvaQ2FtRjA/htmlview#gid=1214040599",
+      "kind": "국내 팬 공연 자료",
+      "checkedAt": "2026-09-09",
+      "eventDate": "2025-12-13",
+      "note": "앙코루 시테 -! 탭의 17개 곡 행과 ZZZ/UNIT 구분을 확인했습니다. 5번 행은 없으며 UNIT 출연팀은 명시되지 않았습니다.",
+      "access": "본문 확인"
+    },
+    {
+      "id": "encore-zzz-z-power-guide",
+      "label": "절대전력! Z POWER!! · 공연 시트의 가이드 링크",
+      "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQsnnVGh25kFsILv8RyWv2B7qYgkRd7fa3eluJqd-5MjBgmFaJELH-7XWJ5RvMkgUZ0hGR3m2Kv2nv7/pubhtml?gid=0&single=true",
+      "kind": "국내 공개 믹스 가이드",
+      "checkedAt": "2026-09-09",
+      "note": "ZZZ 공개 워크북의 Z파워 탭 콜 열을 확인했습니다. 원문 행 순서로 연결하며 시간 수치는 영상과 대조하지 않았습니다."
+    },
+    {
+      "id": "encore-mach-guide",
+      "label": "MACH DRIVE TIME! · 공연 시트의 가이드 링크",
+      "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRZ4u0unDiC0nt_JZuclatH1rr80y1BWY7gGkr9pwXBvww5Ts6l_b91ejqPRN_2W-2yCyLhIwwvAdyw/pubhtml?gid=0&single=true",
+      "kind": "국내 공개 믹스 가이드",
+      "checkedAt": "2026-09-09",
+      "note": "공연 시트에 기재된 링크를 확인했습니다. 연결 자료 본문이나 영상 청취까지 확인한 것은 아닙니다."
+    },
+    {
+      "id": "encore-gan-gan-hero-guide",
+      "label": "GAN GAN HERO!!!!! · 공연 시트의 가이드 링크",
+      "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSOz5CFBbSZ_VTjVM_RuMUEhuZntVFu3Ip9_v7VIPg3FVRzWKl3_M3w3mRBe1j8KQAveJqu9MS1O5QK/pubhtml?gid=0&single=true",
+      "kind": "국내 공개 믹스 가이드",
+      "checkedAt": "2026-09-09",
+      "note": "ZZZ 공개 워크북의 강강 히어로 탭 콜 열을 확인했습니다. 원문 행 순서로 연결하며 시간 수치는 영상과 대조하지 않았습니다."
+    },
+    {
+      "id": "encore-shout-shuttle-guide",
+      "label": "샤우트 셔틀 · 공연 시트의 가이드 링크",
+      "url": "https://docs.google.com/spreadsheets/d/1wcvx0LF5nNc12X_oehsMbu6vC563gQO8MXBujTuIhik/edit?gid=0",
+      "kind": "국내 공개 믹스 가이드",
+      "checkedAt": "2026-09-09",
+      "note": "ZZZ 공개 워크북의 샤우트 셔틀 탭 콜 열을 확인했습니다. 원문 행 순서로 연결하며 시간 수치는 영상과 대조하지 않았습니다."
+    },
+    {
+      "id": "encore-minna-ice-guide",
+      "label": "모두의 아이스크림 가게 · 공연 시트의 가이드 링크",
+      "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRSOQrc4oTDRpCpBULt1ifkKUwlNNLFLJ2-QFS2oVl4LFSvIKFFlgvWZdtrZyk0J5BZPc6YvY5QmGub/pubhtml?gid=0&single=true",
+      "kind": "국내 공개 믹스 가이드",
+      "checkedAt": "2026-09-09",
+      "note": "공연 시트에 기재된 링크를 확인했습니다. 연결 자료 본문이나 영상 청취까지 확인한 것은 아닙니다."
+    },
+    {
+      "id": "encore-anarchy-guide",
+      "label": "ANARCHY · 공연 시트의 가이드 링크",
+      "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSwTLllme6QHOmrFy11A905s3BSpbVGxMqI9I-LK9ziojIw7EGaHUqefTeeBK0vl3DCarpp2ZWa_HOU/pubhtml?gid=0&single=true",
+      "kind": "국내 공개 믹스 가이드",
+      "checkedAt": "2026-09-09",
+      "note": "공연 시트에 기재된 링크를 확인했습니다. 연결 자료 본문이나 영상 청취까지 확인한 것은 아닙니다."
+    },
+    {
+      "id": "encore-utagei-guide",
+      "label": "UTAGEI · 공연 시트의 가이드 링크",
+      "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRmtDFNfNzGA6A8_Yzvmn9_Xq6k3jDaGGToXV1HV9Bbh7rzKVm9033Yw2eSxGk9QsbQXaLV9C1WsH2g/pubhtml?gid=0&single=true",
+      "kind": "국내 공개 믹스 가이드",
+      "checkedAt": "2026-09-09",
+      "note": "공연 시트에 기재된 링크를 확인했습니다. 연결 자료 본문이나 영상 청취까지 확인한 것은 아닙니다."
+    },
+    {
+      "id": "encore-uryaoi-guide",
+      "label": "우랴오이 · 공연 시트의 참고 영상",
+      "url": "https://www.youtube.com/watch?v=_f06kPbYfEI",
+      "kind": "참고 영상 링크",
+      "checkedAt": "2026-09-09",
+      "note": "공연 시트에 기재된 링크를 확인했습니다. 연결 자료 본문이나 영상 청취까지 확인한 것은 아닙니다."
+    },
+    {
+      "id": "encore-plastic-2-mercy-guide",
+      "label": "Plastic 2 Mercy · 공연 시트의 가이드 링크",
+      "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSP0XhUHFkZJ5U4E3WXOeZOFlJghh4_ctMBakfOiQJvBwCPzQygc-zkDtOxXywFV8RvHf4ppTfa7wWV/pubhtml?gid=0&single=true",
+      "kind": "국내 공개 믹스 가이드",
+      "checkedAt": "2026-09-09",
+      "note": "공연 시트에 기재된 링크를 확인했습니다. 연결 자료 본문이나 영상 청취까지 확인한 것은 아닙니다."
+    },
+    {
+      "id": "encore-tbh-guide",
+      "label": "고민중독 · 공연 시트의 가이드 링크",
+      "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSE1UlgazIkuFE0iibmZLvQuzS8jtHT6sGurSRAubSqNLfE_ifB9o905BIsDrs4M1do3NyGHq_0w2Q2/pubhtml",
+      "kind": "국내 공개 믹스 가이드",
+      "checkedAt": "2026-09-09",
+      "note": "공연 시트에 기재된 링크를 확인했습니다. 연결 자료 본문이나 영상 청취까지 확인한 것은 아닙니다."
+    },
+    {
+      "id": "encore-watashi-cupid-guide",
+      "label": "와타시 캇테나 큐피드 · 공연 시트의 가이드 링크",
+      "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSNQ_naYPt-lQi9zVGARC1NBCu1AFWjZJpbaJ8_m7HwRNBa31yxtofuitBZ8Ya6QFsGdkGIR3JRyiii/pubhtml?gid=0&single=true",
+      "kind": "국내 공개 믹스 가이드",
+      "checkedAt": "2026-09-09",
+      "note": "ZZZ 공개 워크북의 わたし勝手なキューピッド(큐피트) 탭 콜 열을 확인했습니다. 원문 행 순서로 연결하며 시간 수치는 영상과 대조하지 않았습니다."
+    },
+    {
+      "id": "encore-jiken-boppatsu-guide",
+      "label": "사건발발 · 공연 시트의 가이드 링크",
+      "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTz6eVudJfimyGoIzwrAsXXCf_R0dr43NdInG8JxujJeRpREz8Rj3tP_-VmgMFWveme_AakU7AayZaD/pubhtml?gid=0&single=true",
+      "kind": "국내 공개 믹스 가이드",
+      "checkedAt": "2026-09-09",
+      "note": "ZZZ 공개 워크북의 事件勃発(사건발발) 탭 콜 열을 확인했습니다. 원문 행 순서로 연결하며 시간 수치는 영상과 대조하지 않았습니다."
+    },
+    {
+      "id": "encore-realiser-guide",
+      "label": "레아리제 · 공연 시트의 가이드 링크",
+      "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTp6H4k7mUCMRBikm35M7lwrocui4P1wePUWOBIpPRWq5_GhkmeDGvLSqB1Nw9NoP57qPp56rbmhVUS/pubhtml?gid=0&single=true",
+      "kind": "국내 공개 믹스 가이드",
+      "checkedAt": "2026-09-09",
+      "note": "ZZZ 공개 워크북의 レアリゼ(레아리제) 탭 콜 열을 확인했습니다. 원문 행 순서로 연결하며 시간 수치는 영상과 대조하지 않았습니다."
+    },
+    {
+      "id": "encore-iris-guide",
+      "label": "IRIS · 공연 시트의 가이드 링크",
+      "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQxcZDvS7d99ToY8_q5JiHFXBoO6tFCDV-xz4taicDPu4VkU2W14WTAkPdw6tXIytstkUPAgUGGYavy/pubhtml?gid=0&single=true",
+      "kind": "국내 공개 믹스 가이드",
+      "checkedAt": "2026-09-09",
+      "note": "ZZZ 공개 워크북의 IRIS 탭 콜 열을 확인했습니다. 원문 행 순서로 연결하며 시간 수치는 영상과 대조하지 않았습니다."
     }
   ],
   "accounts": [
@@ -1429,6 +1551,90 @@
       ],
       "bars": null,
       "transcription": true
+    },
+    {
+      "id": "zzz-z-power-encore-call-10",
+      "name": "하이세노(발동 생략) · ZZZ 표기",
+      "text": "👏 👏👏 👏👏 👏하이세노! 오이 오이 오이오이오이오이!",
+      "category": "domestic-guides",
+      "section": "국내 곡별 가이드",
+      "sourceNumber": 10,
+      "sourceRow": null,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQsnnVGh25kFsILv8RyWv2B7qYgkRd7fa3eluJqd-5MjBgmFaJELH-7XWJ5RvMkgUZ0hGR3m2Kv2nv7/pubhtml?gid=0&single=true",
+      "sourceRef": "encore-zzz-z-power-guide",
+      "origin": "절대전력! Z POWER!! · ZZZ 가이드",
+      "note": "공개 가이드의 콜 표기입니다. 원문 행 순서이며 시간·박자는 영상 대조하지 않았습니다.",
+      "referenceLabel": "절대전력! Z POWER!! · ZZZ 가이드",
+      "resources": [
+        {
+          "label": "곡별 가이드",
+          "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQsnnVGh25kFsILv8RyWv2B7qYgkRd7fa3eluJqd-5MjBgmFaJELH-7XWJ5RvMkgUZ0hGR3m2Kv2nv7/pubhtml?gid=0&single=true"
+        }
+      ],
+      "ingredients": [],
+      "example": "",
+      "aliases": [
+        "절대전력! Z POWER!!",
+        "절대전력! Z POWER!!"
+      ],
+      "bars": null,
+      "transcription": true
+    },
+    {
+      "id": "shout-shuttle-encore-call-15",
+      "name": "스페인어 믹스 풀  · ZZZ 표기",
+      "text": "우랴오이! X4 👏 👏👏 👏👏 바-모스! 티구레! 훼고! 시베루! 피브라! 부조! 비브라루! 헤루세이! 보라레! 림피아 파라부리사스~!",
+      "category": "domestic-guides",
+      "section": "국내 곡별 가이드",
+      "sourceNumber": 15,
+      "sourceRow": null,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/1wcvx0LF5nNc12X_oehsMbu6vC563gQO8MXBujTuIhik/edit?gid=0",
+      "sourceRef": "encore-shout-shuttle-guide",
+      "origin": "샤우트 셔틀 · ZZZ 가이드",
+      "note": "공개 가이드의 콜 표기입니다. 원문 행 순서이며 시간·박자는 영상 대조하지 않았습니다.",
+      "referenceLabel": "샤우트 셔틀 · ZZZ 가이드",
+      "resources": [
+        {
+          "label": "곡별 가이드",
+          "url": "https://docs.google.com/spreadsheets/d/1wcvx0LF5nNc12X_oehsMbu6vC563gQO8MXBujTuIhik/edit?gid=0"
+        }
+      ],
+      "ingredients": [],
+      "example": "",
+      "aliases": [
+        "シャウト・シャトル",
+        "샤우트 셔틀"
+      ],
+      "bars": null,
+      "transcription": true
+    },
+    {
+      "id": "watashi-cupid-encore-call-5",
+      "name": "스탠다드 믹스 · ZZZ 표기",
+      "text": "타이타타타이타이타이! X3\n타이가! 화이야! 사이바! 파이바! 다이바! 바이바! 쟈-쟈! 화이보! 와이파!",
+      "category": "domestic-guides",
+      "section": "국내 곡별 가이드",
+      "sourceNumber": 5,
+      "sourceRow": null,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSNQ_naYPt-lQi9zVGARC1NBCu1AFWjZJpbaJ8_m7HwRNBa31yxtofuitBZ8Ya6QFsGdkGIR3JRyiii/pubhtml?gid=0&single=true",
+      "sourceRef": "encore-watashi-cupid-guide",
+      "origin": "와타시 캇테나 큐피드 · ZZZ 가이드",
+      "note": "공개 가이드의 콜 표기입니다. 원문 행 순서이며 시간·박자는 영상 대조하지 않았습니다.",
+      "referenceLabel": "와타시 캇테나 큐피드 · ZZZ 가이드",
+      "resources": [
+        {
+          "label": "곡별 가이드",
+          "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSNQ_naYPt-lQi9zVGARC1NBCu1AFWjZJpbaJ8_m7HwRNBa31yxtofuitBZ8Ya6QFsGdkGIR3JRyiii/pubhtml?gid=0&single=true"
+        }
+      ],
+      "ingredients": [],
+      "example": "",
+      "aliases": [
+        "わたし勝手なキューピッド",
+        "와타시 캇테나 큐피드"
+      ],
+      "bars": null,
+      "transcription": true
     }
   ],
   "annotations": [
@@ -2243,7 +2449,10 @@
       "aliases": [
         "마하 드라이브 타임",
         "플랑크스타즈",
-        "플랑스타"
+        "플랑스타",
+        "앙코루 시테",
+        "2025-12-13",
+        "MACH DRIVE TIME!"
       ],
       "coverEvidence": [
         {
@@ -2266,6 +2475,13 @@
             "kr-directory"
           ],
           "kind": "정리 목록"
+        },
+        {
+          "team": "절대전력Z",
+          "sourceIds": [
+            "zzz-encore-2025-1213"
+          ],
+          "kind": "2025-12-13 공연 시트 · ZZZ 구간"
         }
       ],
       "placements": [
@@ -2278,8 +2494,10 @@
           "note": ""
         }
       ],
-      "guideSourceIds": [],
-      "note": "커버 여부는 국내 목록, 연결 믹스는 제공된 시트에서 각각 확인했습니다. 팀별 실제 편성이 같다는 의미는 아닙니다."
+      "guideSourceIds": [
+        "encore-mach-guide"
+      ],
+      "note": "커버 여부는 국내 목록, 연결 믹스는 제공된 시트에서 각각 확인했습니다. 팀별 실제 편성이 같다는 의미는 아닙니다. 2025-12-13 앙코루 시테 -!의 ZZZ 구간에 기재되었습니다."
     },
     {
       "id": "ufo",
@@ -3054,7 +3272,10 @@
         "우타게이",
         "우타게",
         "하치이치모멘트",
-        "81 모먼트"
+        "81 모먼트",
+        "앙코루 시테",
+        "2025-12-13",
+        "UTAGEI"
       ],
       "coverEvidence": [
         {
@@ -3089,8 +3310,13 @@
           "note": "가이드에서 첫 후렴 다음 간주에 일본어 믹스를 표기합니다."
         }
       ],
-      "guideSourceIds": [],
-      "note": "국내 선곡 근거는 공식 계정의 검색 발췌입니다. 연습 연결은 2017년 일본 콜 가이드 기준이며, 미에르의 실제 콜 편성을 확인한 것은 아닙니다."
+      "guideSourceIds": [
+        "encore-utagei-guide"
+      ],
+      "note": "국내 선곡 근거는 공식 계정의 검색 발췌입니다. 연습 연결은 2017년 일본 콜 가이드 기준이며, 미에르의 실제 콜 편성을 확인한 것은 아닙니다. 2025-12-13 앙코루 시테 -!의 UNIT 구간에 기재되었습니다. 이 구간의 출연팀은 원문에 명시되지 않아 절대전력Z 커버로 집계하지 않습니다.",
+      "eventSourceIds": [
+        "zzz-encore-2025-1213"
+      ]
     },
     {
       "id": "new-kawaii",
@@ -3848,6 +4074,713 @@
       ],
       "referenceSourceIds": [],
       "note": "2025-09-13 공연의 팬 세트리스트 안내에 기재된 곡입니다. 콜은 연결된 가이드의 확인일 현재 내용이며, 당시 공연에서 그대로 사용되었는지는 영상 대조하지 않았습니다. 원문 행 순서대로 연결했습니다. 시간 수치의 기준을 검증하지 않아 재생 시각은 표시하지 않습니다."
+    },
+    {
+      "id": "zzz-z-power",
+      "title": "절대전력! Z POWER!!",
+      "titleJa": "절대전력! Z POWER!!",
+      "artist": "절대전력Z",
+      "aliases": [
+        "앙코루 시테",
+        "2025-12-13",
+        "절대전력! Z POWER!!"
+      ],
+      "coverEvidence": [],
+      "placements": [
+        {
+          "section": "구간 미표기 · 원문 5행",
+          "mixIds": [
+            "beginner-7"
+          ],
+          "sourceIds": [
+            "encore-zzz-z-power-guide"
+          ],
+          "note": "원문 콜 이름: 기본 믹스 발동"
+        },
+        {
+          "section": "구간 미표기 · 원문 6행",
+          "mixIds": [
+            "beginner-8"
+          ],
+          "sourceIds": [
+            "encore-zzz-z-power-guide"
+          ],
+          "note": "원문 콜 이름: 스탠다드 믹스"
+        },
+        {
+          "section": "구간 미표기 · 원문 7행",
+          "mixIds": [
+            "beginner-7"
+          ],
+          "sourceIds": [
+            "encore-zzz-z-power-guide"
+          ],
+          "note": "원문 콜 이름: 기본 믹스 발동"
+        },
+        {
+          "section": "구간 미표기 · 원문 8행",
+          "mixIds": [
+            "intermediate-23"
+          ],
+          "sourceIds": [
+            "encore-zzz-z-power-guide"
+          ],
+          "note": "원문 콜 이름: 원장 믹스"
+        },
+        {
+          "section": "구간 미표기 · 원문 10행",
+          "mixIds": [
+            "zzz-z-power-encore-call-10"
+          ],
+          "sourceIds": [
+            "encore-zzz-z-power-guide"
+          ],
+          "note": "원문 콜 이름: 하이세노(발동 생략)"
+        },
+        {
+          "section": "구간 미표기 · 원문 12행",
+          "mixIds": [
+            "beginner-10"
+          ],
+          "sourceIds": [
+            "encore-zzz-z-power-guide"
+          ],
+          "note": "원문 콜 이름: 토라히 일본어 믹스"
+        },
+        {
+          "section": "구간 미표기 · 원문 14행",
+          "mixIds": [
+            "zzz-z-power-encore-call-10"
+          ],
+          "sourceIds": [
+            "encore-zzz-z-power-guide"
+          ],
+          "note": "원문 콜 이름: 하이세노(발동 생략)"
+        },
+        {
+          "section": "구간 미표기 · 원문 19행",
+          "mixIds": [
+            "zzz-z-power-encore-call-10"
+          ],
+          "sourceIds": [
+            "encore-zzz-z-power-guide"
+          ],
+          "note": "원문 콜 이름: 하이세노(발동 생략)"
+        },
+        {
+          "section": "구간 미표기 · 원문 21행",
+          "mixIds": [
+            "korean-18"
+          ],
+          "sourceIds": [
+            "encore-zzz-z-power-guide"
+          ],
+          "note": "원문 콜 이름: 세계 평화 믹스(후렴 변경)"
+        }
+      ],
+      "guideSourceIds": [
+        "encore-zzz-z-power-guide"
+      ],
+      "note": " 2025-12-13 앙코루 시테 -!의 ZZZ 구간에 기재되었습니다.",
+      "stageEvidence": [
+        {
+          "team": "절대전력Z",
+          "sourceIds": [
+            "zzz-encore-2025-1213"
+          ],
+          "kind": "2025-12-13 공연 시트 · ZZZ 구간"
+        }
+      ],
+      "creditLabel": "절대전력Z 명의곡"
+    },
+    {
+      "id": "gan-gan-hero",
+      "title": "GAN GAN HERO!!!!!",
+      "titleJa": "GAN GAN HERO!!!!!",
+      "artist": "NEO JAPONISM",
+      "aliases": [
+        "앙코루 시테",
+        "2025-12-13",
+        "GAN GAN HERO!!!!!"
+      ],
+      "coverEvidence": [
+        {
+          "team": "절대전력Z",
+          "sourceIds": [
+            "zzz-encore-2025-1213"
+          ],
+          "kind": "2025-12-13 공연 시트 · ZZZ 구간"
+        }
+      ],
+      "placements": [
+        {
+          "section": "구간 미표기 · 원문 5행",
+          "mixIds": [
+            "zzz-flame-call-5"
+          ],
+          "sourceIds": [
+            "encore-gan-gan-hero-guide"
+          ],
+          "note": "원문 콜 이름: 묘혼투스케 발동 예고"
+        },
+        {
+          "section": "구간 미표기 · 원문 6행",
+          "mixIds": [
+            "beginner-6"
+          ],
+          "sourceIds": [
+            "encore-gan-gan-hero-guide"
+          ],
+          "note": "원문 콜 이름: 묘혼투스케 발동"
+        },
+        {
+          "section": "구간 미표기 · 원문 7행",
+          "mixIds": [
+            "beginner-7"
+          ],
+          "sourceIds": [
+            "encore-gan-gan-hero-guide"
+          ],
+          "note": "원문 콜 이름: 기본 믹스 발동"
+        },
+        {
+          "section": "구간 미표기 · 원문 8행",
+          "mixIds": [
+            "beginner-8"
+          ],
+          "sourceIds": [
+            "encore-gan-gan-hero-guide"
+          ],
+          "note": "원문 콜 이름: 스탠다드 믹스"
+        },
+        {
+          "section": "구간 미표기 · 원문 10행",
+          "mixIds": [
+            "beginner-7"
+          ],
+          "sourceIds": [
+            "encore-gan-gan-hero-guide"
+          ],
+          "note": "원문 콜 이름: 기본 믹스 발동"
+        },
+        {
+          "section": "구간 미표기 · 원문 11행",
+          "mixIds": [
+            "beginner-9"
+          ],
+          "sourceIds": [
+            "encore-gan-gan-hero-guide"
+          ],
+          "note": "원문 콜 이름: 일본어 믹스"
+        },
+        {
+          "section": "구간 미표기 · 원문 13행",
+          "mixIds": [
+            "intermediate-12"
+          ],
+          "sourceIds": [
+            "encore-gan-gan-hero-guide"
+          ],
+          "note": "원문 콜 이름: 가변산렌"
+        },
+        {
+          "section": "구간 미표기 · 원문 14행",
+          "mixIds": [
+            "korean-18"
+          ],
+          "sourceIds": [
+            "encore-gan-gan-hero-guide"
+          ],
+          "note": "원문 콜 이름: 세계 평화 믹스 Full(ZZZ ver)"
+        },
+        {
+          "section": "구간 미표기 · 원문 16행",
+          "mixIds": [
+            "beginner-7"
+          ],
+          "sourceIds": [
+            "encore-gan-gan-hero-guide"
+          ],
+          "note": "원문 콜 이름: 기본 믹스 발동"
+        }
+      ],
+      "guideSourceIds": [
+        "encore-gan-gan-hero-guide"
+      ],
+      "note": " 2025-12-13 앙코루 시테 -!의 ZZZ 구간에 기재되었습니다."
+    },
+    {
+      "id": "shout-shuttle",
+      "title": "샤우트 셔틀",
+      "titleJa": "シャウト・シャトル",
+      "artist": "MEGAFON",
+      "aliases": [
+        "앙코루 시테",
+        "2025-12-13",
+        "シャウト・シャトル"
+      ],
+      "coverEvidence": [
+        {
+          "team": "절대전력Z",
+          "sourceIds": [
+            "zzz-encore-2025-1213"
+          ],
+          "kind": "2025-12-13 공연 시트 · ZZZ 구간"
+        }
+      ],
+      "placements": [
+        {
+          "section": "구간 미표기 · 원문 5행",
+          "mixIds": [
+            "beginner-6"
+          ],
+          "sourceIds": [
+            "encore-shout-shuttle-guide"
+          ],
+          "note": "원문 콜 이름: 묘혼투스케 발동"
+        },
+        {
+          "section": "구간 미표기 · 원문 6행",
+          "mixIds": [
+            "beginner-7"
+          ],
+          "sourceIds": [
+            "encore-shout-shuttle-guide"
+          ],
+          "note": "원문 콜 이름: 기본 믹스 발동"
+        },
+        {
+          "section": "구간 미표기 · 원문 7행",
+          "mixIds": [
+            "beginner-8"
+          ],
+          "sourceIds": [
+            "encore-shout-shuttle-guide"
+          ],
+          "note": "원문 콜 이름: 스탠다드 믹스"
+        },
+        {
+          "section": "구간 미표기 · 원문 9행",
+          "mixIds": [
+            "beginner-10"
+          ],
+          "sourceIds": [
+            "encore-shout-shuttle-guide"
+          ],
+          "note": "원문 콜 이름: 토라히 일본어 믹스"
+        },
+        {
+          "section": "구간 미표기 · 원문 11행",
+          "mixIds": [
+            "intermediate-14"
+          ],
+          "sourceIds": [
+            "encore-shout-shuttle-guide"
+          ],
+          "note": "원문 콜 이름: 아이누어 일본어 가변"
+        },
+        {
+          "section": "구간 미표기 · 원문 12행",
+          "mixIds": [
+            "beginner-12"
+          ],
+          "sourceIds": [
+            "encore-shout-shuttle-guide"
+          ],
+          "note": "원문 콜 이름: 혼돈 믹스"
+        },
+        {
+          "section": "구간 미표기 · 원문 13행",
+          "mixIds": [
+            "intermediate-11"
+          ],
+          "sourceIds": [
+            "encore-shout-shuttle-guide"
+          ],
+          "note": "원문 콜 이름: 역혼돈 믹스"
+        },
+        {
+          "section": "구간 미표기 · 원문 15행",
+          "mixIds": [
+            "shout-shuttle-encore-call-15"
+          ],
+          "sourceIds": [
+            "encore-shout-shuttle-guide"
+          ],
+          "note": "원문 콜 이름: 스페인어 믹스 풀 "
+        }
+      ],
+      "guideSourceIds": [
+        "encore-shout-shuttle-guide"
+      ],
+      "note": " 2025-12-13 앙코루 시테 -!의 ZZZ 구간에 기재되었습니다."
+    },
+    {
+      "id": "adult-ceremony",
+      "title": "성인식",
+      "titleJa": "성인식",
+      "artist": "박지윤",
+      "aliases": [
+        "앙코루 시테",
+        "2025-12-13",
+        "성인식"
+      ],
+      "coverEvidence": [],
+      "placements": [],
+      "guideSourceIds": [],
+      "note": " 2025-12-13 앙코루 시테 -!의 UNIT 구간에 기재되었습니다. 이 구간의 출연팀은 원문에 명시되지 않아 절대전력Z 커버로 집계하지 않습니다. 원문에 참고 링크가 없습니다.",
+      "eventSourceIds": [
+        "zzz-encore-2025-1213"
+      ]
+    },
+    {
+      "id": "minna-ice",
+      "title": "모두의 아이스크림 가게",
+      "titleJa": "みんなのあいす屋さん",
+      "artist": "ilife",
+      "aliases": [
+        "앙코루 시테",
+        "2025-12-13",
+        "みんなのあいす屋さん"
+      ],
+      "coverEvidence": [],
+      "placements": [],
+      "guideSourceIds": [
+        "encore-minna-ice-guide"
+      ],
+      "note": " 2025-12-13 앙코루 시테 -!의 UNIT 구간에 기재되었습니다. 이 구간의 출연팀은 원문에 명시되지 않아 절대전력Z 커버로 집계하지 않습니다.",
+      "eventSourceIds": [
+        "zzz-encore-2025-1213"
+      ]
+    },
+    {
+      "id": "anarchy",
+      "title": "ANARCHY",
+      "titleJa": "ANARCHY",
+      "artist": "TENRIN",
+      "aliases": [
+        "앙코루 시테",
+        "2025-12-13",
+        "ANARCHY"
+      ],
+      "coverEvidence": [],
+      "placements": [],
+      "guideSourceIds": [
+        "encore-anarchy-guide"
+      ],
+      "note": " 2025-12-13 앙코루 시테 -!의 UNIT 구간에 기재되었습니다. 이 구간의 출연팀은 원문에 명시되지 않아 절대전력Z 커버로 집계하지 않습니다.",
+      "eventSourceIds": [
+        "zzz-encore-2025-1213"
+      ]
+    },
+    {
+      "id": "uryaoi",
+      "title": "우랴오이",
+      "titleJa": "うりゃおい",
+      "artist": "Pimms",
+      "aliases": [
+        "앙코루 시테",
+        "2025-12-13",
+        "うりゃおい"
+      ],
+      "coverEvidence": [],
+      "placements": [],
+      "guideSourceIds": [],
+      "note": " 2025-12-13 앙코루 시테 -!의 UNIT 구간에 기재되었습니다. 이 구간의 출연팀은 원문에 명시되지 않아 절대전력Z 커버로 집계하지 않습니다.",
+      "eventSourceIds": [
+        "zzz-encore-2025-1213"
+      ],
+      "referenceSourceIds": [
+        "encore-uryaoi-guide"
+      ]
+    },
+    {
+      "id": "plastic-2-mercy",
+      "title": "Plastic 2 Mercy",
+      "titleJa": "Plastic 2 Mercy",
+      "artist": "GANG PARADE",
+      "aliases": [
+        "앙코루 시테",
+        "2025-12-13",
+        "Plastic 2 Mercy"
+      ],
+      "coverEvidence": [],
+      "placements": [],
+      "guideSourceIds": [
+        "encore-plastic-2-mercy-guide"
+      ],
+      "note": " 2025-12-13 앙코루 시테 -!의 UNIT 구간에 기재되었습니다. 이 구간의 출연팀은 원문에 명시되지 않아 절대전력Z 커버로 집계하지 않습니다.",
+      "eventSourceIds": [
+        "zzz-encore-2025-1213"
+      ]
+    },
+    {
+      "id": "tbh",
+      "title": "고민중독",
+      "titleJa": "고민중독",
+      "artist": "QWER",
+      "aliases": [
+        "앙코루 시테",
+        "2025-12-13",
+        "고민중독"
+      ],
+      "coverEvidence": [],
+      "placements": [],
+      "guideSourceIds": [
+        "encore-tbh-guide"
+      ],
+      "note": " 2025-12-13 앙코루 시테 -!의 UNIT 구간에 기재되었습니다. 이 구간의 출연팀은 원문에 명시되지 않아 절대전력Z 커버로 집계하지 않습니다.",
+      "eventSourceIds": [
+        "zzz-encore-2025-1213"
+      ]
+    },
+    {
+      "id": "peek-a-boom-boom",
+      "title": "Peek-a-Boom-Boom",
+      "titleJa": "Peek-a-Boom-Boom",
+      "artist": "TENRIN",
+      "aliases": [
+        "앙코루 시테",
+        "2025-12-13",
+        "Peek-a-Boom-Boom"
+      ],
+      "coverEvidence": [],
+      "placements": [],
+      "guideSourceIds": [],
+      "note": " 2025-12-13 앙코루 시테 -!의 UNIT 구간에 기재되었습니다. 이 구간의 출연팀은 원문에 명시되지 않아 절대전력Z 커버로 집계하지 않습니다. 원문은 별도 믹스가 없다고 안내합니다.",
+      "eventSourceIds": [
+        "zzz-encore-2025-1213"
+      ]
+    },
+    {
+      "id": "step-in-time",
+      "title": "STEP IN TIME",
+      "titleJa": "STEP IN TIME",
+      "artist": "TENRIN",
+      "aliases": [
+        "앙코루 시테",
+        "2025-12-13",
+        "STEP IN TIME"
+      ],
+      "coverEvidence": [],
+      "placements": [],
+      "guideSourceIds": [],
+      "note": " 2025-12-13 앙코루 시테 -!의 UNIT 구간에 기재되었습니다. 이 구간의 출연팀은 원문에 명시되지 않아 절대전력Z 커버로 집계하지 않습니다. 원문은 별도 믹스가 없다고 안내합니다.",
+      "eventSourceIds": [
+        "zzz-encore-2025-1213"
+      ]
+    },
+    {
+      "id": "watashi-cupid",
+      "title": "와타시 캇테나 큐피드",
+      "titleJa": "わたし勝手なキューピッド",
+      "artist": "なみだ色の消しごむ",
+      "aliases": [
+        "앙코루 시테",
+        "2025-12-13",
+        "わたし勝手なキューピッド"
+      ],
+      "coverEvidence": [
+        {
+          "team": "절대전력Z",
+          "sourceIds": [
+            "zzz-encore-2025-1213"
+          ],
+          "kind": "2025-12-13 공연 시트 · ZZZ 구간"
+        }
+      ],
+      "placements": [
+        {
+          "section": "구간 미표기 · 원문 5행",
+          "mixIds": [
+            "watashi-cupid-encore-call-5"
+          ],
+          "sourceIds": [
+            "encore-watashi-cupid-guide"
+          ],
+          "note": "원문 콜 이름: 스탠다드 믹스"
+        },
+        {
+          "section": "구간 미표기 · 원문 10행",
+          "mixIds": [
+            "beginner-10"
+          ],
+          "sourceIds": [
+            "encore-watashi-cupid-guide"
+          ],
+          "note": "원문 콜 이름: 토라히 일본어 믹스"
+        },
+        {
+          "section": "구간 미표기 · 원문 18행",
+          "mixIds": [
+            "beginner-7"
+          ],
+          "sourceIds": [
+            "encore-watashi-cupid-guide"
+          ],
+          "note": "원문 콜 이름: 기본 믹스 발동"
+        },
+        {
+          "section": "구간 미표기 · 원문 19행",
+          "mixIds": [
+            "intermediate-9"
+          ],
+          "sourceIds": [
+            "encore-watashi-cupid-guide"
+          ],
+          "note": "원문 콜 이름: 아이누어 믹스"
+        }
+      ],
+      "guideSourceIds": [
+        "encore-watashi-cupid-guide"
+      ],
+      "note": " 2025-12-13 앙코루 시테 -!의 ZZZ 구간에 기재되었습니다."
+    },
+    {
+      "id": "jiken-boppatsu",
+      "title": "사건발발",
+      "titleJa": "事件勃発",
+      "artist": "LEIWAN",
+      "aliases": [
+        "앙코루 시테",
+        "2025-12-13",
+        "事件勃発"
+      ],
+      "coverEvidence": [
+        {
+          "team": "절대전력Z",
+          "sourceIds": [
+            "zzz-encore-2025-1213"
+          ],
+          "kind": "2025-12-13 공연 시트 · ZZZ 구간"
+        }
+      ],
+      "placements": [],
+      "guideSourceIds": [
+        "encore-jiken-boppatsu-guide"
+      ],
+      "note": " 2025-12-13 앙코루 시테 -!의 ZZZ 구간에 기재되었습니다."
+    },
+    {
+      "id": "realiser",
+      "title": "레아리제",
+      "titleJa": "レアリゼ",
+      "artist": "JIEMEI",
+      "aliases": [
+        "앙코루 시테",
+        "2025-12-13",
+        "レアリゼ"
+      ],
+      "coverEvidence": [
+        {
+          "team": "절대전력Z",
+          "sourceIds": [
+            "zzz-encore-2025-1213"
+          ],
+          "kind": "2025-12-13 공연 시트 · ZZZ 구간"
+        }
+      ],
+      "placements": [
+        {
+          "section": "구간 미표기 · 원문 5행",
+          "mixIds": [
+            "beginner-7"
+          ],
+          "sourceIds": [
+            "encore-realiser-guide"
+          ],
+          "note": "원문 콜 이름: 기본 믹스 발동"
+        },
+        {
+          "section": "구간 미표기 · 원문 6행",
+          "mixIds": [
+            "beginner-8"
+          ],
+          "sourceIds": [
+            "encore-realiser-guide"
+          ],
+          "note": "원문 콜 이름: 스탠다드 믹스"
+        },
+        {
+          "section": "구간 미표기 · 원문 7행",
+          "mixIds": [
+            "beginner-19"
+          ],
+          "sourceIds": [
+            "encore-realiser-guide"
+          ],
+          "note": "원문 콜 이름: 아이아이 추임새"
+        },
+        {
+          "section": "구간 미표기 · 원문 8행",
+          "mixIds": [
+            "beginner-7"
+          ],
+          "sourceIds": [
+            "encore-realiser-guide"
+          ],
+          "note": "원문 콜 이름: 기본 믹스 발동"
+        },
+        {
+          "section": "구간 미표기 · 원문 9행",
+          "mixIds": [
+            "beginner-9"
+          ],
+          "sourceIds": [
+            "encore-realiser-guide"
+          ],
+          "note": "원문 콜 이름: 일본어 믹스 배속"
+        },
+        {
+          "section": "구간 미표기 · 원문 10행",
+          "mixIds": [
+            "beginner-19"
+          ],
+          "sourceIds": [
+            "encore-realiser-guide"
+          ],
+          "note": "원문 콜 이름: 아이아이 추임새"
+        },
+        {
+          "section": "구간 미표기 · 원문 12행",
+          "mixIds": [
+            "beginner-19"
+          ],
+          "sourceIds": [
+            "encore-realiser-guide"
+          ],
+          "note": "원문 콜 이름: 아이아이 추임새"
+        }
+      ],
+      "guideSourceIds": [
+        "encore-realiser-guide"
+      ],
+      "note": " 2025-12-13 앙코루 시테 -!의 ZZZ 구간에 기재되었습니다."
+    },
+    {
+      "id": "iris",
+      "title": "IRIS",
+      "titleJa": "IRIS",
+      "artist": "JIEMEI",
+      "aliases": [
+        "앙코루 시테",
+        "2025-12-13",
+        "IRIS"
+      ],
+      "coverEvidence": [
+        {
+          "team": "절대전력Z",
+          "sourceIds": [
+            "zzz-encore-2025-1213"
+          ],
+          "kind": "2025-12-13 공연 시트 · ZZZ 구간"
+        }
+      ],
+      "placements": [],
+      "guideSourceIds": [
+        "encore-iris-guide"
+      ],
+      "note": " 2025-12-13 앙코루 시테 -!의 ZZZ 구간에 기재되었습니다."
     }
   ],
   "methodology": "국내 커버 증거와 믹스 사용 예시를 각각 확인해 연결했습니다. 팀 수는 수집한 자료에 기재된 서로 다른 팀 수이며 전체 공연 빈도나 인기 순위가 아닙니다. 공개 X는 검색으로 확인된 제목·안내와 원문 링크를 통합했으며 미열람 이미지·비공개 본문은 전사하지 않았습니다.",
@@ -4530,5 +5463,135 @@
       "note": "본문 4곡과 인용된 공식 공연 공지를 확인했습니다. 게시물 날짜는 브라우저에 표시된 날짜입니다."
     }
   ],
-  "setlistMethodology": "공식 세트리스트는 선곡 공지의 근거입니다. 본문 전체 확인과 검색 발췌를 구분하고, 게시일과 공연일도 따로 기록합니다. MIERE 명의로 표기된 곡은 국내 커버곡 집계에서 제외합니다. 수집한 세트리스트가 전체 공연 기록을 대표하거나 실제 콜 편성을 확정하지 않습니다."
+  "setlistMethodology": "공식 세트리스트는 선곡 공지의 근거입니다. 본문 전체 확인과 검색 발췌를 구분하고, 게시일과 공연일도 따로 기록합니다. MIERE 명의로 표기된 곡은 국내 커버곡 집계에서 제외합니다. 수집한 세트리스트가 전체 공연 기록을 대표하거나 실제 콜 편성을 확정하지 않습니다.",
+  "eventArchives": [
+    {
+      "id": "encore-2025-1213",
+      "sourceId": "zzz-encore-2025-1213",
+      "title": "앙코루 시테 -!",
+      "eventDate": "2025-12-13",
+      "entries": [
+        {
+          "number": 1,
+          "section": "ZZZ",
+          "songId": "zzz-z-power",
+          "listedTitle": "절대전력! Z POWER!!",
+          "listedArtist": "절대전력Z"
+        },
+        {
+          "number": 2,
+          "section": "ZZZ",
+          "songId": "mach",
+          "listedTitle": "MACH DRIVE TIME!",
+          "listedArtist": "プランクスターズ"
+        },
+        {
+          "number": 3,
+          "section": "ZZZ",
+          "songId": "gan-gan-hero",
+          "listedTitle": "GAN GAN HERO!!!!!",
+          "listedArtist": "NEO JAPONISM"
+        },
+        {
+          "number": 4,
+          "section": "ZZZ",
+          "songId": "shout-shuttle",
+          "listedTitle": "シャウト・シャトル",
+          "listedArtist": "MEGAFON"
+        },
+        {
+          "number": 6,
+          "section": "UNIT",
+          "songId": "adult-ceremony",
+          "listedTitle": "성인식",
+          "listedArtist": "박지윤"
+        },
+        {
+          "number": 7,
+          "section": "UNIT",
+          "songId": "minna-ice",
+          "listedTitle": "みんなのあいす屋さん",
+          "listedArtist": "ilife"
+        },
+        {
+          "number": 8,
+          "section": "UNIT",
+          "songId": "anarchy",
+          "listedTitle": "ANARCHY",
+          "listedArtist": "TENRIN"
+        },
+        {
+          "number": 9,
+          "section": "UNIT",
+          "songId": "utagei",
+          "listedTitle": "UTAGEI",
+          "listedArtist": "81moment"
+        },
+        {
+          "number": 10,
+          "section": "UNIT",
+          "songId": "uryaoi",
+          "listedTitle": "うりゃおい",
+          "listedArtist": "Pimms"
+        },
+        {
+          "number": 11,
+          "section": "UNIT",
+          "songId": "plastic-2-mercy",
+          "listedTitle": "Plastic 2 Mercy",
+          "listedArtist": "GANG PARADE"
+        },
+        {
+          "number": 12,
+          "section": "UNIT",
+          "songId": "tbh",
+          "listedTitle": "고민중독",
+          "listedArtist": "QWER"
+        },
+        {
+          "number": 13,
+          "section": "UNIT",
+          "songId": "peek-a-boom-boom",
+          "listedTitle": "Peek-a-Boom-Boom",
+          "listedArtist": "TENRIN"
+        },
+        {
+          "number": 14,
+          "section": "UNIT",
+          "songId": "step-in-time",
+          "listedTitle": "STEP IN TIME",
+          "listedArtist": "TENRIN"
+        },
+        {
+          "number": 15,
+          "section": "ZZZ",
+          "songId": "watashi-cupid",
+          "listedTitle": "わたし勝手なキューピッド",
+          "listedArtist": "なみだ色の消しごむ"
+        },
+        {
+          "number": 16,
+          "section": "ZZZ",
+          "songId": "jiken-boppatsu",
+          "listedTitle": "事件勃発",
+          "listedArtist": "LEIWAN"
+        },
+        {
+          "number": 17,
+          "section": "ZZZ",
+          "songId": "realiser",
+          "listedTitle": "レアリゼ",
+          "listedArtist": "JIEMEI"
+        },
+        {
+          "number": 18,
+          "section": "ZZZ",
+          "songId": "iris",
+          "listedTitle": "IRIS",
+          "listedArtist": "JIEMEI"
+        }
+      ],
+      "note": "원문에 기재된 17곡입니다. 5번은 원문에 없으며 UNIT 출연팀은 미상입니다. 팬 정리 자료의 기재 내용으로, 실제 공연·현재 레퍼토리를 확정하지 않습니다."
+    }
+  ]
 }

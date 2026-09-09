@@ -115,7 +115,24 @@ test('official setlists preserve order and distinguish credited songs, covers an
   const records=groupRecords(prepareCatalog(original,research));
   assert(searchRecords(records,{query:'츄라란',category:'domestic-guides'}).length);
   assert(searchRecords(records,{query:'냥다풀'}).length);
-  assert.equal(searchSongs(research.songs,'절대전력Z','repertoire').length,4);
-  assert.equal(searchSongs(research.songs,'절대전력Z','covers').length,2);
+  assert.equal(searchSongs(research.songs,'절대전력Z','repertoire').length,12);
+  assert.equal(searchSongs(research.songs,'절대전력Z','covers').length,9);
   assert.equal(searchSongs(research.songs,'절대전력Z','official').length,0);
+});
+
+test('encore archive retains missing numbering and unknown UNIT identities',()=>{
+  const a=research.eventArchives.find(a=>a.id==='encore-2025-1213');
+  assert.equal(a.entries.length,17);
+  assert(!a.entries.some(e=>e.number===5));
+  assert.equal(a.entries.filter(e=>e.section==='UNIT').length,9);
+  for(const e of a.entries){
+    const song=research.songs.find(s=>s.id===e.songId);
+    assert(song);
+    if(e.section==='UNIT'){
+      assert(song.eventSourceIds.includes(a.sourceId));
+      assert(!song.coverEvidence.some(c=>c.team==='절대전력Z'&&c.sourceIds.includes(a.sourceId)));
+      assert(!searchSongs([song],'','japan').length);
+      assert.equal(searchSongs([song],'','repertoire').length,1);
+    }
+  }
 });

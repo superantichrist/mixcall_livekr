@@ -1,4 +1,4 @@
-const CACHE = "mixcall-a7f3ac21812a505b";
+const CACHE = "mixcall-b150d7f7c115f6ab";
 const ASSETS = ["./", "./index.html", "./styles.css", "./app.js", "./search.mjs", "./data.json", "./icon.svg", "./manifest.webmanifest", "./research.mjs", "./research.json", "./voice.mjs"];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(ASSETS))));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key.startsWith('mixcall-')&&key!==CACHE).map(key=>caches.delete(key)))).then(()=>self.clients.claim())));
