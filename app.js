@@ -1,6 +1,6 @@
 import {normalize, groupRecords, searchRecords, suggestions, readingLines, relatedRecords} from './search.mjs';
 import {VoicePractice} from './voice.mjs';
-import {prepareCatalog, searchSongs, ResearchBrowser, validateResearch} from './research.mjs';
+import {prepareCatalog, searchSongs, searchGroups, ResearchBrowser, validateResearch} from './research.mjs';
 
 const $ = selector => document.querySelector(selector);
 const voice = new VoicePractice($('#voice-panel'));
@@ -15,7 +15,7 @@ const stored = readLocal('mixcall.saved', []);
 const saved = new Set(Array.isArray(stored) ? stored : []);
 let data, records = [], matches = [], current = null, pageSize = 30, practice = false, revealed = 0, original = false;
 let voiceMode = false;
-let research, researchBrowser, view='mixes', songScope='covers';
+let research, researchBrowser, view='mixes', songScope='covers', groupScope='all', groupAgency='all';
 let toastTimer, lastFocused;
 const filters = {query:'', category:'all', kind:'all', savedOnly:false, sort:'source', saved};
 
@@ -41,7 +41,7 @@ function highlight(text) {
 }
 function setURL() {
   const url = new URL(location.href);
-  for (const [key, value, empty] of [['q',filters.query,''],['c',filters.category,'all'],['k',filters.kind,'all'],['v',filters.savedOnly?'saved':'',''],['sort',filters.sort,'source'],['tab',view,'mixes'],['scope',songScope,'covers']]) {
+  for (const [key, value, empty] of [['q',filters.query,''],['c',filters.category,'all'],['k',filters.kind,'all'],['v',filters.savedOnly?'saved':'',''],['sort',filters.sort,'source'],['tab',view,'mixes'],['scope',songScope,'covers'],['groups',groupScope,'all'],['agency',groupAgency,'all']]) {
     if (value !== empty) url.searchParams.set(key,value); else url.searchParams.delete(key);
   }
   history.replaceState(history.state, '', url);
@@ -53,21 +53,30 @@ function readURL() {
   filters.kind = ['intro','kojo','call','language','combo'].includes(params.get('k')) ? params.get('k') : 'all';
   filters.savedOnly = params.get('v') === 'saved';
   filters.sort = params.get('sort') === 'name' ? 'name' : 'source';
-  view=['songs','sources'].includes(params.get('tab'))?params.get('tab'):'mixes';
+  view=['songs','groups','sources'].includes(params.get('tab'))?params.get('tab'):'mixes';
   songScope=['multi','guide','japan','all'].includes(params.get('scope'))?params.get('scope'):'covers';
+  groupScope=params.get('groups')==='covers'?'covers':'all';
+  groupAgency=['none',...(research.groups||[]).map(g=>g.agency)].includes(params.get('agency'))?params.get('agency'):'all';
+  if(!groupAgency)groupAgency='all';
+  $('#group-agency').value=groupAgency;
   $('#query').value = filters.query; $('#category').value = filters.category; $('#sort').value = filters.sort;
 }
 function render() {
   if (!data) return;
-  $('#mix-view').hidden=view!=='mixes';$('#songs-view').hidden=view!=='songs';$('#sources-view').hidden=view!=='sources';
-  $('.skip').href=view==='songs'?'#song-results':view==='sources'?'#account-results':'#results';
+  $('#mix-view').hidden=view!=='mixes';$('#songs-view').hidden=view!=='songs';$('#groups-view').hidden=view!=='groups';$('#sources-view').hidden=view!=='sources';
+  $('.skip').href=view==='groups'?'#group-results':view==='songs'?'#song-results':view==='sources'?'#account-results':'#results';
   document.querySelectorAll('[data-view]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.view===view));
   document.querySelectorAll('[data-song-scope]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.songScope===songScope));
+  document.querySelectorAll('[data-group-scope]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.groupScope===groupScope));
   $('#clear-query').hidden=!filters.query;
-  $('#search-heading').textContent=view==='songs'?'좋아하는 곡부터 연습하기':view==='sources'?'믹스 자료와 정리계 찾기':'기억나는 한 구절로 찾기';
+  $('#search-heading').textContent=view==='groups'?'좋아하는 팀의 콜 찾아보기':view==='songs'?'좋아하는 곡부터 연습하기':view==='sources'?'믹스 자료와 정리계 찾기':'기억나는 한 구절로 찾기';
   if(view==='songs'){researchBrowser.renderSongs(filters.query,songScope);return;}
+  if(view==='groups'){researchBrowser.renderGroups(filters.query,groupScope,groupAgency);return;}
   if(view==='sources'){researchBrowser.renderSources(filters.query);return;}
-  const suggestedSongs=filters.query?searchSongs(research.songs,filters.query,'all'):[];
+  const suggestedGroups=filters.query?searchGroups(research.groups||[],research.songs,filters.query):[];
+  $('#group-suggestions').hidden=!suggestedGroups.length;
+  $('#group-suggestions').innerHTML='<span>관련 팀</span>'+suggestedGroups.slice(0,5).map(g=>`<button data-group="${escapeHTML(g.id)}">${escapeHTML(g.name)} ↗</button>`).join('');
+  const suggestedSongs=filters.query?searchSongs(research.songs,filters.query,'all',research.groups||[]):[];
   $('#song-suggestions').hidden=!suggestedSongs.length;
   $('#song-suggestions').innerHTML='<span>관련 곡</span>'+suggestedSongs.slice(0,5).map(s=>`<button data-song="${escapeHTML(s.id)}">${escapeHTML(s.title)} ↗</button>`).join('');
   matches = searchRecords(records,filters);
@@ -151,9 +160,17 @@ function closeReader() {
   else { const url=new URL(location.href);url.hash='';history.replaceState(null,'',url);closeReaderFromURL(); }
 }
 function showFromHash() {
-  let id='',song=''; try{const p=new URLSearchParams(location.hash.slice(1));id=p.get('mix')||'';song=p.get('song')||'';}catch{}
+  let id='',song='',group=''; try{const p=new URLSearchParams(location.hash.slice(1));id=p.get('mix')||'';song=p.get('song')||'';group=p.get('group')||'';}catch{}
   if(song){openSong(song,false);return;}
+  if(group){openGroup(group,false);return;}
   if(id) openReader(id,false); else if($('#reader').open) closeReaderFromURL();
+}
+function openGroup(id,changeURL=true){
+  const group=(research.groups||[]).find(g=>g.id===id);if(!group)return;
+  if($('#reader').open)closeReaderFromURL();
+  view='groups';groupScope='all';groupAgency='all';filters.query='';$('#query').value='';$('#group-agency').value='all';render();
+  if(changeURL){setURL();const u=new URL(location.href);u.hash='group='+id;history.replaceState(null,'',u);}
+  const card=document.getElementById('group-'+id);if(card){card.open=true;card.scrollIntoView({block:'start'});card.querySelector('summary').focus({preventScroll:true});}
 }
 function openSong(id,changeURL=true){
   const song=research.songs.find(s=>s.id===id);if(!song)return;
@@ -206,14 +223,18 @@ function applyPreferences() {
   for(const button of document.querySelectorAll('[data-theme]')) if(button.tagName==='BUTTON') button.setAttribute('aria-pressed',button.dataset.theme===prefs.theme);
   $('meta[name="theme-color"]').content=getComputedStyle(document.documentElement).getPropertyValue('--bg').trim();
 }
-function setQuery(query) { filters.query=query;$('#query').value=query;pageSize=30;setURL();render(); }
+function clearDetailHash(){if(/(?:^#|&)(?:song|group)=/.test(location.hash)){const u=new URL(location.href);u.hash='';history.replaceState(null,'',u);}}
+function setQuery(query) { clearDetailHash();filters.query=query;$('#query').value=query;pageSize=30;setURL();render(); }
 function resetFilters() {
   Object.assign(filters,{query:'',category:'all',kind:'all',savedOnly:false});
   $('#query').value='';$('#category').value='all';pageSize=30;setURL();render();
 }
 document.addEventListener('click',event=>{
-  const tab=event.target.closest('[data-view]');if(tab){view=tab.dataset.view;setURL();render();return;}
+  const tab=event.target.closest('[data-view]');if(tab){clearDetailHash();view=tab.dataset.view;setURL();render();return;}
   const scope=event.target.closest('[data-song-scope]');if(scope){songScope=scope.dataset.songScope;setURL();render();return;}
+  const groupScopeButton=event.target.closest('[data-group-scope]');if(groupScopeButton){clearDetailHash();groupScope=groupScopeButton.dataset.groupScope;setURL();render();return;}
+  const group=event.target.closest('[data-group]');if(group){openGroup(group.dataset.group);return;}
+  const groupShare=event.target.closest('[data-group-share]');if(groupShare){const url=new URL(location.href);url.search='';url.searchParams.set('tab','groups');url.hash='group='+groupShare.dataset.groupShare;copyText(url.href,'팀 링크를 복사했습니다.');return;}
   const song=event.target.closest('[data-song]');if(song){openSong(song.dataset.song);return;}
   const songShare=event.target.closest('[data-song-share]');if(songShare){const url=new URL(location.href);url.search='';url.searchParams.set('tab','songs');url.searchParams.set('scope','all');url.hash='song='+songShare.dataset.songShare;copyText(url.href,'곡 링크를 복사했습니다.');return;}
   const open=event.target.closest('[data-open]');if(open){openReader(open.dataset.open);return;}
@@ -233,6 +254,8 @@ $('#search-form').addEventListener('submit',e=>{e.preventDefault();clearTimeout(
 $('#clear-query').addEventListener('click',()=>{clearTimeout(inputTimer);setQuery('');$('#query').focus();});
 $('#category').addEventListener('change',e=>{filters.category=e.target.value;pageSize=30;setURL();render();});
 $('#sort').addEventListener('change',e=>{filters.sort=e.target.value;setURL();render();});
+$('#group-agency').addEventListener('change',e=>{clearDetailHash();groupAgency=e.target.value;setURL();render();});
+$('#reset-groups').addEventListener('click',()=>{groupScope='all';groupAgency='all';$('#group-agency').value='all';setQuery('');});
 $('#saved-view').addEventListener('click',()=>{filters.savedOnly=true;pageSize=30;setURL();render();});
 $('#all-view').addEventListener('click',()=>{filters.savedOnly=false;pageSize=30;setURL();render();});
 $('#reset-filters').addEventListener('click',resetFilters);
@@ -278,12 +301,15 @@ async function load() {
     data=originalData;if(!data.records?.length||!data.categories?.length)throw new Error('Invalid dataset');
     research=results[1].status==='fulfilled'?results[1].value:null;
     if(!research||validateResearch(research,originalData).length){
-      research={sources:[],songs:[],accounts:[],mixes:[],annotations:[]};
+      research={sources:[],songs:[],groups:[],accounts:[],mixes:[],annotations:[]};
       $('#research-status').hidden=false;$('#research-status').textContent='곡·외부 자료를 불러오지 못했습니다. 원본 사전은 이용할 수 있으며, 새로고침하면 다시 시도합니다.';
-    }else{$('#research-status').hidden=false;$('#research-status').textContent=`추가 자료: ${research.songs.length}곡 · 믹스 ${research.mixes.length}개 형태 · 정리계 ${research.accounts.length}곳`;}
+    }else{$('#research-status').hidden=false;$('#research-status').textContent=`추가 자료: ${(research.groups||[]).length}팀 · ${research.songs.length}곡 · 믹스 ${research.mixes.length}개 형태 · 정리계 ${research.accounts.length}곳`;}
     if(research.mixes.length)data=prepareCatalog(originalData,research);
     records=groupRecords(data);
     researchBrowser=new ResearchBrowser(research,records);
+    $('#group-method-text').textContent=research.groupMethodology||'';
+    const agencies=[...new Set((research.groups||[]).map(g=>g.agency).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'ko'));
+    $('#group-agency').innerHTML='<option value="all">전체 소속</option>'+agencies.map(a=>`<option value="${escapeHTML(a)}">${escapeHTML(a)}</option>`).join('')+'<option value="none">소속 표기 없음</option>';
     $('#research-checked').textContent=research.checkedAt?`자료 확인 ${research.checkedAt} · 각 카드에서 게시·수정일과 확인 범위를 볼 수 있습니다.`:'외부 자료를 불러오지 못했습니다.';
     $('#collection-method-text').textContent=research.methodology||'';
     $('#category').innerHTML='<option value="all">전체 분류</option>'+data.categories.map(c=>`<option value="${c.id}">${escapeHTML(c.name)} (${c.count})</option>`).join('');

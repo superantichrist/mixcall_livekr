@@ -147,6 +147,236 @@
       "checkedAt": "2026-09-09",
       "access": "공개 검색 확인",
       "note": "공개 검색에 노출된 곡명·커버·가이드 안내를 확인했습니다. 첨부 이미지의 전체 콜은 이 사이트에 전사하지 않았습니다."
+    },
+    {
+      "id": "azito-ravia",
+      "label": "아지토 · 라비아 등록 정보",
+      "url": "https://azito.kr/team/434",
+      "kind": "국내 그룹 등록 정보",
+      "checkedAt": "2026-09-09",
+      "note": "등록 정보와 제공된 아티스트 화면을 대조했습니다. 페이지의 갱신 시점은 확인되지 않았습니다."
+    },
+    {
+      "id": "azito-itori",
+      "label": "아지토 · 이토리 등록 정보",
+      "url": "https://azito.kr/team/159",
+      "kind": "국내 그룹 등록 정보",
+      "checkedAt": "2026-09-09",
+      "note": "등록 정보와 제공된 아티스트 화면을 대조했습니다. 페이지의 갱신 시점은 확인되지 않았습니다."
+    },
+    {
+      "id": "azito-cushacker",
+      "label": "아지토 · 큐스해커 등록 정보",
+      "url": "https://azito.kr/team/348",
+      "kind": "국내 그룹 등록 정보",
+      "checkedAt": "2026-09-09",
+      "note": "등록 정보와 제공된 아티스트 화면을 대조했습니다. 페이지의 갱신 시점은 확인되지 않았습니다."
+    },
+    {
+      "id": "azito-ugopoupee",
+      "label": "아지토 · 우고케!프페랜드 등록 정보",
+      "url": "https://azito.kr/team/20",
+      "kind": "국내 그룹 등록 정보",
+      "checkedAt": "2026-09-09",
+      "note": "등록 정보와 제공된 아티스트 화면을 대조했습니다. 페이지의 갱신 시점은 확인되지 않았습니다."
+    },
+    {
+      "id": "azito-miere",
+      "label": "아지토 · 미에르 등록 정보",
+      "url": "https://azito.kr/team/335",
+      "kind": "국내 그룹 등록 정보",
+      "checkedAt": "2026-09-09",
+      "note": "등록 정보와 제공된 아티스트 화면을 대조했습니다. 페이지의 갱신 시점은 확인되지 않았습니다."
+    },
+    {
+      "id": "azito-pochipuri",
+      "label": "아지토 · 포치푸리 등록 정보",
+      "url": "https://azito.kr/team/1",
+      "kind": "국내 그룹 등록 정보",
+      "checkedAt": "2026-09-09",
+      "note": "등록 정보와 제공된 아티스트 화면을 대조했습니다. 페이지의 갱신 시점은 확인되지 않았습니다."
+    },
+    {
+      "id": "azito-midnightsyndrome",
+      "label": "아지토 · 미드나잇신드롬 등록 정보",
+      "url": "https://azito.kr/team/306",
+      "kind": "국내 그룹 등록 정보",
+      "checkedAt": "2026-09-09",
+      "note": "등록 정보와 제공된 아티스트 화면을 대조했습니다. 페이지의 갱신 시점은 확인되지 않았습니다."
+    },
+    {
+      "id": "azito-logshite",
+      "label": "아지토 · 로그시테 등록 정보",
+      "url": "https://azito.kr/team/332",
+      "kind": "국내 그룹 등록 정보",
+      "checkedAt": "2026-09-09",
+      "note": "등록 정보와 제공된 아티스트 화면을 대조했습니다. 페이지의 갱신 시점은 확인되지 않았습니다."
+    },
+    {
+      "id": "azito-torisetsu",
+      "label": "아지토 · 토리세츠 등록 정보",
+      "url": "https://azito.kr/team/333",
+      "kind": "국내 그룹 등록 정보",
+      "checkedAt": "2026-09-09",
+      "note": "등록 정보와 제공된 아티스트 화면을 대조했습니다. 페이지의 갱신 시점은 확인되지 않았습니다."
+    },
+    {
+      "id": "azito-huruchu",
+      "label": "아지토 · 후루츄 등록 정보",
+      "url": "https://azito.kr/team/179",
+      "kind": "국내 그룹 등록 정보",
+      "checkedAt": "2026-09-09",
+      "note": "등록 정보와 제공된 아티스트 화면을 대조했습니다. 페이지의 갱신 시점은 확인되지 않았습니다."
+    },
+    {
+      "id": "azito-shirona",
+      "label": "아지토 · 시로나 등록 정보",
+      "url": "https://azito.kr/team/336",
+      "kind": "국내 그룹 등록 정보",
+      "checkedAt": "2026-09-09",
+      "note": "등록 정보와 제공된 아티스트 화면을 대조했습니다. 페이지의 갱신 시점은 확인되지 않았습니다."
+    },
+    {
+      "id": "azito-hanamatsu",
+      "label": "아지토 · 하나마츠 등록 정보",
+      "url": "https://azito.kr/team/381",
+      "kind": "국내 그룹 등록 정보",
+      "checkedAt": "2026-09-09",
+      "note": "등록 정보와 제공된 아티스트 화면을 대조했습니다. 페이지의 갱신 시점은 확인되지 않았습니다."
+    },
+    {
+      "id": "azito-obsid",
+      "label": "아지토 · 옵시드 등록 정보",
+      "url": "https://azito.kr/team/277",
+      "kind": "국내 그룹 등록 정보",
+      "checkedAt": "2026-09-09",
+      "note": "등록 정보와 제공된 아티스트 화면을 대조했습니다. 페이지의 갱신 시점은 확인되지 않았습니다."
+    },
+    {
+      "id": "azito-namikai",
+      "label": "아지토 · 나미카이 등록 정보",
+      "url": "https://azito.kr/team/222",
+      "kind": "국내 그룹 등록 정보",
+      "checkedAt": "2026-09-09",
+      "note": "등록 정보와 제공된 아티스트 화면을 대조했습니다. 페이지의 갱신 시점은 확인되지 않았습니다."
+    },
+    {
+      "id": "azito-nemuriyume",
+      "label": "아지토 · 네무리유메 등록 정보",
+      "url": "https://azito.kr/team/287",
+      "kind": "국내 그룹 등록 정보",
+      "checkedAt": "2026-09-09",
+      "note": "등록 정보와 제공된 아티스트 화면을 대조했습니다. 페이지의 갱신 시점은 확인되지 않았습니다."
+    },
+    {
+      "id": "azito-gachame",
+      "label": "아지토 · 가챠메 등록 정보",
+      "url": "https://azito.kr/team/418",
+      "kind": "국내 그룹 등록 정보",
+      "checkedAt": "2026-09-09",
+      "note": "등록 정보와 제공된 아티스트 화면을 대조했습니다. 페이지의 갱신 시점은 확인되지 않았습니다."
+    },
+    {
+      "id": "azito-muro",
+      "label": "아지토 · 뮤로 등록 정보",
+      "url": "https://azito.kr/team/165",
+      "kind": "국내 그룹 등록 정보",
+      "checkedAt": "2026-09-09",
+      "note": "등록 정보와 제공된 아티스트 화면을 대조했습니다. 페이지의 갱신 시점은 확인되지 않았습니다."
+    },
+    {
+      "id": "azito-sungangirokbu",
+      "label": "아지토 · 순간기록부 등록 정보",
+      "url": "https://azito.kr/team/325",
+      "kind": "국내 그룹 등록 정보",
+      "checkedAt": "2026-09-09",
+      "note": "등록 정보와 제공된 아티스트 화면을 대조했습니다. 페이지의 갱신 시점은 확인되지 않았습니다."
+    },
+    {
+      "id": "azito-faithous",
+      "label": "아지토 · 페이터스 등록 정보",
+      "url": "https://azito.kr/team/371",
+      "kind": "국내 그룹 등록 정보",
+      "checkedAt": "2026-09-09",
+      "note": "등록 정보와 제공된 아티스트 화면을 대조했습니다. 페이지의 갱신 시점은 확인되지 않았습니다."
+    },
+    {
+      "id": "azito-amakize",
+      "label": "아지토 · 아마키제 등록 정보",
+      "url": "https://azito.kr/team/367",
+      "kind": "국내 그룹 등록 정보",
+      "checkedAt": "2026-09-09",
+      "note": "등록 정보와 제공된 아티스트 화면을 대조했습니다. 페이지의 갱신 시점은 확인되지 않았습니다."
+    },
+    {
+      "id": "azito-mecchaparty",
+      "label": "아지토 · 멧챠파티 등록 정보",
+      "url": "https://azito.kr/team/451",
+      "kind": "국내 그룹 등록 정보",
+      "checkedAt": "2026-09-09",
+      "note": "공개 검색에 노출된 팀명과 멤버 3명까지 확인했습니다. 상세 페이지 전체를 열람한 자료는 아닙니다."
+    },
+    {
+      "id": "azito-majiqun",
+      "label": "아지토 · 마지큥 등록 정보",
+      "url": "https://azito.kr/team/441",
+      "kind": "국내 그룹 등록 정보",
+      "checkedAt": "2026-09-09",
+      "note": "등록 정보와 제공된 아티스트 화면을 대조했습니다. 페이지의 갱신 시점은 확인되지 않았습니다."
+    },
+    {
+      "id": "miere-melon-video",
+      "label": "미에르 해온 · 메론소다 직캠 · 2026-09-05",
+      "url": "https://www.youtube.com/watch?v=bn3fb2a83fQ",
+      "kind": "국내 커버 영상",
+      "checkedAt": "2026-09-09",
+      "note": "영상 제목의 팀·멤버·곡·공연일을 확인했습니다. 영상의 콜을 청취·전사한 자료는 아닙니다.",
+      "performedAt": "2026-09-05"
+    },
+    {
+      "id": "miere-kawaii-video",
+      "label": "미에르 해온 · 귀엽기만 하면 안 되나요? · 2026-06-21",
+      "url": "https://www.youtube.com/watch?v=TtqUZe3aJB0",
+      "kind": "국내 커버 영상",
+      "checkedAt": "2026-09-09",
+      "note": "직캠 제목에서 미에르 해온과 곡명, 260621 표기를 확인했습니다. 콜 구간은 확인하지 않았습니다.",
+      "performedAt": "2026-06-21"
+    },
+    {
+      "id": "cutie-kawaii-official",
+      "label": "CUTIE STREET · 원곡 안내",
+      "url": "https://cutiestreet.asobisystem.com/news/detail/34051",
+      "kind": "원곡 공식 정보",
+      "checkedAt": "2026-09-09",
+      "note": "공식 사이트에서 원곡 제목과 아티스트를 확인했습니다.",
+      "publishedAt": "2024-10-07"
+    },
+    {
+      "id": "torisetsu-saku-video",
+      "label": "토리세츠 키라 · 사쿠JUMP!! · 2026-05-23",
+      "url": "https://www.youtube.com/watch?v=lB7kkU5EOjM",
+      "kind": "국내 커버 영상",
+      "checkedAt": "2026-09-09",
+      "note": "직캠 제목·설명에서 팀·멤버·원곡 아티스트·공연일을 확인했습니다. 믹스 타이밍은 추정하지 않았습니다.",
+      "performedAt": "2026-05-23",
+      "publishedAt": "2026-05-31"
+    },
+    {
+      "id": "torisetsu-kisshug-video",
+      "label": "토리세츠 치나 · 키스하그 침략자 · 2026-04-11",
+      "url": "https://www.youtube.com/watch?v=HmBZjdbwMlY&t=234s",
+      "kind": "국내 커버 영상",
+      "checkedAt": "2026-09-09",
+      "note": "공연 영상 설명의 03:54 キスハグ侵略者！ 표기를 확인했습니다. 링크의 시간은 곡 시작이며 믹스 시작 시각이 아닙니다.",
+      "performedAt": "2026-04-11"
+    },
+    {
+      "id": "triangle-guide",
+      "label": "タムトモ · 트라이앵글 드리머 콜 가이드",
+      "url": "https://ameblo.jp/tamutomo0818/entry-12329658904.html",
+      "kind": "일본 곡별 가이드",
+      "checkedAt": "2026-09-09",
+      "note": "간주에 삼각함수 믹스가 표기된 이전 일본 가이드입니다. 국내 팀의 실제 콜 편성과 같다고 확인한 자료는 아닙니다."
     }
   ],
   "accounts": [
@@ -846,6 +1076,13 @@
             "kr-directory"
           ],
           "kind": "정리 목록"
+        },
+        {
+          "team": "토리세츠",
+          "sourceIds": [
+            "torisetsu-kisshug-video"
+          ],
+          "kind": "공연 영상 설명 · 2026-04-11"
         }
       ],
       "placements": [
@@ -1837,7 +2074,686 @@
       ],
       "guideSourceIds": [],
       "note": "치스파 가변을 연결해 찾아볼 수 있는 일본 사용 예시입니다."
+    },
+    {
+      "id": "melon-soda",
+      "title": "메론소다",
+      "titleJa": "メロンソーダ",
+      "artist": "夢みるアドレセンス",
+      "aliases": [
+        "멜론소다",
+        "Melon Soda",
+        "유메미루 아도레센스"
+      ],
+      "coverEvidence": [
+        {
+          "team": "미에르",
+          "sourceIds": [
+            "miere-melon-video"
+          ],
+          "kind": "직캠 제목·설명"
+        }
+      ],
+      "placements": [],
+      "guideSourceIds": [],
+      "note": "2026-09-05 공연의 해온 직캠 제목에서 커버를 확인했습니다. 믹스와 구간은 아직 연결하지 않았습니다."
+    },
+    {
+      "id": "kawaii-dake",
+      "title": "귀엽기만 하면 안 되나요?",
+      "titleJa": "かわいいだけじゃだめですか？",
+      "artist": "CUTIE STREET",
+      "aliases": [
+        "카와이다케",
+        "카와이이다케",
+        "큐티 스트리트",
+        "Kawaii Dake ja Dame Desu ka"
+      ],
+      "coverEvidence": [
+        {
+          "team": "미에르",
+          "sourceIds": [
+            "miere-kawaii-video"
+          ],
+          "kind": "직캠 제목·설명"
+        }
+      ],
+      "placements": [],
+      "guideSourceIds": [],
+      "note": "미에르 해온의 2026-06-21 직캠 제목 기준입니다. 해당 무대의 믹스 구간은 미확인입니다.",
+      "referenceSourceIds": [
+        "cutie-kawaii-official"
+      ]
+    },
+    {
+      "id": "saku-jump",
+      "title": "사쿠JUMP!!",
+      "titleJa": "サクジャンプ!!",
+      "artist": "サクサクJUMBLE",
+      "aliases": [
+        "사쿠점프",
+        "사쿠쟘프",
+        "サクJUMP!!",
+        "사쿠사쿠 잠블"
+      ],
+      "coverEvidence": [
+        {
+          "team": "토리세츠",
+          "sourceIds": [
+            "torisetsu-saku-video"
+          ],
+          "kind": "직캠 제목·설명"
+        }
+      ],
+      "placements": [],
+      "guideSourceIds": [],
+      "note": "토리세츠 키라의 2026-05-23 직캠 제목·설명에서 커버를 확인했습니다. 믹스 구간은 미확인입니다."
+    },
+    {
+      "id": "triangle-dreamer",
+      "title": "트라이앵글 드리머",
+      "titleJa": "トライアングル・ドリーマー",
+      "artist": "虹のコンキスタドール",
+      "aliases": [
+        "트라이앵글드리머",
+        "트라이앵글 드리머",
+        "트라이앙구루 도리마",
+        "니지노 콘키스타도르",
+        "니지콘",
+        "Triangle Dreamer"
+      ],
+      "coverEvidence": [
+        {
+          "team": "후루츄",
+          "sourceIds": [
+            "kr-directory"
+          ],
+          "kind": "2025년 커버 정리 목록"
+        },
+        {
+          "team": "키미마치",
+          "sourceIds": [
+            "kr-directory"
+          ],
+          "kind": "2025년 커버 정리 목록"
+        },
+        {
+          "team": "요조프레",
+          "sourceIds": [
+            "kr-directory"
+          ],
+          "kind": "2025년 커버 정리 목록"
+        }
+      ],
+      "placements": [
+        {
+          "section": "간주 · 일본 가이드",
+          "mixIds": [
+            "intermediate-22"
+          ],
+          "sourceIds": [
+            "triangle-guide"
+          ],
+          "note": "가이드의 간주에 삼각함수 믹스 전체 형태가 있습니다. 국내 공연별 채택 여부는 별도 확인이 필요합니다."
+        }
+      ],
+      "guideSourceIds": [],
+      "note": "국내 팀의 커버 목록과 일본 콜 가이드의 간주를 각각 연결했습니다. 커버 근거는 2025년 목록입니다."
     }
   ],
-  "methodology": "국내 커버 증거와 믹스 사용 예시를 각각 확인해 연결했습니다. 팀 수는 수집한 자료에 기재된 서로 다른 팀 수이며 전체 공연 빈도나 인기 순위가 아닙니다. 공개 X는 검색으로 확인된 제목·안내와 원문 링크를 통합했으며 미열람 이미지·비공개 본문은 전사하지 않았습니다."
+  "methodology": "국내 커버 증거와 믹스 사용 예시를 각각 확인해 연결했습니다. 팀 수는 수집한 자료에 기재된 서로 다른 팀 수이며 전체 공연 빈도나 인기 순위가 아닙니다. 공개 X는 검색으로 확인된 제목·안내와 원문 링크를 통합했으며 미열람 이미지·비공개 본문은 전사하지 않았습니다.",
+  "groups": [
+    {
+      "id": "ravia",
+      "name": "라비아",
+      "aliases": [
+        "RAVIA"
+      ],
+      "agency": "AURORA",
+      "members": [
+        "쿠라",
+        "미사",
+        "네무"
+      ],
+      "memberAliases": [],
+      "memberBasis": "provided-screen",
+      "sourceIds": [
+        "azito-ravia"
+      ],
+      "checkedAt": "2026-09-09",
+      "mixIds": [],
+      "accountHandles": [],
+      "note": "",
+      "debut": "2026-08-23"
+    },
+    {
+      "id": "itori",
+      "name": "이토리",
+      "aliases": [
+        "Itori"
+      ],
+      "agency": "AURORA",
+      "members": [
+        "마유",
+        "피이",
+        "요미",
+        "제노",
+        "미케"
+      ],
+      "memberAliases": [],
+      "memberBasis": "provided-screen",
+      "sourceIds": [
+        "azito-itori"
+      ],
+      "checkedAt": "2026-09-09",
+      "mixIds": [],
+      "accountHandles": [],
+      "note": "",
+      "debut": "2025-01-18"
+    },
+    {
+      "id": "cushacker",
+      "name": "큐스해커",
+      "aliases": [
+        "CUS HACKER",
+        "큐스 해커"
+      ],
+      "agency": "FLIP PRODUCTION",
+      "members": [
+        "밍하",
+        "유카",
+        "키네",
+        "시츠"
+      ],
+      "memberAliases": [],
+      "memberBasis": "provided-screen",
+      "sourceIds": [
+        "azito-cushacker"
+      ],
+      "checkedAt": "2026-09-09",
+      "mixIds": [],
+      "accountHandles": [],
+      "note": "첨부 화면의 FLIP PRO… 표기를 아지토 등록 정보의 FLIP PRODUCTION으로 보완했습니다.",
+      "debut": "2026-03-22"
+    },
+    {
+      "id": "ugopoupee",
+      "name": "우고케!프페랜드",
+      "aliases": [
+        "우고프페",
+        "프페랜드",
+        "우고케!! 프페랜드",
+        "UgoPoupee"
+      ],
+      "agency": "레더베리",
+      "members": [
+        "마이나",
+        "레에마이",
+        "치오",
+        "유"
+      ],
+      "memberAliases": [],
+      "memberBasis": "provided-screen",
+      "sourceIds": [
+        "azito-ugopoupee"
+      ],
+      "checkedAt": "2026-09-09",
+      "mixIds": [
+        "korean-15",
+        "korean-16"
+      ],
+      "accountHandles": [],
+      "note": "시트의 프페랜드 빵 믹스는 이전 멤버 이름이 포함된 원문입니다. 현재 멤버용 콜로 자동 변경하지 않았습니다.",
+      "debut": "2022-04-16"
+    },
+    {
+      "id": "miere",
+      "name": "미에르",
+      "aliases": [
+        "MIERE"
+      ],
+      "agency": "여운기획",
+      "members": [
+        "모키",
+        "해온",
+        "히루",
+        "루시아"
+      ],
+      "memberAliases": [],
+      "memberBasis": "provided-screen",
+      "sourceIds": [
+        "azito-miere"
+      ],
+      "checkedAt": "2026-09-09",
+      "mixIds": [],
+      "accountHandles": [],
+      "note": "",
+      "debut": "2026-02-22"
+    },
+    {
+      "id": "pochipuri",
+      "name": "포치푸리",
+      "aliases": [
+        "Pochipuri"
+      ],
+      "agency": null,
+      "members": [
+        "아키",
+        "야미이",
+        "마시로"
+      ],
+      "memberAliases": [],
+      "memberBasis": "provided-screen",
+      "sourceIds": [
+        "azito-pochipuri"
+      ],
+      "checkedAt": "2026-09-09",
+      "mixIds": [],
+      "accountHandles": [],
+      "note": "",
+      "debut": "2022-11-13"
+    },
+    {
+      "id": "midnightsyndrome",
+      "name": "미드나잇신드롬",
+      "aliases": [
+        "Midnight Syndrome",
+        "미드나잇 신드롬"
+      ],
+      "agency": "AWAFE",
+      "members": [
+        "칸나",
+        "아즈",
+        "카나토",
+        "스이카"
+      ],
+      "memberAliases": [],
+      "memberBasis": "provided-screen",
+      "sourceIds": [
+        "azito-midnightsyndrome"
+      ],
+      "checkedAt": "2026-09-09",
+      "mixIds": [],
+      "accountHandles": [],
+      "note": "",
+      "debut": "2026-01-11"
+    },
+    {
+      "id": "logshite",
+      "name": "로그시테",
+      "aliases": [
+        "LOGSHITE"
+      ],
+      "agency": "RODA",
+      "members": [
+        "히카리",
+        "브이",
+        "레오",
+        "츄르"
+      ],
+      "memberAliases": [],
+      "memberBasis": "provided-screen",
+      "sourceIds": [
+        "azito-logshite"
+      ],
+      "checkedAt": "2026-09-09",
+      "mixIds": [],
+      "accountHandles": [],
+      "note": "",
+      "debut": "2026-02-13"
+    },
+    {
+      "id": "torisetsu",
+      "name": "토리세츠",
+      "aliases": [
+        "Torisetsu"
+      ],
+      "agency": "여운기획",
+      "members": [
+        "치나",
+        "키라",
+        "토아"
+      ],
+      "memberAliases": [],
+      "memberBasis": "provided-screen",
+      "sourceIds": [
+        "azito-torisetsu"
+      ],
+      "checkedAt": "2026-09-09",
+      "mixIds": [],
+      "accountHandles": [],
+      "note": "",
+      "debut": "2026-02-22"
+    },
+    {
+      "id": "huruchu",
+      "name": "후루츄",
+      "aliases": [
+        "HURUCHU",
+        "ふる〜Chu!♡"
+      ],
+      "agency": null,
+      "members": [
+        "하츠",
+        "이즈나",
+        "히냐",
+        "푸에"
+      ],
+      "memberAliases": [],
+      "memberBasis": "provided-screen",
+      "sourceIds": [
+        "azito-huruchu"
+      ],
+      "checkedAt": "2026-09-09",
+      "mixIds": [],
+      "accountHandles": [],
+      "note": "",
+      "debut": "2025-04-18"
+    },
+    {
+      "id": "shirona",
+      "name": "시로나",
+      "aliases": [
+        "Shirona"
+      ],
+      "agency": "AURORA",
+      "members": [
+        "티아",
+        "치유",
+        "슈이"
+      ],
+      "memberAliases": [],
+      "memberBasis": "provided-screen",
+      "sourceIds": [
+        "azito-shirona"
+      ],
+      "checkedAt": "2026-09-09",
+      "mixIds": [],
+      "accountHandles": [],
+      "note": "",
+      "debut": "2026-03-21"
+    },
+    {
+      "id": "hanamatsu",
+      "name": "하나마츠",
+      "aliases": [
+        "Hanamatsu"
+      ],
+      "agency": null,
+      "members": [
+        "치로",
+        "이로",
+        "니코",
+        "마유우",
+        "차오"
+      ],
+      "memberAliases": [],
+      "memberBasis": "provided-screen",
+      "sourceIds": [
+        "azito-hanamatsu"
+      ],
+      "checkedAt": "2026-09-09",
+      "mixIds": [],
+      "accountHandles": [],
+      "note": "제공된 화면에는 차오가 추가로 표시되어 있습니다. 조회한 아지토 페이지와 인원 표기가 달라 화면의 5명을 유지했습니다.",
+      "debut": "2026-05-09",
+      "profileMembers": [
+        "치로",
+        "이로",
+        "니코",
+        "마유우"
+      ]
+    },
+    {
+      "id": "obsid",
+      "name": "옵시드",
+      "aliases": [
+        "Obsid"
+      ],
+      "agency": "J&L",
+      "members": [
+        "비비",
+        "카렌"
+      ],
+      "memberAliases": [],
+      "memberBasis": "provided-screen",
+      "sourceIds": [
+        "azito-obsid"
+      ],
+      "checkedAt": "2026-09-09",
+      "mixIds": [],
+      "accountHandles": [
+        "obsid_mix"
+      ],
+      "note": "제공된 화면은 비비·카렌, 아지토 조회본은 묘·비비·카렌으로 표기가 다릅니다. 이 차이만으로 탈퇴·활동 상태를 판단하지 않습니다.",
+      "debut": "2025-11-14",
+      "profileMembers": [
+        "묘",
+        "비비",
+        "카렌"
+      ]
+    },
+    {
+      "id": "namikai",
+      "name": "나미카이",
+      "aliases": [
+        "NAMIKAI"
+      ],
+      "agency": null,
+      "members": [
+        "코이",
+        "시로",
+        "키사키"
+      ],
+      "memberAliases": [],
+      "memberBasis": "provided-screen",
+      "sourceIds": [
+        "azito-namikai"
+      ],
+      "checkedAt": "2026-09-09",
+      "mixIds": [],
+      "accountHandles": [],
+      "note": "",
+      "debut": "2025-08-03"
+    },
+    {
+      "id": "nemuriyume",
+      "name": "네무리유메",
+      "aliases": [
+        "Nemuriyume",
+        "네무리 유메"
+      ],
+      "agency": null,
+      "members": [
+        "코오리",
+        "미루"
+      ],
+      "memberAliases": [],
+      "memberBasis": "provided-screen",
+      "sourceIds": [
+        "azito-nemuriyume"
+      ],
+      "checkedAt": "2026-09-09",
+      "mixIds": [],
+      "accountHandles": [],
+      "note": ""
+    },
+    {
+      "id": "gachame",
+      "name": "가챠메",
+      "aliases": [
+        "Gachame"
+      ],
+      "agency": null,
+      "members": [
+        "치카",
+        "에피",
+        "유루",
+        "스이"
+      ],
+      "memberAliases": [],
+      "memberBasis": "provided-screen",
+      "sourceIds": [
+        "azito-gachame"
+      ],
+      "checkedAt": "2026-09-09",
+      "mixIds": [],
+      "accountHandles": [],
+      "note": ""
+    },
+    {
+      "id": "muro",
+      "name": "뮤로",
+      "aliases": [
+        "MURO"
+      ],
+      "agency": null,
+      "members": [
+        "나비",
+        "히아",
+        "네온"
+      ],
+      "memberAliases": [],
+      "memberBasis": "provided-screen",
+      "sourceIds": [
+        "azito-muro"
+      ],
+      "checkedAt": "2026-09-09",
+      "mixIds": [],
+      "accountHandles": [],
+      "note": "",
+      "debut": "2025-02-01"
+    },
+    {
+      "id": "sungangirokbu",
+      "name": "순간기록부",
+      "aliases": [
+        "순간 기록부"
+      ],
+      "agency": "RODA",
+      "members": [
+        "유하",
+        "치에코",
+        "요이",
+        "쇼코"
+      ],
+      "memberAliases": [],
+      "memberBasis": "provided-screen",
+      "sourceIds": [
+        "azito-sungangirokbu"
+      ],
+      "checkedAt": "2026-09-09",
+      "mixIds": [],
+      "accountHandles": [],
+      "note": "",
+      "debut": "2026-02-27"
+    },
+    {
+      "id": "faithous",
+      "name": "페이터스",
+      "aliases": [
+        "Faithous"
+      ],
+      "agency": "VORA",
+      "members": [
+        "소마",
+        "요코",
+        "무",
+        "토우"
+      ],
+      "memberAliases": [],
+      "memberBasis": "provided-screen",
+      "sourceIds": [
+        "azito-faithous"
+      ],
+      "checkedAt": "2026-09-09",
+      "mixIds": [],
+      "accountHandles": [],
+      "note": "",
+      "debut": "2026-04-07"
+    },
+    {
+      "id": "amakize",
+      "name": "아마키제",
+      "aliases": [
+        "Amakize"
+      ],
+      "agency": "도만",
+      "members": [
+        "유아",
+        "사츠이",
+        "사나",
+        "츄키",
+        "치요리"
+      ],
+      "memberAliases": [
+        "샤나"
+      ],
+      "memberBasis": "provided-screen",
+      "sourceIds": [
+        "azito-amakize"
+      ],
+      "checkedAt": "2026-09-09",
+      "mixIds": [],
+      "accountHandles": [],
+      "note": "첨부 화면의 사나와 아지토의 샤나 표기를 함께 검색할 수 있습니다. 멤버 목록에는 화면 표기를 유지했습니다.",
+      "debut": "2026-05-01",
+      "profileMembers": [
+        "유아",
+        "사츠이",
+        "샤나",
+        "츄키",
+        "치요리"
+      ]
+    },
+    {
+      "id": "mecchaparty",
+      "name": "멧챠파티",
+      "aliases": [
+        "멧챠 파티",
+        "Meccha Party"
+      ],
+      "agency": null,
+      "members": [
+        "우이",
+        "마야",
+        "나논"
+      ],
+      "memberAliases": [],
+      "memberBasis": "public-directory",
+      "sourceIds": [
+        "azito-mecchaparty"
+      ],
+      "checkedAt": "2026-09-09",
+      "mixIds": [],
+      "accountHandles": [],
+      "note": "제공된 화면에는 팀명만 보여 멤버는 아지토 등록 정보에서 보강했습니다."
+    },
+    {
+      "id": "majiqun",
+      "name": "마지큥",
+      "aliases": [
+        "MajiQun"
+      ],
+      "agency": null,
+      "members": [
+        "시안",
+        "카루",
+        "삐요",
+        "미야",
+        "츄시"
+      ],
+      "memberAliases": [],
+      "memberBasis": "public-directory",
+      "sourceIds": [
+        "azito-majiqun"
+      ],
+      "checkedAt": "2026-09-09",
+      "mixIds": [],
+      "accountHandles": [],
+      "note": "제공된 화면에는 팀명만 보여 멤버는 아지토 등록 정보에서 보강했습니다.",
+      "debut": "2026-08-28"
+    }
+  ],
+  "groupMethodology": "제공된 아지토 아티스트 화면의 20팀과 상단에 나온 2팀을 등록했습니다. 멤버·소속은 자료에 나타난 표기이며 현재 활동 여부를 보증하지 않습니다. 멤버 이름 검색은 그 멤버가 속한 팀의 커버 자료로 이어지며, 해당 멤버의 모든 곡 참여를 뜻하지 않습니다. 예정 라이브 수는 공연 빈도·인기 순위로 사용하지 않습니다."
 }

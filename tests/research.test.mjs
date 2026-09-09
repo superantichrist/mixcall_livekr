@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {prepareCatalog,searchSongs,coverTeams,validateResearch} from '../research.mjs';
+import {prepareCatalog,searchSongs,searchGroups,songsForGroup,groupForTeam,coverTeams,validateResearch} from '../research.mjs';
 import {groupRecords,searchRecords} from '../search.mjs';
 const read=name=>JSON.parse(fs.readFileSync(new URL('../'+name,import.meta.url),'utf8'));
 const original=read('data.json'),research=read('research.json');
@@ -34,4 +34,42 @@ test('song names and Japanese aliases lead to the original practice text',()=>{
   assert(searchRecords(records,{query:'日体大'}).some(r=>r.id==='variants2025-13'));
   assert(searchRecords(records,{query:'チスパ可変',category:'supplement'}).some(r=>r.id==='jp-chispa'));
   assert.equal(records.filter(r=>r.name.includes('치이카와')).length,2);
+});
+
+test('members and team aliases connect to evidence without borrowing another team roster',()=>{
+  const groups=research.groups;
+  assert.equal(groups.length,22);
+  assert.deepEqual(searchGroups(groups,research.songs,'해온').map(g=>g.id),['miere']);
+  assert(searchGroups(groups,research.songs,'ㅎㅇ').some(g=>g.id==='miere'));
+  assert.equal(groupForTeam(groups,'우고프페').id,'ugopoupee');
+  assert(songsForGroup(groupForTeam(groups,'우고프페'),research.songs).some(s=>s.id==='auto'));
+  assert.deepEqual(searchGroups(groups,research.songs,'','all','여운기획').map(g=>g.id),['miere','torisetsu']);
+  assert.equal(searchGroups(groups,research.songs,'라비아','covers').length,0);
+  assert.equal(searchGroups(groups,research.songs,'샤나')[0].id,'amakize');
+  // 오토필리아 also has other cover teams; their members must not become MURO's members.
+  assert(!searchGroups(groups,research.songs,'마이나').some(g=>g.id==='muro'));
+  assert.deepEqual(searchSongs(research.songs,'해온','covers',groups).map(s=>s.id),['melon-soda','kawaii-dake']);
+  const practice=groupRecords(prepareCatalog(original,research));
+  assert(searchRecords(practice,{query:'히냐'}).some(r=>r.id==='intermediate-22'));
+  assert.equal(searchRecords(practice,{query:'해온'}).length,0);
+});
+
+test('group snapshots preserve conflicting source spellings and videos do not imply mix timing',()=>{
+  const group=id=>research.groups.find(g=>g.id===id);
+  assert.deepEqual(group('obsid').members,['비비','카렌']);
+  assert(group('obsid').profileMembers.includes('묘'));
+  assert(group('hanamatsu').members.includes('차오'));
+  assert(!group('hanamatsu').profileMembers.includes('차오'));
+  assert(group('amakize').members.includes('사나'));
+  assert(group('amakize').profileMembers.includes('샤나'));
+  assert.equal(group('mecchaparty').memberBasis,'public-directory');
+  for(const id of ['melon-soda','kawaii-dake','saku-jump']){
+    const song=research.songs.find(s=>s.id===id);
+    assert.equal(song.placements.length,0);
+    assert.equal(song.guideSourceIds.length,0);
+    assert(song.coverEvidence.every(e=>e.sourceIds.length));
+  }
+  const invalid=structuredClone(research);
+  invalid.groups[0].mixIds=['invented-mix'];
+  assert(validateResearch(invalid,original).some(e=>e.includes('unknown group mix')));
 });
