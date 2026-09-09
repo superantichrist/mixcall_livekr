@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {prepareCatalog,searchSongs,searchGroups,songsForGroup,groupForTeam,coverTeams,validateResearch} from '../research.mjs';
+import {prepareCatalog,searchSongs,searchGroups,songsForGroup,groupForTeam,coverTeams,repertoireTeams,validateResearch} from '../research.mjs';
 import {groupRecords,searchRecords} from '../search.mjs';
 const read=name=>JSON.parse(fs.readFileSync(new URL('../'+name,import.meta.url),'utf8'));
 const original=read('data.json'),research=read('research.json');
@@ -48,10 +48,13 @@ test('members and team aliases connect to evidence without borrowing another tea
   assert.equal(searchGroups(groups,research.songs,'샤나')[0].id,'amakize');
   // 오토필리아 also has other cover teams; their members must not become MURO's members.
   assert(!searchGroups(groups,research.songs,'마이나').some(g=>g.id==='muro'));
-  assert.deepEqual(searchSongs(research.songs,'해온','covers',groups).map(s=>s.id),['melon-soda','kawaii-dake']);
+  const memberCovers=searchSongs(research.songs,'해온','covers',groups);
+  assert(memberCovers.some(s=>s.id==='melon-soda'));
+  assert(memberCovers.some(s=>s.id==='triangle-dreamer'));
+  assert(!memberCovers.some(s=>s.id==='miere-ready-go'));
   const practice=groupRecords(prepareCatalog(original,research));
   assert(searchRecords(practice,{query:'히냐'}).some(r=>r.id==='intermediate-22'));
-  assert.equal(searchRecords(practice,{query:'해온'}).length,0);
+  assert(searchRecords(practice,{query:'해온'}).some(r=>r.id==='intermediate-22'));
 });
 
 test('group snapshots preserve conflicting source spellings and videos do not imply mix timing',()=>{
@@ -72,4 +75,30 @@ test('group snapshots preserve conflicting source spellings and videos do not im
   const invalid=structuredClone(research);
   invalid.groups[0].mixIds=['invented-mix'];
   assert(validateResearch(invalid,original).some(e=>e.includes('unknown group mix')));
+});
+
+test('official setlists preserve order and distinguish credited songs, covers and partial evidence',()=>{
+  const miere=groupForTeam(research.groups,'미에르');
+  assert.equal(songsForGroup(miere,research.songs).length,8);
+  assert.equal(searchSongs(research.songs,'미에르','official',research.groups).length,8);
+  assert.equal(searchSongs(research.songs,'해온','repertoire',research.groups).length,8);
+  for(const id of ['miere-ready-go','miere-candy-pop']){
+    const song=research.songs.find(s=>s.id===id);
+    assert.deepEqual(coverTeams(song),[]);
+    assert.deepEqual(repertoireTeams(song),['미에르']);
+    assert.equal(searchSongs([song],'','covers').length,0);
+    assert.equal(searchSongs([song],'','japan').length,0);
+    assert.equal(searchSongs([song],'','credited').length,1);
+    assert.equal(song.placements.length,0);
+  }
+  const july=research.setlists.find(s=>s.id==='miere-2026-0718');
+  assert.deepEqual(july.entries.map(e=>e.songId),['melon-soda','triangle-dreamer','summer-cider','miere-ready-go']);
+  assert.equal(july.eventDate,'2026-07-18');
+  assert.notEqual(july.publishedAt,july.eventDate);
+  const partial=research.setlists.filter(s=>!s.complete);
+  assert.equal(partial.length,2);
+  assert(partial.every(s=>s.eventDate===null));
+  const invalid=structuredClone(research);
+  invalid.setlists[0].entries.push({songId:'extra',listedTitle:'unrelated',listedArtist:'test'});
+  assert(validateResearch(invalid,original).some(e=>e.includes('missing song evidence')));
 });

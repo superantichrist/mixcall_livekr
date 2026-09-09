@@ -15,7 +15,7 @@ const stored = readLocal('mixcall.saved', []);
 const saved = new Set(Array.isArray(stored) ? stored : []);
 let data, records = [], matches = [], current = null, pageSize = 30, practice = false, revealed = 0, original = false;
 let voiceMode = false;
-let research, researchBrowser, view='mixes', songScope='covers', groupScope='all', groupAgency='all';
+let research, researchBrowser, view='mixes', songScope='repertoire', groupScope='all', groupAgency='all';
 let toastTimer, lastFocused;
 const filters = {query:'', category:'all', kind:'all', savedOnly:false, sort:'source', saved};
 
@@ -41,7 +41,7 @@ function highlight(text) {
 }
 function setURL() {
   const url = new URL(location.href);
-  for (const [key, value, empty] of [['q',filters.query,''],['c',filters.category,'all'],['k',filters.kind,'all'],['v',filters.savedOnly?'saved':'',''],['sort',filters.sort,'source'],['tab',view,'mixes'],['scope',songScope,'covers'],['groups',groupScope,'all'],['agency',groupAgency,'all']]) {
+  for (const [key, value, empty] of [['q',filters.query,''],['c',filters.category,'all'],['k',filters.kind,'all'],['v',filters.savedOnly?'saved':'',''],['sort',filters.sort,'source'],['tab',view,'mixes'],['scope',songScope,'repertoire'],['groups',groupScope,'all'],['agency',groupAgency,'all']]) {
     if (value !== empty) url.searchParams.set(key,value); else url.searchParams.delete(key);
   }
   history.replaceState(history.state, '', url);
@@ -54,7 +54,7 @@ function readURL() {
   filters.savedOnly = params.get('v') === 'saved';
   filters.sort = params.get('sort') === 'name' ? 'name' : 'source';
   view=['songs','groups','sources'].includes(params.get('tab'))?params.get('tab'):'mixes';
-  songScope=['multi','guide','japan','all'].includes(params.get('scope'))?params.get('scope'):'covers';
+  songScope=['covers','credited','official','multi','guide','japan','all'].includes(params.get('scope'))?params.get('scope'):'repertoire';
   groupScope=params.get('groups')==='covers'?'covers':'all';
   groupAgency=['none',...(research.groups||[]).map(g=>g.agency)].includes(params.get('agency'))?params.get('agency'):'all';
   if(!groupAgency)groupAgency='all';
@@ -231,7 +231,7 @@ function resetFilters() {
 }
 document.addEventListener('click',event=>{
   const tab=event.target.closest('[data-view]');if(tab){clearDetailHash();view=tab.dataset.view;setURL();render();return;}
-  const scope=event.target.closest('[data-song-scope]');if(scope){songScope=scope.dataset.songScope;setURL();render();return;}
+  const scope=event.target.closest('[data-song-scope]');if(scope){clearDetailHash();songScope=scope.dataset.songScope;setURL();render();return;}
   const groupScopeButton=event.target.closest('[data-group-scope]');if(groupScopeButton){clearDetailHash();groupScope=groupScopeButton.dataset.groupScope;setURL();render();return;}
   const group=event.target.closest('[data-group]');if(group){openGroup(group.dataset.group);return;}
   const groupShare=event.target.closest('[data-group-share]');if(groupShare){const url=new URL(location.href);url.search='';url.searchParams.set('tab','groups');url.hash='group='+groupShare.dataset.groupShare;copyText(url.href,'팀 링크를 복사했습니다.');return;}
@@ -311,7 +311,7 @@ async function load() {
     const agencies=[...new Set((research.groups||[]).map(g=>g.agency).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'ko'));
     $('#group-agency').innerHTML='<option value="all">전체 소속</option>'+agencies.map(a=>`<option value="${escapeHTML(a)}">${escapeHTML(a)}</option>`).join('')+'<option value="none">소속 표기 없음</option>';
     $('#research-checked').textContent=research.checkedAt?`자료 확인 ${research.checkedAt} · 각 카드에서 게시·수정일과 확인 범위를 볼 수 있습니다.`:'외부 자료를 불러오지 못했습니다.';
-    $('#collection-method-text').textContent=research.methodology||'';
+    $('#collection-method-text').textContent=[research.methodology,research.setlistMethodology].filter(Boolean).join(' ');
     $('#category').innerHTML='<option value="all">전체 분류</option>'+data.categories.map(c=>`<option value="${c.id}">${escapeHTML(c.name)} (${c.count})</option>`).join('');
     $('#data-summary').textContent=`${data.categories.length}개 분류 · ${records.length}개 검색 항목 · 같은 원문은 한곳에 모았습니다`;
     const date=new Intl.DateTimeFormat('ko-KR',{timeZone:'Asia/Seoul',year:'numeric',month:'long',day:'numeric'}).format(new Date(data.importedAt));
