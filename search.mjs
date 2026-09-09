@@ -49,7 +49,7 @@ export function groupRecords(data) {
       record.name, record.text, record.origins.join(' '), record.example,
       record.ingredients.join(' '), record.sources.map(r => r.note + ' ' + r.referenceLabel).join(' '),
       record.categories.map(id => data.categories.find(c => c.id === id)?.name || '').join(' '),
-      section,
+      section, (record.aliases || []).join(' '), record.linkedSearch || '',
     ].join(' '));
     record.searchInitials = normalize(initials(record.searchBody));
     record.titleInitials = normalize(initials(record.name));

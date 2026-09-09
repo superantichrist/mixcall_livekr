@@ -1,5 +1,6 @@
 import {normalize, groupRecords, searchRecords, suggestions, readingLines, relatedRecords} from './search.mjs';
 import {VoicePractice} from './voice.mjs';
+import {prepareCatalog, searchSongs, ResearchBrowser, validateResearch} from './research.mjs';
 
 const $ = selector => document.querySelector(selector);
 const voice = new VoicePractice($('#voice-panel'));
@@ -14,6 +15,7 @@ const stored = readLocal('mixcall.saved', []);
 const saved = new Set(Array.isArray(stored) ? stored : []);
 let data, records = [], matches = [], current = null, pageSize = 30, practice = false, revealed = 0, original = false;
 let voiceMode = false;
+let research, researchBrowser, view='mixes', songScope='covers';
 let toastTimer, lastFocused;
 const filters = {query:'', category:'all', kind:'all', savedOnly:false, sort:'source', saved};
 
@@ -39,7 +41,7 @@ function highlight(text) {
 }
 function setURL() {
   const url = new URL(location.href);
-  for (const [key, value, empty] of [['q',filters.query,''],['c',filters.category,'all'],['k',filters.kind,'all'],['v',filters.savedOnly?'saved':'',''],['sort',filters.sort,'source']]) {
+  for (const [key, value, empty] of [['q',filters.query,''],['c',filters.category,'all'],['k',filters.kind,'all'],['v',filters.savedOnly?'saved':'',''],['sort',filters.sort,'source'],['tab',view,'mixes'],['scope',songScope,'covers']]) {
     if (value !== empty) url.searchParams.set(key,value); else url.searchParams.delete(key);
   }
   history.replaceState(history.state, '', url);
@@ -51,10 +53,22 @@ function readURL() {
   filters.kind = ['intro','kojo','call','language','combo'].includes(params.get('k')) ? params.get('k') : 'all';
   filters.savedOnly = params.get('v') === 'saved';
   filters.sort = params.get('sort') === 'name' ? 'name' : 'source';
+  view=['songs','sources'].includes(params.get('tab'))?params.get('tab'):'mixes';
+  songScope=['multi','guide','japan','all'].includes(params.get('scope'))?params.get('scope'):'covers';
   $('#query').value = filters.query; $('#category').value = filters.category; $('#sort').value = filters.sort;
 }
 function render() {
   if (!data) return;
+  $('#mix-view').hidden=view!=='mixes';$('#songs-view').hidden=view!=='songs';$('#sources-view').hidden=view!=='sources';
+  document.querySelectorAll('[data-view]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.view===view));
+  document.querySelectorAll('[data-song-scope]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.songScope===songScope));
+  $('#clear-query').hidden=!filters.query;
+  $('#search-heading').textContent=view==='songs'?'좋아하는 곡부터 연습하기':view==='sources'?'믹스 자료와 정리계 찾기':'기억나는 한 구절로 찾기';
+  if(view==='songs'){researchBrowser.renderSongs(filters.query,songScope);return;}
+  if(view==='sources'){researchBrowser.renderSources(filters.query);return;}
+  const suggestedSongs=filters.query?searchSongs(research.songs,filters.query,'all'):[];
+  $('#song-suggestions').hidden=!suggestedSongs.length;
+  $('#song-suggestions').innerHTML='<span>관련 곡</span>'+suggestedSongs.slice(0,5).map(s=>`<button data-song="${escapeHTML(s.id)}">${escapeHTML(s.title)} ↗</button>`).join('');
   matches = searchRecords(records,filters);
   const totalSaved = records.filter(isSaved).length;
   $('#saved-count').textContent = totalSaved;
@@ -115,7 +129,11 @@ function openReader(id, changeURL=true) {
   $('#reader-resources').innerHTML=record.resources.length?'<h3>참고 영상·자료</h3><div class="resource-links">'+record.resources.map((r,i)=>`<a class="resource-link" href="${safeURL(r.url)}" target="_blank" rel="noopener noreferrer">▶ ${escapeHTML(r.label==='바로가기'?`참고 자료 ${i+1}`:r.label)} ↗</a>`).join('')+'</div>':'<h3>참고 자료</h3><p class="small-note">이 항목에는 원본에 직접 연결된 영상이 없습니다.</p>';
   const related=relatedRecords(records,record);
   $('#reader-related').innerHTML=related.length?'<h3>함께 볼 믹스</h3><div class="related-list">'+related.map(r=>`<button data-open="${r.id}">${escapeHTML(r.name)}</button>`).join('')+'</div>':'';
-  $('#reader-sources').innerHTML=record.sources.map(r=>`<a href="${safeURL(r.sourceUrl)}" target="_blank" rel="noopener noreferrer">${escapeHTML(categoryName(r.category))} · ${r.sourceRow}행 ↗</a>${r.origin?'<p>원본의 출처 표기: '+escapeHTML(r.origin)+'</p>':''}`).join('')+(records.some(r=>r.id!==record.id && normalize(r.name)===normalize(record.name))?'<p>같은 이름에 서로 다른 원문 표기가 있어 별도 항목으로 유지했습니다.</p>':'');
+  $('#reader-sources').innerHTML=record.sources.map(r=>`<a href="${safeURL(r.sourceUrl)}" target="_blank" rel="noopener noreferrer">${escapeHTML(categoryName(r.category))} · ${r.sourceRow?`${r.sourceRow}행`:'일본어 출처 원문'} ↗</a>${r.origin?'<p>출처 표기: '+escapeHTML(r.origin)+'</p>':''}`).join('')+(records.some(r=>r.id!==record.id && normalize(r.name)===normalize(record.name))?'<p>같은 이름에 서로 다른 원문 표기가 있어 별도 항목으로 유지했습니다.</p>':'');
+  const linkedSongs=research.songs.filter(s=>s.placements.some(p=>p.mixIds.some(id=>record.sourceIds.includes(id))));
+  $('#reader-songs').innerHTML=linkedSongs.length?'<h3>이 믹스로 연습할 곡</h3><div class="related-list">'+linkedSongs.map(s=>`<button data-song="${escapeHTML(s.id)}">${escapeHTML(s.title)} ↗</button>`).join('')+'</div><p class="small-note">곡 카드에서 사용 구간과 국내 커버 근거를 확인하세요.</p>':'';
+  const annotations=record.sources.map(r=>r.annotation).filter(Boolean);
+  $('#reader-evidence').innerHTML=annotations.length?'<h3>외부 자료 보강</h3>'+annotations.map(a=>`<p class="small-note">${escapeHTML(a.note)}</p><p class="evidence-links">${a.sourceIds.map(id=>researchBrowser.sourceLink(id)).join(' · ')}</p>`).join(''):'';
   document.querySelector('.source-details').open=false;
   renderChant();
   if (!wasOpen) { $('#reader').showModal(); document.body.classList.add('modal-open'); }
@@ -132,8 +150,16 @@ function closeReader() {
   else { const url=new URL(location.href);url.hash='';history.replaceState(null,'',url);closeReaderFromURL(); }
 }
 function showFromHash() {
-  let id=''; try{id=new URLSearchParams(location.hash.slice(1)).get('mix')||'';}catch{}
+  let id='',song=''; try{const p=new URLSearchParams(location.hash.slice(1));id=p.get('mix')||'';song=p.get('song')||'';}catch{}
+  if(song){openSong(song,false);return;}
   if(id) openReader(id,false); else if($('#reader').open) closeReaderFromURL();
+}
+function openSong(id,changeURL=true){
+  const song=research.songs.find(s=>s.id===id);if(!song)return;
+  if($('#reader').open)closeReaderFromURL();
+  view='songs';songScope='all';filters.query='';$('#query').value='';render();
+  if(changeURL){setURL();const u=new URL(location.href);u.hash='song='+id;history.replaceState(null,'',u);}
+  const card=document.getElementById('song-'+id);if(card){card.open=true;card.scrollIntoView({block:'start'});card.querySelector('summary').focus({preventScroll:true});}
 }
 function decorateLine(line) {
   const escaped=escapeHTML(line);
@@ -145,7 +171,7 @@ function renderChant() {
   $('#practice-mode').setAttribute('aria-pressed',practice);
   $('#voice-mode').setAttribute('aria-pressed',voiceMode);
   $('#original-toggle').setAttribute('aria-pressed',original);
-  $('#original-toggle').textContent=original?'편한 줄바꿈':'원문 보기';
+  $('#original-toggle').textContent=original?'편한 줄바꿈':current.transcription?'한글 표기 그대로':'원문 보기';
   $('#original-toggle').disabled=practice||voiceMode;
   $('#chant').hidden=voiceMode;
   const text=original?current.text:personalized(current.text);
@@ -185,6 +211,10 @@ function resetFilters() {
   $('#query').value='';$('#category').value='all';pageSize=30;setURL();render();
 }
 document.addEventListener('click',event=>{
+  const tab=event.target.closest('[data-view]');if(tab){view=tab.dataset.view;setURL();render();return;}
+  const scope=event.target.closest('[data-song-scope]');if(scope){songScope=scope.dataset.songScope;setURL();render();return;}
+  const song=event.target.closest('[data-song]');if(song){openSong(song.dataset.song);return;}
+  const songShare=event.target.closest('[data-song-share]');if(songShare){const url=new URL(location.href);url.search='';url.searchParams.set('tab','songs');url.searchParams.set('scope','all');url.hash='song='+songShare.dataset.songShare;copyText(url.href,'곡 링크를 복사했습니다.');return;}
   const open=event.target.closest('[data-open]');if(open){openReader(open.dataset.open);return;}
   const save=event.target.closest('[data-save]');if(save){toggleSave(save.dataset.save);return;}
   const query=event.target.closest('[data-query]');if(query){setQuery(query.dataset.query);return;}
@@ -241,13 +271,24 @@ window.addEventListener('online',networkStatus);window.addEventListener('offline
 async function load() {
   $('#load-error').hidden=true;
   try{
-    const response=await fetch('./data.json');if(!response.ok)throw new Error(response.status);
-    data=await response.json();if(!data.records?.length||!data.categories?.length)throw new Error('Invalid dataset');
+    const results=await Promise.allSettled(['./data.json','./research.json'].map(async url=>{const r=await fetch(url);if(!r.ok)throw new Error(r.status);return r.json();}));
+    if(results[0].status!=='fulfilled')throw results[0].reason;
+    const originalData=results[0].value;
+    data=originalData;if(!data.records?.length||!data.categories?.length)throw new Error('Invalid dataset');
+    research=results[1].status==='fulfilled'?results[1].value:null;
+    if(!research||validateResearch(research,originalData).length){
+      research={sources:[],songs:[],accounts:[],mixes:[],annotations:[]};
+      $('#research-status').hidden=false;$('#research-status').textContent='곡·외부 자료를 불러오지 못했습니다. 원본 사전은 이용할 수 있으며, 새로고침하면 다시 시도합니다.';
+    }else{$('#research-status').hidden=false;$('#research-status').textContent=`추가 자료: ${research.songs.length}곡 · 믹스 ${research.mixes.length}개 형태 · 정리계 ${research.accounts.length}곳`;}
+    if(research.mixes.length)data=prepareCatalog(originalData,research);
     records=groupRecords(data);
+    researchBrowser=new ResearchBrowser(research,records);
+    $('#research-checked').textContent=research.checkedAt?`자료 확인 ${research.checkedAt} · 각 카드에서 게시·수정일과 확인 범위를 볼 수 있습니다.`:'외부 자료를 불러오지 못했습니다.';
+    $('#collection-method-text').textContent=research.methodology||'';
     $('#category').innerHTML='<option value="all">전체 분류</option>'+data.categories.map(c=>`<option value="${c.id}">${escapeHTML(c.name)} (${c.count})</option>`).join('');
     $('#data-summary').textContent=`${data.categories.length}개 분류 · ${records.length}개 검색 항목 · 같은 원문은 한곳에 모았습니다`;
     const date=new Intl.DateTimeFormat('ko-KR',{timeZone:'Asia/Seoul',year:'numeric',month:'long',day:'numeric'}).format(new Date(data.importedAt));
-    $('#source-date').textContent=`${date}에 가져온 원본 ${data.records.length}개 항목 기준 · 실시간 갱신 자료가 아닙니다.`;
+    $('#source-date').textContent=`${date}에 가져온 원본 ${originalData.records.length}개 항목 기준 · 외부 보강은 별도 출처를 표시합니다. 실시간 갱신 자료가 아닙니다.`;
     $('#source-link').href=data.sourceUrl;readURL();render();showFromHash();
   }catch(error){$('#load-error').hidden=false;$('#result-count').textContent='자료를 불러오지 못했습니다.';$('#data-summary').textContent='연결 상태를 확인해 주세요.';}
 }

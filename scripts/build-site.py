@@ -8,6 +8,7 @@ import shutil
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "_site"
 FILES = ["index.html", "styles.css", "app.js", "search.mjs", "data.json", "icon.svg", "manifest.webmanifest"]
+FILES.extend(["research.mjs", "research.json"])
 if (ROOT / "voice.mjs").exists():
     FILES.append("voice.mjs")
 data = json.loads((ROOT / "data.json").read_text())

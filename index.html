@@ -29,16 +29,19 @@
     <section class="search-area" aria-labelledby="search-heading">
       <div class="heading-row"><h1 id="search-heading">기억나는 한 구절로 찾기</h1><span id="offline-status" class="status" hidden>오프라인</span></div>
       <p class="intro" id="data-summary">콜·믹스 자료를 불러오고 있습니다.</p>
+      <nav class="main-views" aria-label="찾아보기 방식"><button data-view="mixes" aria-pressed="true">믹스 사전</button><button data-view="songs" aria-pressed="false">곡으로 찾기</button><button data-view="sources" aria-pressed="false">자료·정리계</button></nav>
       <form role="search" id="search-form" autocomplete="off">
         <div class="searchbox"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg>
           <label class="sr-only" for="query">믹스명, 팀명, 구절 또는 초성 검색</label>
-          <input id="query" type="search" maxlength="300" placeholder="믹스명, 팀명, 기억나는 구절…" enterkeyhint="search" autocapitalize="none" spellcheck="false">
+          <input id="query" type="search" maxlength="300" placeholder="곡명, 팀명, 믹스명, 기억나는 구절…" enterkeyhint="search" autocapitalize="none" spellcheck="false">
           <button id="clear-query" class="icon-button" type="button" aria-label="검색어 지우기" hidden>×</button>
         </div>
       </form>
       <div class="search-hints"><span>이렇게 찾아보세요</span><button data-query="가변산렌">가변산렌</button><button data-query="빵 믹스">빵 믹스</button><button data-query="미야미">미야미</button><button data-query="ㅎㄷ">ㅎㄷ</button></div>
     </section>
-    <section class="browse" aria-label="콜·믹스 찾아보기">
+    <p id="research-status" class="research-status" hidden></p>
+    <section class="browse" id="mix-view" aria-label="콜·믹스 찾아보기">
+      <div id="song-suggestions" class="song-suggestions" hidden></div>
       <div class="filterbar">
         <div class="view-switch" role="group" aria-label="전체 또는 즐겨찾기"><button id="all-view" aria-pressed="true">전체</button><button id="saved-view" aria-pressed="false">즐겨찾기 <span id="saved-count">0</span></button></div>
         <label class="category-field"><span class="sr-only">분류 선택</span><select id="category"><option value="all">전체 분류</option></select></label>
@@ -51,7 +54,20 @@
       <div id="load-error" class="empty" hidden><h2>자료를 불러오지 못했습니다.</h2><p>인터넷 연결을 확인한 후 다시 시도해 주세요.</p><button class="primary" id="retry-load">다시 불러오기</button></div>
       <button class="secondary more-button" id="load-more" hidden>더 보기</button>
     </section>
-    <footer class="footer"><p>원문·참고 영상 <a id="source-link" href="https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/htmlview#gid=1899659035" target="_blank" rel="noopener noreferrer">콜 / 믹스 기본 가이드 ↗</a></p><p id="source-date"></p><p class="source-notice">원본 안내: 영상과 텍스트가 다르면 텍스트를 우선합니다.</p></footer>
+    <section id="songs-view" class="research-view" aria-label="곡으로 찾기" hidden>
+      <div class="section-heading"><h2>이 곡에서 뭘 외치지?</h2><p>곡이나 국내 팀을 검색하고, 필요한 믹스를 눌러 연습하세요.</p></div>
+      <div class="kind-filters" role="group" aria-label="곡 범위"><button data-song-scope="covers" aria-pressed="true">국내 커버 확인</button><button data-song-scope="multi" aria-pressed="false">여러 팀 커버</button><button data-song-scope="guide" aria-pressed="false">국내 X 가이드</button><button data-song-scope="japan" aria-pressed="false">일본 사용 예시</button><button data-song-scope="all" aria-pressed="false">전체 곡</button></div>
+      <p class="small-note song-method">팀 수는 수집한 자료에서 확인한 수입니다. 공연 횟수나 인기 순위가 아닙니다. 일본 가이드의 구간·콜은 국내 공연과 다를 수 있습니다.</p>
+      <p id="song-count" class="research-count" role="status" aria-live="polite"></p><div id="song-results" class="song-results"></div>
+      <div id="song-empty" class="empty" hidden><h3>이 범위에서 찾은 곡이 없습니다.</h3><p>‘전체 곡’을 선택하거나 검색어를 짧게 바꿔보세요.</p></div>
+    </section>
+    <section id="sources-view" class="research-view" aria-label="자료와 정리계" hidden>
+      <div class="section-heading"><h2>원문까지 이어지는 자료실</h2><p id="research-checked"></p></div>
+      <details class="collection-method"><summary>자료를 통합한 기준</summary><p id="collection-method-text"></p><p>자료의 게시·수정일과 이번 확인일을 구분했습니다. 자동 수집이나 전체 계정의 실시간 동기화는 아닙니다.</p><a href="https://github.com/superantichrist/mixcall_livekr/issues/new" target="_blank" rel="noopener noreferrer">누락 곡·수정할 내용 제보 ↗</a></details>
+      <h2 class="source-group-heading">국내 믹스 정리계</h2><div id="account-results" class="source-grid"></div>
+      <h2 class="source-group-heading">일본의 체계적인 정리 자료</h2><div id="japan-results" class="source-grid"></div>
+    </section>
+    <footer class="footer"><p>원문·참고 영상 <a id="source-link" href="https://docs.google.com/spreadsheets/d/1nAeHdh_Cs3LjyeWHxtI17LJQBCTMF-qloiw3MU8K5jY/htmlview#gid=1899659035" target="_blank" rel="noopener noreferrer">콜 / 믹스 기본 가이드 ↗</a></p><p id="source-date"></p><p class="source-notice">원본 시트 안내: 영상과 텍스트가 다르면 텍스트를 우선합니다.</p></footer>
   </main>
 
   <dialog id="reader" class="reader" aria-labelledby="reader-title">
@@ -82,6 +98,8 @@
       <div id="reader-note" class="reader-note" hidden></div>
       <section id="reader-resources" class="reader-section"></section>
       <section id="reader-related" class="reader-section"></section>
+      <section id="reader-songs" class="reader-section"></section>
+      <section id="reader-evidence" class="reader-section"></section>
       <details class="source-details"><summary>원본 위치·표기 확인</summary><div id="reader-sources"></div></details>
     </div></div>
   </dialog>

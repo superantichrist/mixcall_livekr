@@ -1,0 +1,1843 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-09-09",
+  "sources": [
+    {
+      "id": "kr-directory",
+      "label": "국내 라이브아이돌 커버곡 목록 · DAISUKE",
+      "url": "https://nft-life.hateblo.jp/entry/liveidolslist",
+      "kind": "국내 커버 목록",
+      "checkedAt": "2026-09-09",
+      "publishedAt": "2025-10-28",
+      "note": "2025년 10월 기준 팬 정리 목록. 공연 횟수·현재 활동 여부를 뜻하지 않습니다."
+    },
+    {
+      "id": "seka-starter",
+      "label": "세카코모 니코 · 데뷔 공연 후기",
+      "url": "https://sekakomoniko.tistory.com/2",
+      "kind": "멤버 공연 후기",
+      "checkedAt": "2026-09-09",
+      "publishedAt": "2024-02-25",
+      "note": "2024-02-24 데뷔 공연에서 스타터팩을 했다는 멤버의 기록."
+    },
+    {
+      "id": "ilife-2026",
+      "label": "iLiFE! 곡별 콜 참고표 · Tatsuya",
+      "url": "https://note.com/_haruka1007/n/n57f916fa025d",
+      "kind": "일본 곡별 가이드",
+      "checkedAt": "2026-09-09",
+      "publishedAt": "2026-01-16",
+      "note": "일본 팬의 사용 예시. 국내 팀별 편곡·콜과 다를 수 있습니다."
+    },
+    {
+      "id": "onshitsu-intermediate",
+      "label": "音質派 · 중급 믹스 정리",
+      "url": "https://xn--nzwp98desh.com/post/2023/05/17/9911/",
+      "kind": "일본 믹스 사전",
+      "checkedAt": "2026-09-09",
+      "publishedAt": "2023-05-17",
+      "updatedAt": "2026-07-24",
+      "note": "쿠로후쿠 기본·PERFECT FULL·OVER 표기 확인."
+    },
+    {
+      "id": "onshitsu-language",
+      "label": "音質派 · 언어별 믹스 목록",
+      "url": "https://xn--nzwp98desh.com/post/2023/02/08/8013/",
+      "kind": "일본 믹스 사전",
+      "checkedAt": "2026-09-09",
+      "publishedAt": "2023-02-08",
+      "updatedAt": "2026-05-07",
+      "note": "언어별 표기와 상세 설명을 찾는 참고 목록."
+    },
+    {
+      "id": "lumen",
+      "label": "Lumen · 콜·오타게 정리",
+      "url": "https://note.com/nina5386485/n/nf3c4d76f27b3",
+      "kind": "일본 믹스 사전",
+      "checkedAt": "2026-09-09",
+      "publishedAt": "2026-03-26",
+      "note": "쿠로후쿠 일본어의 추가 구절과 연결 방식 확인."
+    },
+    {
+      "id": "peco8",
+      "label": "ぺこ · 8마디 믹스 목록",
+      "url": "https://note.com/pecoramu0/n/n6d5384486b65",
+      "kind": "일본 믹스 사전",
+      "checkedAt": "2026-09-09",
+      "publishedAt": "2024-09-26",
+      "note": "마디 수로 정리된 목록. 치스파 가변의 짧은 형태 확인."
+    },
+    {
+      "id": "peco-other",
+      "label": "ぺこ · 2·4·10마디 등 믹스 목록",
+      "url": "https://note.com/pecoramu0/n/n70f248517682",
+      "kind": "일본 믹스 사전",
+      "checkedAt": "2026-09-09",
+      "publishedAt": "2024-09-27",
+      "note": "치스파 12마디형, 치이카와 별형, 타케밍 긴 형태 확인. 신규 창작 연도를 뜻하지 않습니다."
+    },
+    {
+      "id": "cossey",
+      "label": "こっし〜 · MIX·콜 모음",
+      "url": "https://note.com/cossey_5051/n/ncab1ac590672",
+      "kind": "일본 믹스 사전",
+      "checkedAt": "2026-09-09",
+      "publishedAt": "2025-06-03",
+      "note": "치스파 가변 등 표기 대조에 사용한 분류형 목록."
+    },
+    {
+      "id": "extra-guide",
+      "label": "あいどる.com · 엑스트라팩 콜 설명",
+      "url": "https://xn--l8je5ivf.com/info/122/",
+      "kind": "일본 곡별 가이드",
+      "checkedAt": "2026-09-09",
+      "publishedAt": "2024-11-23",
+      "note": "간주의 가치코이 가변 3연을 설명. 원본 시트의 가치코이 가변 코죠와 연결했습니다."
+    },
+    {
+      "id": "mem-shout",
+      "label": "메모리아 · SHOUT 가이드",
+      "url": "https://x.com/MEMORIA_MIX/status/1907057096710819929",
+      "kind": "국내 X 가이드",
+      "checkedAt": "2026-09-09",
+      "access": "공개 검색 확인",
+      "note": "공개 검색에 노출된 곡명·커버·가이드 안내를 확인했습니다. 첨부 이미지의 전체 콜은 이 사이트에 전사하지 않았습니다."
+    },
+    {
+      "id": "rose-jinsei",
+      "label": "로즈트랩 · JUST MY ジンセイ 가이드",
+      "url": "https://x.com/rosetrap_mix/status/1823914268464722212",
+      "kind": "국내 X 가이드",
+      "checkedAt": "2026-09-09",
+      "access": "공개 검색 확인",
+      "note": "공개 검색에 노출된 곡명·커버·가이드 안내를 확인했습니다. 첨부 이미지의 전체 콜은 이 사이트에 전사하지 않았습니다."
+    },
+    {
+      "id": "mem-dally",
+      "label": "메모리아 · DALLY 임시 가이드",
+      "url": "https://x.com/MEMORIA_MIX/status/1927414050297643410",
+      "kind": "국내 X 가이드",
+      "checkedAt": "2026-09-09",
+      "access": "공개 검색 확인",
+      "note": "공개 검색에 노출된 곡명·커버·가이드 안내를 확인했습니다. 첨부 이미지의 전체 콜은 이 사이트에 전사하지 않았습니다."
+    },
+    {
+      "id": "rose-auto",
+      "label": "로즈트랩 · 오토필리아 가이드",
+      "url": "https://x.com/rosetrap_mix/status/1819031945369759881",
+      "kind": "국내 X 가이드",
+      "checkedAt": "2026-09-09",
+      "access": "공개 검색 확인",
+      "note": "공개 검색에 노출된 곡명·커버·가이드 안내를 확인했습니다. 첨부 이미지의 전체 콜은 이 사이트에 전사하지 않았습니다."
+    },
+    {
+      "id": "mem-memories",
+      "label": "메모리아 · Memories 가이드",
+      "url": "https://x.com/MEMORIA_MIX/status/1971619457392070724",
+      "kind": "국내 X 가이드",
+      "checkedAt": "2026-09-09",
+      "access": "공개 검색 확인",
+      "note": "공개 검색에 노출된 곡명·커버·가이드 안내를 확인했습니다. 첨부 이미지의 전체 콜은 이 사이트에 전사하지 않았습니다."
+    },
+    {
+      "id": "mem-dive",
+      "label": "메모리아 · DIVE in LIVE 가이드",
+      "url": "https://x.com/MEMORIA_MIX/status/1907099930650620127",
+      "kind": "국내 X 가이드",
+      "checkedAt": "2026-09-09",
+      "access": "공개 검색 확인",
+      "note": "공개 검색에 노출된 곡명·커버·가이드 안내를 확인했습니다. 첨부 이미지의 전체 콜은 이 사이트에 전사하지 않았습니다."
+    }
+  ],
+  "accounts": [
+    {
+      "name": "메모리아 · MEMORIA",
+      "handle": "MEMORIA_MIX",
+      "url": "https://x.com/MEMORIA_MIX",
+      "status": "공개 게시물 확인",
+      "note": "커버곡 가이드 4건을 곡 카드에 연결했습니다.",
+      "checkedAt": "2026-09-09",
+      "sourceIds": []
+    },
+    {
+      "name": "에하닷츠 · A8脱出",
+      "handle": "A8Escape_mix",
+      "url": "https://x.com/A8Escape_mix",
+      "status": "계정 소개 확인",
+      "note": "가이드 계정 소개와 국내 커버 목록의 링크를 확인했습니다. 개별 가이드 본문은 미확인입니다.",
+      "checkedAt": "2026-09-09",
+      "sourceIds": []
+    },
+    {
+      "name": "하챠시테 · ハチャして",
+      "handle": "HCST_MIX",
+      "url": "https://x.com/HCST_MIX",
+      "status": "계정 링크",
+      "note": "첨부 화면을 바탕으로 등록했습니다. 개별 가이드 본문은 미확인입니다.",
+      "checkedAt": "2026-09-09",
+      "sourceIds": []
+    },
+    {
+      "name": "옵시드 · Obsid",
+      "handle": "obsid_mix",
+      "url": "https://x.com/obsid_mix",
+      "status": "첨부 화면상 잠금",
+      "note": "비공개 게시물은 수집하지 않았습니다.",
+      "checkedAt": "2026-09-09",
+      "sourceIds": []
+    },
+    {
+      "name": "로즈트랩 · ローズトラップ",
+      "handle": "rosetrap_mix",
+      "url": "https://x.com/rosetrap_mix",
+      "status": "공개 게시물 확인",
+      "note": "커버곡 가이드 2건을 연결했습니다. 과거 자료이며 현재 활동을 뜻하지 않습니다.",
+      "checkedAt": "2026-09-09",
+      "sourceIds": []
+    },
+    {
+      "name": "아마타메 · 甘い呪いのため",
+      "handle": "amatame_mix",
+      "url": "https://x.com/amatame_mix",
+      "status": "첨부 화면상 잠금",
+      "note": "비공개 게시물은 수집하지 않았습니다.",
+      "checkedAt": "2026-09-09",
+      "sourceIds": []
+    },
+    {
+      "name": "유우야미 · 幽闇",
+      "handle": "YUUY4M1MIX",
+      "url": "https://x.com/YUUY4M1MIX",
+      "status": "첨부 화면상 잠금",
+      "note": "비공개 게시물은 수집하지 않았습니다.",
+      "checkedAt": "2026-09-09",
+      "sourceIds": []
+    },
+    {
+      "name": "믹스콜라 · Mixcola",
+      "handle": "Mixcola_snap_",
+      "url": "https://x.com/Mixcola_snap_",
+      "status": "계정 링크",
+      "note": "첨부 화면을 바탕으로 등록했습니다. 개별 가이드 본문은 미확인입니다.",
+      "checkedAt": "2026-09-09",
+      "sourceIds": []
+    },
+    {
+      "name": "레이에이 · 零鋭",
+      "handle": "reiemix",
+      "url": "https://x.com/reiemix",
+      "status": "첨부 화면상 잠금",
+      "note": "비공개 게시물은 수집하지 않았습니다.",
+      "checkedAt": "2026-09-09",
+      "sourceIds": []
+    },
+    {
+      "name": "후와스테 · fuwaste",
+      "handle": "FUWASTE_MIX",
+      "url": "https://x.com/FUWASTE_MIX",
+      "status": "정리 목록에서 확인",
+      "note": "국내 커버곡 목록에서 소개한 가이드 계정. 개별 게시물은 미확인입니다.",
+      "checkedAt": "2026-09-09",
+      "sourceIds": [
+        "kr-directory"
+      ]
+    },
+    {
+      "name": "코코이야 · ここいや",
+      "handle": "kokoiya_mix",
+      "url": "https://x.com/kokoiya_mix",
+      "status": "정리 목록에서 확인",
+      "note": "국내 커버곡 목록에서 소개한 가이드 계정. 개별 게시물은 미확인입니다.",
+      "checkedAt": "2026-09-09",
+      "sourceIds": [
+        "kr-directory"
+      ]
+    },
+    {
+      "name": "아이슈 · AISYU",
+      "handle": "AISYU_MIX",
+      "url": "https://x.com/AISYU_MIX",
+      "status": "정리 목록에서 확인",
+      "note": "국내 커버곡 목록에서 소개한 가이드 계정. 개별 게시물은 미확인입니다.",
+      "checkedAt": "2026-09-09",
+      "sourceIds": [
+        "kr-directory"
+      ]
+    },
+    {
+      "name": "이토리 · ETORI",
+      "handle": "etorimixcall",
+      "url": "https://x.com/etorimixcall",
+      "status": "정리 목록에서 확인",
+      "note": "국내 커버곡 목록에서 소개한 가이드 계정. 개별 게시물은 미확인입니다.",
+      "checkedAt": "2026-09-09",
+      "sourceIds": [
+        "kr-directory"
+      ]
+    },
+    {
+      "name": "하피즈 · Hapeez",
+      "handle": "hapeezmix",
+      "url": "https://x.com/hapeezmix",
+      "status": "정리 목록에서 확인",
+      "note": "국내 커버곡 목록에서 소개한 가이드 계정. 개별 게시물은 미확인입니다.",
+      "checkedAt": "2026-09-09",
+      "sourceIds": [
+        "kr-directory"
+      ]
+    },
+    {
+      "name": "뮤로 · Mewro",
+      "handle": "mewro_mixcall",
+      "url": "https://x.com/mewro_mixcall",
+      "status": "정리 목록에서 확인",
+      "note": "국내 커버곡 목록에서 소개한 가이드 계정. 개별 게시물은 미확인입니다.",
+      "checkedAt": "2026-09-09",
+      "sourceIds": [
+        "kr-directory"
+      ]
+    }
+  ],
+  "mixes": [
+    {
+      "id": "jp-kuro",
+      "name": "쿠로후쿠 믹스",
+      "text": "쟈쟈 화이보 와이파\n점파 핑가 단스 파마",
+      "category": "supplement",
+      "section": "일본 자료 보강",
+      "sourceNumber": 1,
+      "sourceRow": null,
+      "sourceUrl": "https://xn--nzwp98desh.com/post/2023/05/17/9911/",
+      "sourceRef": "onshitsu-intermediate",
+      "origin": "音質派 · 중급 믹스 정리",
+      "note": "스탠다드 뒤에 연결하는 형태. 추가 구절만 부르는 표기도 있어 앞부분의 중복에 주의하세요. 한글 독음은 연습을 위한 편집 표기입니다.",
+      "referenceLabel": "音質派 · 중급 믹스 정리",
+      "resources": [
+        {
+          "label": "音質派 · 중급 믹스 정리",
+          "url": "https://xn--nzwp98desh.com/post/2023/05/17/9911/"
+        }
+      ],
+      "ingredients": [],
+      "example": "",
+      "aliases": [
+        "黒服mix",
+        "쿠로후쿠",
+        "검은옷 믹스"
+      ],
+      "bars": null,
+      "transcription": true
+    },
+    {
+      "id": "jp-kuro-perfect",
+      "name": "쿠로후쿠 PERFECT FULL",
+      "text": "쟈쟈 화이보 와이파\n점파 핑가 단스 파마\n사부리 휭가",
+      "category": "supplement",
+      "section": "일본 자료 보강",
+      "sourceNumber": 2,
+      "sourceRow": null,
+      "sourceUrl": "https://xn--nzwp98desh.com/post/2023/05/17/9911/",
+      "sourceRef": "onshitsu-intermediate",
+      "origin": "音質派 · 중급 믹스 정리",
+      "note": "기본 쿠로후쿠 끝을 확장한 일본 자료의 별형입니다. 특정 국내 커버에서의 사용은 확인하지 않았습니다. 한글 독음은 연습을 위한 편집 표기입니다.",
+      "referenceLabel": "音質派 · 중급 믹스 정리",
+      "resources": [
+        {
+          "label": "音質派 · 중급 믹스 정리",
+          "url": "https://xn--nzwp98desh.com/post/2023/05/17/9911/"
+        }
+      ],
+      "ingredients": [],
+      "example": "",
+      "aliases": [
+        "黒服 PERFECT FULL",
+        "쿠로후쿠 퍼펙트 풀"
+      ],
+      "bars": null,
+      "transcription": true
+    },
+    {
+      "id": "jp-kuro-over",
+      "name": "쿠로후쿠 PERFECT FULL OVER",
+      "text": "쟈쟈 화이보 와이파\n점파 핑가 단스 파마\n사부리 휭가 세이브 바이자",
+      "category": "supplement",
+      "section": "일본 자료 보강",
+      "sourceNumber": 3,
+      "sourceRow": null,
+      "sourceUrl": "https://xn--nzwp98desh.com/post/2023/05/17/9911/",
+      "sourceRef": "onshitsu-intermediate",
+      "origin": "音質派 · 중급 믹스 정리",
+      "note": "PERFECT FULL 끝을 더 확장한 별형입니다. 특정 국내 커버에서의 사용은 확인하지 않았습니다. 한글 독음은 연습을 위한 편집 표기입니다.",
+      "referenceLabel": "音質派 · 중급 믹스 정리",
+      "resources": [
+        {
+          "label": "音質派 · 중급 믹스 정리",
+          "url": "https://xn--nzwp98desh.com/post/2023/05/17/9911/"
+        }
+      ],
+      "ingredients": [],
+      "example": "",
+      "aliases": [
+        "黒服 PERFECT FULL OVER",
+        "쿠로후쿠 퍼펙트 풀 오버"
+      ],
+      "bars": null,
+      "transcription": true
+    },
+    {
+      "id": "jp-kuro-japan",
+      "name": "쿠로후쿠 일본어 추가 구절",
+      "text": "쵸 우미우 마이 노죠",
+      "category": "supplement",
+      "section": "일본 자료 보강",
+      "sourceNumber": 4,
+      "sourceRow": null,
+      "sourceUrl": "https://note.com/nina5386485/n/nf3c4d76f27b3",
+      "sourceRef": "lumen",
+      "origin": "Lumen · 콜·오타게 정리",
+      "note": "일본어 믹스 뒤에 덧붙이는 부분만 수록했습니다. 일본 곡별 가이드의 키라메키 다이어리 예시와 연결했습니다. 한글 독음은 연습을 위한 편집 표기입니다.",
+      "referenceLabel": "Lumen · 콜·오타게 정리",
+      "resources": [
+        {
+          "label": "Lumen · 콜·오타게 정리",
+          "url": "https://note.com/nina5386485/n/nf3c4d76f27b3"
+        }
+      ],
+      "ingredients": [],
+      "example": "",
+      "aliases": [
+        "黒服日本語mix",
+        "검은옷 일본어",
+        "跳 海鵜 舞 農場"
+      ],
+      "bars": null,
+      "transcription": true
+    },
+    {
+      "id": "jp-chispa",
+      "name": "치스파 가변 · 8마디",
+      "text": "치스파 쟈마 마이 노죠\n챠페토라타이가 스트라이파\n죠쿄토비죠쿄 토라토라토라\n신센죠쿄토비 아마토라히",
+      "category": "supplement",
+      "section": "일본 자료 보강",
+      "sourceNumber": 5,
+      "sourceRow": null,
+      "sourceUrl": "https://note.com/pecoramu0/n/n6d5384486b65",
+      "sourceRef": "peco8",
+      "origin": "ぺこ · 8마디 믹스 목록",
+      "note": "원본 시트에 없던 짧은 형태입니다. 일본의 君セン！ 사용 예시는 길이를 명시하지 않아 12마디형으로 단정하지 않았습니다. 한글 독음은 연습을 위한 편집 표기입니다.",
+      "referenceLabel": "ぺこ · 8마디 믹스 목록",
+      "resources": [
+        {
+          "label": "ぺこ · 8마디 믹스 목록",
+          "url": "https://note.com/pecoramu0/n/n6d5384486b65"
+        }
+      ],
+      "ingredients": [],
+      "example": "",
+      "aliases": [
+        "チスパ可変",
+        "치스파 가변"
+      ],
+      "bars": 8,
+      "transcription": true
+    },
+    {
+      "id": "jp-chispa-full",
+      "name": "치스파 가변 풀 · 12마디",
+      "text": "치스파 쟈마 마이 노죠\n챠페토라타이가 스트라이파\n죠쿄토비죠쿄 토라토라토라\n신센죠쿄토비 아마토라히\n묘혼타이가 캇센토비쟈스파\n이엣 탄보 에타나루",
+      "category": "supplement",
+      "section": "일본 자료 보강",
+      "sourceNumber": 6,
+      "sourceRow": null,
+      "sourceUrl": "https://note.com/pecoramu0/n/n70f248517682",
+      "sourceRef": "peco-other",
+      "origin": "ぺこ · 2·4·10마디 등 믹스 목록",
+      "note": "8마디형에 뒤 구절이 더해진 별형. 특정 국내 곡의 확정된 편성으로 제시하지 않습니다. 한글 독음은 연습을 위한 편집 표기입니다.",
+      "referenceLabel": "ぺこ · 2·4·10마디 등 믹스 목록",
+      "resources": [
+        {
+          "label": "ぺこ · 2·4·10마디 등 믹스 목록",
+          "url": "https://note.com/pecoramu0/n/n70f248517682"
+        }
+      ],
+      "ingredients": [],
+      "example": "",
+      "aliases": [
+        "チスパ可変フル",
+        "치스파 가변 풀"
+      ],
+      "bars": 12,
+      "transcription": true
+    },
+    {
+      "id": "jp-chiikawa-nagano",
+      "name": "치이카와 · 월드 나가노형",
+      "text": "와아 X6\n와루도 나가노\n치이카와 하치와레 우사기 모몬가\n쿠리만쥬 요로이상\n랏코 시사 디스토피아",
+      "category": "supplement",
+      "section": "일본 자료 보강",
+      "sourceNumber": 7,
+      "sourceRow": null,
+      "sourceUrl": "https://note.com/pecoramu0/n/n70f248517682",
+      "sourceRef": "peco-other",
+      "origin": "ぺこ · 2·4·10마디 등 믹스 목록",
+      "note": "원본 시트의 ‘와’ 반복형과 다른 내용이라 별도로 보존했습니다. 마지막 랏코~디스토피아는 출처의 괄호 확장 구절입니다. 한글 독음은 연습을 위한 편집 표기입니다.",
+      "referenceLabel": "ぺこ · 2·4·10마디 등 믹스 목록",
+      "resources": [
+        {
+          "label": "ぺこ · 2·4·10마디 등 믹스 목록",
+          "url": "https://note.com/pecoramu0/n/n70f248517682"
+        }
+      ],
+      "ingredients": [],
+      "example": "",
+      "aliases": [
+        "ちいかわmix",
+        "ワールドナガノ",
+        "월드 나가노",
+        "치이카와"
+      ],
+      "bars": null,
+      "transcription": true
+    },
+    {
+      "id": "jp-takemin-long",
+      "name": "타케밍 오리지널 · 긴 형태",
+      "text": "쟈쟈 화이보 와이파\n헤루테이 카이자 바모스 이자나기\n이엣 이자나미 챠카다 소뮤\n보라루 제고 호아셴 라오후\n쥰토이세",
+      "category": "supplement",
+      "section": "일본 자료 보강",
+      "sourceNumber": 8,
+      "sourceRow": null,
+      "sourceUrl": "https://note.com/pecoramu0/n/n70f248517682",
+      "sourceRef": "peco-other",
+      "origin": "ぺこ · 2·4·10마디 등 믹스 목록",
+      "note": "원본 시트보다 뒷부분이 긴 형태입니다. 헤루테이/헤루세이 등 출처 간 독음 차이를 원본에 덮어쓰지 않았습니다. 한글 독음은 연습을 위한 편집 표기입니다.",
+      "referenceLabel": "ぺこ · 2·4·10마디 등 믹스 목록",
+      "resources": [
+        {
+          "label": "ぺこ · 2·4·10마디 등 믹스 목록",
+          "url": "https://note.com/pecoramu0/n/n70f248517682"
+        }
+      ],
+      "ingredients": [],
+      "example": "",
+      "aliases": [
+        "タケミンオリジナル",
+        "타케민 오리지널",
+        "타케밍 긴 형태"
+      ],
+      "bars": null,
+      "transcription": true
+    }
+  ],
+  "annotations": [
+    {
+      "mixId": "advanced-9",
+      "aliases": [
+        "가치코이 가변3연",
+        "가치코이 가변 삼연",
+        "ガチ恋可変3連"
+      ],
+      "sourceIds": [
+        "extra-guide",
+        "ilife-2026"
+      ],
+      "note": "엑스트라팩 간주의 ガチ恋可変3連과 대응하는 시트 항목입니다. 일본 자료의 カラキナ와 시트의 카라나처럼 표기 차이가 있어 원문을 유지했습니다."
+    },
+    {
+      "mixId": "variants2025-13",
+      "aliases": [
+        "닛타이다이",
+        "니타이다이",
+        "日体大"
+      ],
+      "sourceIds": [
+        "ilife-2026"
+      ],
+      "note": "일본 곡별 가이드에서 엑스트라팩 후주에 사용된다고 소개합니다."
+    },
+    {
+      "mixId": "variants2024-24",
+      "aliases": [
+        "若気の至り",
+        "와카게노이타리"
+      ],
+      "sourceIds": [
+        "ilife-2026"
+      ],
+      "note": "엑스트라팩 후주에서는 일체대 뒤에 연결하며 안디아모로 마무리하는 예시입니다."
+    },
+    {
+      "mixId": "variants2025-5",
+      "aliases": [
+        "タケミンオリジナル"
+      ],
+      "sourceIds": [
+        "peco-other"
+      ],
+      "note": "일본 정리의 긴 형태를 별도 항목으로 추가했습니다."
+    },
+    {
+      "mixId": "advanced-21",
+      "aliases": [
+        "ちいかわmix"
+      ],
+      "sourceIds": [
+        "peco-other"
+      ],
+      "note": "같은 이름의 월드 나가노형을 별도 항목으로 추가했습니다."
+    }
+  ],
+  "songs": [
+    {
+      "id": "extra",
+      "title": "아이돌 라이프 엑스트라팩",
+      "titleJa": "アイドルライフエクストラパック",
+      "artist": "iLiFE!",
+      "aliases": [
+        "엑스트라 팩",
+        "아이라이프",
+        "아이돌라이프엑스트라팩"
+      ],
+      "coverEvidence": [
+        {
+          "team": "후와스테",
+          "sourceIds": [
+            "kr-directory"
+          ],
+          "kind": "정리 목록"
+        },
+        {
+          "team": "오챠바쿠",
+          "sourceIds": [
+            "kr-directory"
+          ],
+          "kind": "정리 목록"
+        },
+        {
+          "team": "파라노토",
+          "sourceIds": [
+            "kr-directory"
+          ],
+          "kind": "정리 목록"
+        },
+        {
+          "team": "사쿠란포",
+          "sourceIds": [
+            "kr-directory"
+          ],
+          "kind": "정리 목록"
+        }
+      ],
+      "placements": [
+        {
+          "section": "간주",
+          "mixIds": [
+            "advanced-9"
+          ],
+          "sourceIds": [
+            "extra-guide"
+          ],
+          "note": ""
+        },
+        {
+          "section": "후주",
+          "mixIds": [
+            "variants2025-13",
+            "variants2024-24"
+          ],
+          "sourceIds": [
+            "ilife-2026"
+          ],
+          "note": "일체대 → 와카게노 이타리. 일본 가이드에서는 안디아모로 마무리합니다."
+        }
+      ],
+      "guideSourceIds": [],
+      "note": "국내 여러 팀의 커버 목록을 확인한 우선 연습곡. 아래 구간은 일본 가이드의 사용 예시입니다."
+    },
+    {
+      "id": "starter",
+      "title": "아이돌 라이프 스타터팩",
+      "titleJa": "アイドルライフスターターパック",
+      "artist": "iLiFE!",
+      "aliases": [
+        "스타터 팩",
+        "아이라이프"
+      ],
+      "coverEvidence": [
+        {
+          "team": "다카라",
+          "sourceIds": [
+            "kr-directory"
+          ],
+          "kind": "정리 목록"
+        },
+        {
+          "team": "위시리즈",
+          "sourceIds": [
+            "kr-directory"
+          ],
+          "kind": "정리 목록"
+        },
+        {
+          "team": "세카코모",
+          "sourceIds": [
+            "seka-starter"
+          ],
+          "kind": "멤버 후기"
+        }
+      ],
+      "placements": [
+        {
+          "section": "전주",
+          "mixIds": [
+            "beginner-6",
+            "beginner-8"
+          ],
+          "sourceIds": [
+            "ilife-2026"
+          ],
+          "note": "묘혼투스케 히로바 → 스탠다드. 연결용 원문은 각각 확인하세요."
+        },
+        {
+          "section": "1절 후렴 뒤",
+          "mixIds": [
+            "beginner-9"
+          ],
+          "sourceIds": [
+            "ilife-2026"
+          ],
+          "note": ""
+        },
+        {
+          "section": "간주",
+          "mixIds": [
+            "beginner-13"
+          ],
+          "sourceIds": [
+            "ilife-2026"
+          ],
+          "note": ""
+        },
+        {
+          "section": "조용한 후렴",
+          "mixIds": [
+            "intermediate-10"
+          ],
+          "sourceIds": [
+            "ilife-2026"
+          ],
+          "note": ""
+        },
+        {
+          "section": "후주",
+          "mixIds": [
+            "intermediate-9"
+          ],
+          "sourceIds": [
+            "ilife-2026"
+          ],
+          "note": ""
+        }
+      ],
+      "guideSourceIds": [],
+      "note": ""
+    },
+    {
+      "id": "cyclone",
+      "title": "사이클론 라이프",
+      "titleJa": "サイクロンライフ",
+      "artist": "iLiFE!",
+      "aliases": [
+        "사이클론라이프",
+        "사이쿠론"
+      ],
+      "coverEvidence": [
+        {
+          "team": "히노나카",
+          "sourceIds": [
+            "kr-directory"
+          ],
+          "kind": "정리 목록"
+        },
+        {
+          "team": "파라노토",
+          "sourceIds": [
+            "kr-directory"
+          ],
+          "kind": "정리 목록"
+        }
+      ],
+      "placements": [
+        {
+          "section": "1절 A파트",
+          "mixIds": [
+            "intermediate-13"
+          ],
+          "sourceIds": [
+            "ilife-2026"
+          ],
+          "note": ""
+        },
+        {
+          "section": "후렴 뒤",
+          "mixIds": [
+            "intermediate-8"
+          ],
+          "sourceIds": [
+            "ilife-2026"
+          ],
+          "note": ""
+        },
+        {
+          "section": "2절 후렴 전",
+          "mixIds": [
+            "advanced-7"
+          ],
+          "sourceIds": [
+            "ilife-2026"
+          ],
+          "note": ""
+        },
+        {
+          "section": "간주",
+          "mixIds": [
+            "intermediate-14"
+          ],
+          "sourceIds": [
+            "ilife-2026"
+          ],
+          "note": ""
+        },
+        {
+          "section": "후주",
+          "mixIds": [
+            "intermediate-9"
+          ],
+          "sourceIds": [
+            "ilife-2026"
+          ],
+          "note": ""
+        }
+      ],
+      "guideSourceIds": [],
+      "note": "일본 원문이 전주 발동에 물음표를 붙여 해당 발동은 확정하지 않았습니다."
+    },
+    {
+      "id": "kisshug",
+      "title": "키스하그 침략자",
+      "titleJa": "キスハグ侵略者！",
+      "artist": "iLiFE!",
+      "aliases": [
+        "키스허그",
+        "키스하구",
+        "침략자"
+      ],
+      "coverEvidence": [
+        {
+          "team": "햄치즈",
+          "sourceIds": [
+            "kr-directory"
+          ],
+          "kind": "정리 목록"
+        },
+        {
+          "team": "파라노토",
+          "sourceIds": [
+            "kr-directory"
+          ],
+          "kind": "정리 목록"
+        }
+      ],
+      "placements": [
+        {
+          "section": "전주",
+          "mixIds": [
+            "beginner-8"
+          ],
+          "sourceIds": [
+            "ilife-2026"
+          ],
+          "note": "일본 가이드는 모에큥 발동을 표기합니다."
+        },
+        {
+          "section": "후렴 뒤",
+          "mixIds": [
+            "beginner-9"
+          ],
+          "sourceIds": [
+            "ilife-2026"
+          ],
+          "note": ""
+        },
+        {
+          "section": "간주",
+          "mixIds": [
+            "variants2024-25"
+          ],
+          "sourceIds": [
+            "ilife-2026"
+          ],
+          "note": "쯔나가리 타이가는 출처가 제시한 여러 선택지 중 하나입니다."
+        },
+        {
+          "section": "조용한 후렴",
+          "mixIds": [
+            "intermediate-6",
+            "intermediate-8"
+          ],
+          "sourceIds": [
+            "ilife-2026"
+          ],
+          "note": ""
+        },
+        {
+          "section": "후주",
+          "mixIds": [
+            "intermediate-9"
+          ],
+          "sourceIds": [
+            "ilife-2026"
+          ],
+          "note": ""
+        }
+      ],
+      "guideSourceIds": [],
+      "note": ""
+    },
+    {
+      "id": "lovecode",
+      "title": "러브코드",
+      "titleJa": "#ラブコード",
+      "artist": "iLiFE!",
+      "aliases": [
+        "라브코드",
+        "러브 코드",
+        "라부코도"
+      ],
+      "coverEvidence": [
+        {
+          "team": "히노나카",
+          "sourceIds": [
+            "kr-directory"
+          ],
+          "kind": "정리 목록"
+        },
+        {
+          "team": "코코이야",
+          "sourceIds": [
+            "kr-directory"
+          ],
+          "kind": "정리 목록"
+        },
+        {
+          "team": "사쿠란포",
+          "sourceIds": [
+            "kr-directory"
+          ],
+          "kind": "정리 목록"
+        }
+      ],
+      "placements": [
+        {
+          "section": "후주",
+          "mixIds": [
+            "variants2024-27",
+            "variants2024-28"
+          ],
+          "sourceIds": [
+            "ilife-2026"
+          ],
+          "note": "원장 운치 → 야미 운치 순서."
+        }
+      ],
+      "guideSourceIds": [],
+      "note": "일본 가이드의 간주 항목은 세부형 확인이 필요해 이 카드에서는 후주 연결부터 수록했습니다."
+    },
+    {
+      "id": "revival",
+      "title": "첫사랑 리바이벌",
+      "titleJa": "初恋リバイバル",
+      "artist": "iLiFE!",
+      "aliases": [
+        "하츠코이 리바이바루",
+        "하츠코이 리바이벌"
+      ],
+      "coverEvidence": [
+        {
+          "team": "키미마치",
+          "sourceIds": [
+            "kr-directory"
+          ],
+          "kind": "정리 목록"
+        }
+      ],
+      "placements": [
+        {
+          "section": "전주",
+          "mixIds": [
+            "beginner-8"
+          ],
+          "sourceIds": [
+            "ilife-2026"
+          ],
+          "note": ""
+        },
+        {
+          "section": "후렴 뒤",
+          "mixIds": [
+            "beginner-9"
+          ],
+          "sourceIds": [
+            "ilife-2026"
+          ],
+          "note": ""
+        },
+        {
+          "section": "간주",
+          "mixIds": [
+            "intermediate-12"
+          ],
+          "sourceIds": [
+            "ilife-2026"
+          ],
+          "note": ""
+        },
+        {
+          "section": "후주",
+          "mixIds": [
+            "beginner-13"
+          ],
+          "sourceIds": [
+            "ilife-2026"
+          ],
+          "note": ""
+        }
+      ],
+      "guideSourceIds": [],
+      "note": ""
+    },
+    {
+      "id": "shout",
+      "title": "SHOUT",
+      "titleJa": "SHOUT",
+      "artist": "真っ白なキャンバス",
+      "aliases": [
+        "샤우트",
+        "시로캰"
+      ],
+      "coverEvidence": [
+        {
+          "team": "나이츠",
+          "sourceIds": [
+            "kr-directory"
+          ],
+          "kind": "정리 목록"
+        },
+        {
+          "team": "위시리즈",
+          "sourceIds": [
+            "kr-directory"
+          ],
+          "kind": "정리 목록"
+        },
+        {
+          "team": "메모리아",
+          "sourceIds": [
+            "mem-shout"
+          ],
+          "kind": "X 가이드"
+        }
+      ],
+      "placements": [
+        {
+          "section": "시트의 곡 콤보 · 구간 미표기",
+          "mixIds": [
+            "combos-8"
+          ],
+          "sourceIds": [],
+          "note": "독일어 캔슬과 이탈리아어를 연결한 시트 예시. 메모리아 가이드의 동일 편성 여부는 미확인입니다."
+        }
+      ],
+      "guideSourceIds": [
+        "mem-shout"
+      ],
+      "note": ""
+    },
+    {
+      "id": "jinsei",
+      "title": "JUST MY 진세이",
+      "titleJa": "JUST MY ジンセイ",
+      "artist": "ネコプラpixx.",
+      "aliases": [
+        "저스트 마이 진세이",
+        "져스트마이진세이",
+        "네코프라"
+      ],
+      "coverEvidence": [
+        {
+          "team": "아니마",
+          "sourceIds": [
+            "kr-directory"
+          ],
+          "kind": "정리 목록"
+        },
+        {
+          "team": "사이버네틱스",
+          "sourceIds": [
+            "kr-directory"
+          ],
+          "kind": "정리 목록"
+        },
+        {
+          "team": "이토리",
+          "sourceIds": [
+            "kr-directory"
+          ],
+          "kind": "정리 목록"
+        },
+        {
+          "team": "하피즈",
+          "sourceIds": [
+            "kr-directory"
+          ],
+          "kind": "정리 목록"
+        },
+        {
+          "team": "레키렘",
+          "sourceIds": [
+            "kr-directory"
+          ],
+          "kind": "정리 목록"
+        },
+        {
+          "team": "위시리즈",
+          "sourceIds": [
+            "kr-directory"
+          ],
+          "kind": "정리 목록"
+        },
+        {
+          "team": "로즈트랩",
+          "sourceIds": [
+            "rose-jinsei"
+          ],
+          "kind": "X 가이드"
+        }
+      ],
+      "placements": [],
+      "guideSourceIds": [
+        "rose-jinsei"
+      ],
+      "note": "여러 국내 팀의 커버 목록과 로즈트랩 가이드 링크를 확인했습니다. 이미지 속 믹스·구간은 전사하지 않았습니다."
+    },
+    {
+      "id": "auto",
+      "title": "오토필리아",
+      "titleJa": "オートフィリア",
+      "artist": "ジエメイ",
+      "aliases": [
+        "오토피리아",
+        "지에메이",
+        "autophilia"
+      ],
+      "coverEvidence": [
+        {
+          "team": "뮤로",
+          "sourceIds": [
+            "kr-directory"
+          ],
+          "kind": "정리 목록"
+        },
+        {
+          "team": "우고프페",
+          "sourceIds": [
+            "kr-directory"
+          ],
+          "kind": "정리 목록"
+        },
+        {
+          "team": "로즈트랩",
+          "sourceIds": [
+            "rose-auto"
+          ],
+          "kind": "X 가이드"
+        }
+      ],
+      "placements": [],
+      "guideSourceIds": [
+        "rose-auto"
+      ],
+      "note": "가이드 링크를 통합했습니다. 특정 믹스와 타이밍은 원문 확인이 필요합니다."
+    },
+    {
+      "id": "dive",
+      "title": "DIVE in LIVE",
+      "titleJa": "DIVE in LIVE",
+      "artist": "YOLOZ",
+      "aliases": [
+        "다이브 인 라이브",
+        "욜로즈"
+      ],
+      "coverEvidence": [
+        {
+          "team": "메모리아",
+          "sourceIds": [
+            "mem-dive"
+          ],
+          "kind": "X 가이드"
+        }
+      ],
+      "placements": [],
+      "guideSourceIds": [
+        "mem-dive"
+      ],
+      "note": ""
+    },
+    {
+      "id": "dally",
+      "title": "DALLY",
+      "titleJa": "DALLY",
+      "artist": "HIBANA",
+      "aliases": [
+        "달리",
+        "댈리",
+        "히바나"
+      ],
+      "coverEvidence": [
+        {
+          "team": "메모리아",
+          "sourceIds": [
+            "mem-dally"
+          ],
+          "kind": "X 가이드"
+        }
+      ],
+      "placements": [],
+      "guideSourceIds": [
+        "mem-dally"
+      ],
+      "note": "게시물이 임시 가이드라고 안내합니다. 공연 영상과 함께 확인하세요."
+    },
+    {
+      "id": "memories",
+      "title": "Memories",
+      "titleJa": "memories",
+      "artist": "Ringwanderung",
+      "aliases": [
+        "메모리즈",
+        "링반데룽",
+        "링반데룽구"
+      ],
+      "coverEvidence": [
+        {
+          "team": "메모리아",
+          "sourceIds": [
+            "mem-memories"
+          ],
+          "kind": "X 가이드"
+        }
+      ],
+      "placements": [],
+      "guideSourceIds": [
+        "mem-memories"
+      ],
+      "note": ""
+    },
+    {
+      "id": "poipoi",
+      "title": "포이포이팟",
+      "titleJa": "ポイポイパッ",
+      "artist": "真っ白なキャンバス",
+      "aliases": [
+        "포이포이파",
+        "시로캰"
+      ],
+      "coverEvidence": [
+        {
+          "team": "아이슈",
+          "sourceIds": [
+            "kr-directory"
+          ],
+          "kind": "정리 목록"
+        }
+      ],
+      "placements": [
+        {
+          "section": "시트의 곡 전용·콤보 · 구간 미표기",
+          "mixIds": [
+            "dedicated-28"
+          ],
+          "sourceIds": [],
+          "note": ""
+        }
+      ],
+      "guideSourceIds": [],
+      "note": "커버 여부는 국내 목록, 연결 믹스는 제공된 시트에서 각각 확인했습니다. 팀별 실제 편성이 같다는 의미는 아닙니다."
+    },
+    {
+      "id": "nigero",
+      "title": "니게로!!",
+      "titleJa": "逃げろ!!",
+      "artist": "ゆるめるモ！",
+      "aliases": [
+        "니게로",
+        "유루메루모"
+      ],
+      "coverEvidence": [
+        {
+          "team": "다카라",
+          "sourceIds": [
+            "kr-directory"
+          ],
+          "kind": "정리 목록"
+        },
+        {
+          "team": "키미마치",
+          "sourceIds": [
+            "kr-directory"
+          ],
+          "kind": "정리 목록"
+        },
+        {
+          "team": "네로",
+          "sourceIds": [
+            "kr-directory"
+          ],
+          "kind": "정리 목록"
+        },
+        {
+          "team": "유포아이",
+          "sourceIds": [
+            "kr-directory"
+          ],
+          "kind": "정리 목록"
+        }
+      ],
+      "placements": [
+        {
+          "section": "시트의 곡 전용·콤보 · 구간 미표기",
+          "mixIds": [
+            "combos-6"
+          ],
+          "sourceIds": [],
+          "note": ""
+        }
+      ],
+      "guideSourceIds": [],
+      "note": "커버 여부는 국내 목록, 연결 믹스는 제공된 시트에서 각각 확인했습니다. 팀별 실제 편성이 같다는 의미는 아닙니다."
+    },
+    {
+      "id": "mach",
+      "title": "MACH DRIVE TIME!",
+      "titleJa": "MACH DRIVE TIME!",
+      "artist": "PLANCK STARS",
+      "aliases": [
+        "마하 드라이브 타임",
+        "플랑크스타즈",
+        "플랑스타"
+      ],
+      "coverEvidence": [
+        {
+          "team": "아니마",
+          "sourceIds": [
+            "kr-directory"
+          ],
+          "kind": "정리 목록"
+        },
+        {
+          "team": "ZZZ",
+          "sourceIds": [
+            "kr-directory"
+          ],
+          "kind": "정리 목록"
+        },
+        {
+          "team": "레이에이",
+          "sourceIds": [
+            "kr-directory"
+          ],
+          "kind": "정리 목록"
+        }
+      ],
+      "placements": [
+        {
+          "section": "시트의 곡 전용·콤보 · 구간 미표기",
+          "mixIds": [
+            "combos-14"
+          ],
+          "sourceIds": [],
+          "note": ""
+        }
+      ],
+      "guideSourceIds": [],
+      "note": "커버 여부는 국내 목록, 연결 믹스는 제공된 시트에서 각각 확인했습니다. 팀별 실제 편성이 같다는 의미는 아닙니다."
+    },
+    {
+      "id": "ufo",
+      "title": "UFO UFO",
+      "titleJa": "UFO UFO",
+      "artist": "PLANCK STARS",
+      "aliases": [
+        "유에프오",
+        "플랑크스타즈",
+        "A8脱出"
+      ],
+      "coverEvidence": [
+        {
+          "team": "에하닷츠",
+          "sourceIds": [
+            "kr-directory"
+          ],
+          "kind": "정리 목록"
+        },
+        {
+          "team": "다카라",
+          "sourceIds": [
+            "kr-directory"
+          ],
+          "kind": "정리 목록"
+        },
+        {
+          "team": "유포아이",
+          "sourceIds": [
+            "kr-directory"
+          ],
+          "kind": "정리 목록"
+        }
+      ],
+      "placements": [
+        {
+          "section": "시트의 곡 전용·콤보 · 구간 미표기",
+          "mixIds": [
+            "dedicated-33"
+          ],
+          "sourceIds": [],
+          "note": ""
+        }
+      ],
+      "guideSourceIds": [],
+      "note": "커버 여부는 국내 목록, 연결 믹스는 제공된 시트에서 각각 확인했습니다. 팀별 실제 편성이 같다는 의미는 아닙니다."
+    },
+    {
+      "id": "atonomatsuri",
+      "title": "아토노마츠리",
+      "titleJa": "アトノマツリ",
+      "artist": "UtaGe!",
+      "aliases": [
+        "우타게"
+      ],
+      "coverEvidence": [
+        {
+          "team": "카게레루",
+          "sourceIds": [
+            "kr-directory"
+          ],
+          "kind": "정리 목록"
+        }
+      ],
+      "placements": [
+        {
+          "section": "시트의 곡 전용·콤보 · 구간 미표기",
+          "mixIds": [
+            "combos-19"
+          ],
+          "sourceIds": [],
+          "note": ""
+        }
+      ],
+      "guideSourceIds": [],
+      "note": "커버 여부는 국내 목록, 연결 믹스는 제공된 시트에서 각각 확인했습니다. 팀별 실제 편성이 같다는 의미는 아닙니다."
+    },
+    {
+      "id": "shooting",
+      "title": "Shooting Star",
+      "titleJa": "Shooting Star",
+      "artist": "chuLa",
+      "aliases": [
+        "슈팅스타",
+        "슈팅 스타",
+        "츄라"
+      ],
+      "coverEvidence": [
+        {
+          "team": "햄치즈",
+          "sourceIds": [
+            "kr-directory"
+          ],
+          "kind": "정리 목록"
+        }
+      ],
+      "placements": [
+        {
+          "section": "시트의 곡 전용·콤보 · 구간 미표기",
+          "mixIds": [
+            "combos-12"
+          ],
+          "sourceIds": [],
+          "note": ""
+        }
+      ],
+      "guideSourceIds": [],
+      "note": "커버 여부는 국내 목록, 연결 믹스는 제공된 시트에서 각각 확인했습니다. 팀별 실제 편성이 같다는 의미는 아닙니다."
+    },
+    {
+      "id": "senkou",
+      "title": "섬광8",
+      "titleJa": "閃光8",
+      "artist": "chuLa",
+      "aliases": [
+        "센코에이트",
+        "센코8",
+        "츄라"
+      ],
+      "coverEvidence": [
+        {
+          "team": "카게레루",
+          "sourceIds": [
+            "kr-directory"
+          ],
+          "kind": "정리 목록"
+        },
+        {
+          "team": "츠스테",
+          "sourceIds": [
+            "kr-directory"
+          ],
+          "kind": "정리 목록"
+        }
+      ],
+      "placements": [
+        {
+          "section": "시트의 곡 전용·콤보 · 구간 미표기",
+          "mixIds": [
+            "dedicated-17"
+          ],
+          "sourceIds": [],
+          "note": ""
+        }
+      ],
+      "guideSourceIds": [],
+      "note": "커버 여부는 국내 목록, 연결 믹스는 제공된 시트에서 각각 확인했습니다. 팀별 실제 편성이 같다는 의미는 아닙니다."
+    },
+    {
+      "id": "heartsunglass",
+      "title": "하트 선글라스",
+      "titleJa": "ハートサングラス",
+      "artist": "26時のマスカレイド",
+      "aliases": [
+        "하트선글라스",
+        "니지마스",
+        "하토 산구라스"
+      ],
+      "coverEvidence": [
+        {
+          "team": "요조프레",
+          "sourceIds": [
+            "kr-directory"
+          ],
+          "kind": "정리 목록"
+        }
+      ],
+      "placements": [
+        {
+          "section": "시트의 곡 전용·콤보 · 구간 미표기",
+          "mixIds": [
+            "dedicated-22"
+          ],
+          "sourceIds": [],
+          "note": ""
+        }
+      ],
+      "guideSourceIds": [],
+      "note": "커버 여부는 국내 목록, 연결 믹스는 제공된 시트에서 각각 확인했습니다. 팀별 실제 편성이 같다는 의미는 아닙니다."
+    },
+    {
+      "id": "koicobra",
+      "title": "코이코브라",
+      "titleJa": "恋コブラー",
+      "artist": "SiLENT←NOiSE",
+      "aliases": [
+        "코이코브라",
+        "사일런트 노이즈"
+      ],
+      "coverEvidence": [
+        {
+          "team": "하피즈",
+          "sourceIds": [
+            "kr-directory"
+          ],
+          "kind": "정리 목록"
+        }
+      ],
+      "placements": [
+        {
+          "section": "시트의 곡 전용·콤보 · 구간 미표기",
+          "mixIds": [
+            "dedicated-25"
+          ],
+          "sourceIds": [],
+          "note": ""
+        }
+      ],
+      "guideSourceIds": [],
+      "note": "커버 여부는 국내 목록, 연결 믹스는 제공된 시트에서 각각 확인했습니다. 팀별 실제 편성이 같다는 의미는 아닙니다."
+    },
+    {
+      "id": "harajuku",
+      "title": "하라주쿠 서니데이",
+      "titleJa": "原宿サニーデイ",
+      "artist": "Appare!",
+      "aliases": [
+        "아파레",
+        "앗파레",
+        "H7KD"
+      ],
+      "coverEvidence": [
+        {
+          "team": "하츠칸덴",
+          "sourceIds": [
+            "kr-directory"
+          ],
+          "kind": "정리 목록"
+        }
+      ],
+      "placements": [
+        {
+          "section": "시트의 곡 전용·콤보 · 구간 미표기",
+          "mixIds": [
+            "dedicated-30"
+          ],
+          "sourceIds": [],
+          "note": ""
+        }
+      ],
+      "guideSourceIds": [],
+      "note": "커버 여부는 국내 목록, 연결 믹스는 제공된 시트에서 각각 확인했습니다. 팀별 실제 편성이 같다는 의미는 아닙니다."
+    },
+    {
+      "id": "eto",
+      "title": "에토 에토세토라",
+      "titleJa": "干支えとせとら",
+      "artist": "ネコプラpixx.",
+      "aliases": [
+        "에토에토세토라",
+        "에토에트세트라",
+        "십이지"
+      ],
+      "coverEvidence": [
+        {
+          "team": "아이슈",
+          "sourceIds": [
+            "kr-directory"
+          ],
+          "kind": "정리 목록"
+        },
+        {
+          "team": "코코이야",
+          "sourceIds": [
+            "kr-directory"
+          ],
+          "kind": "정리 목록"
+        },
+        {
+          "team": "텐시후로",
+          "sourceIds": [
+            "kr-directory"
+          ],
+          "kind": "정리 목록"
+        },
+        {
+          "team": "유메키",
+          "sourceIds": [
+            "kr-directory"
+          ],
+          "kind": "정리 목록"
+        }
+      ],
+      "placements": [
+        {
+          "section": "시트의 곡 전용·콤보 · 구간 미표기",
+          "mixIds": [
+            "dedicated-18"
+          ],
+          "sourceIds": [],
+          "note": ""
+        }
+      ],
+      "guideSourceIds": [],
+      "note": "커버 여부는 국내 목록, 연결 믹스는 제공된 시트에서 각각 확인했습니다. 팀별 실제 편성이 같다는 의미는 아닙니다."
+    },
+    {
+      "id": "booster",
+      "title": "아이돌 라이프 부스터팩",
+      "titleJa": "アイドルライフブースターパック",
+      "artist": "iLiFE!",
+      "aliases": [
+        "부스터 팩",
+        "아이라이프"
+      ],
+      "coverEvidence": [],
+      "placements": [
+        {
+          "section": "2절 A파트",
+          "mixIds": [
+            "intermediate-17"
+          ],
+          "sourceIds": [
+            "ilife-2026"
+          ],
+          "note": ""
+        },
+        {
+          "section": "간주",
+          "mixIds": [
+            "variants2024-7"
+          ],
+          "sourceIds": [
+            "ilife-2026"
+          ],
+          "note": ""
+        },
+        {
+          "section": "후주",
+          "mixIds": [
+            "combos-11"
+          ],
+          "sourceIds": [
+            "ilife-2026"
+          ],
+          "note": "스페인어에서 칼 하인츠 슈나이더로 연결. 시트의 곡 콤보를 열어 연습하세요."
+        }
+      ],
+      "guideSourceIds": [],
+      "note": "이번 수집에서 특정 국내 팀의 커버 근거를 확보하지 못해 일본 사용 예시로 분류했습니다."
+    },
+    {
+      "id": "ainikite",
+      "title": "아이니 키테!",
+      "titleJa": "会いにKiTE!",
+      "artist": "iLiFE!",
+      "aliases": [
+        "아이니키테",
+        "만나러와"
+      ],
+      "coverEvidence": [],
+      "placements": [
+        {
+          "section": "전주",
+          "mixIds": [
+            "variants2024-12",
+            "intermediate-5"
+          ],
+          "sourceIds": [
+            "ilife-2026"
+          ],
+          "note": ""
+        },
+        {
+          "section": "후렴 뒤",
+          "mixIds": [
+            "intermediate-7"
+          ],
+          "sourceIds": [
+            "ilife-2026"
+          ],
+          "note": ""
+        },
+        {
+          "section": "간주",
+          "mixIds": [
+            "advanced-13"
+          ],
+          "sourceIds": [
+            "ilife-2026"
+          ],
+          "note": ""
+        },
+        {
+          "section": "후주",
+          "mixIds": [
+            "intermediate-9"
+          ],
+          "sourceIds": [
+            "ilife-2026"
+          ],
+          "note": ""
+        }
+      ],
+      "guideSourceIds": [],
+      "note": "일본 곡별 가이드의 연습 예시입니다."
+    },
+    {
+      "id": "kirameki",
+      "title": "키라메키 다이어리",
+      "titleJa": "キラメキダイアリー",
+      "artist": "iLiFE!",
+      "aliases": [
+        "키라메키 다이아리"
+      ],
+      "coverEvidence": [],
+      "placements": [
+        {
+          "section": "후렴 뒤",
+          "mixIds": [
+            "beginner-10",
+            "jp-kuro-japan"
+          ],
+          "sourceIds": [
+            "ilife-2026"
+          ],
+          "note": ""
+        },
+        {
+          "section": "간주",
+          "mixIds": [
+            "advanced-10"
+          ],
+          "sourceIds": [
+            "ilife-2026"
+          ],
+          "note": ""
+        },
+        {
+          "section": "후주",
+          "mixIds": [
+            "dedicated-27"
+          ],
+          "sourceIds": [
+            "ilife-2026"
+          ],
+          "note": ""
+        }
+      ],
+      "guideSourceIds": [],
+      "note": "쿠로후쿠 일본어 추가 구절이 쓰이는 일본 가이드 예시입니다."
+    },
+    {
+      "id": "kimisen",
+      "title": "키미센!",
+      "titleJa": "君セン！",
+      "artist": "iLiFE!",
+      "aliases": [
+        "키미센",
+        "너가센터"
+      ],
+      "coverEvidence": [],
+      "placements": [
+        {
+          "section": "간주",
+          "mixIds": [
+            "jp-chispa"
+          ],
+          "sourceIds": [
+            "ilife-2026"
+          ],
+          "note": "가이드는 치스파 가변으로 표기하며 세부 길이는 명시하지 않습니다."
+        }
+      ],
+      "guideSourceIds": [],
+      "note": "치스파 가변을 연결해 찾아볼 수 있는 일본 사용 예시입니다."
+    }
+  ],
+  "methodology": "국내 커버 증거와 믹스 사용 예시를 각각 확인해 연결했습니다. 팀 수는 수집한 자료에 기재된 서로 다른 팀 수이며 전체 공연 빈도나 인기 순위가 아닙니다. 공개 X는 검색으로 확인된 제목·안내와 원문 링크를 통합했으며 미열람 이미지·비공개 본문은 전사하지 않았습니다."
+}
