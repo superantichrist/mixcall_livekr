@@ -40,7 +40,7 @@ export function prepareCatalog(original, research) {
     const groups=(research.groups||[]).filter(g=>g.mixIds.includes(record.id));
     record.linkedSearch=[...songs.map(s=>songText(s,research.groups||[])),...groups.map(groupText)].join(' ');
   }
-  return {...original,records,categories:[...original.categories,{id:'supplement',name:'일본 자료 보강',sections:['한글 독음과 출처를 추가한 별형 · 국내 곡별 채택 여부는 곡 카드에서 확인'],count:research.mixes.length}]};
+  return {...original,records,categories:[...original.categories,{id:'supplement',name:'일본 자료 보강',sections:['한글 독음과 출처를 추가한 별형 · 국내 곡별 채택 여부는 곡 카드에서 확인'],count:research.mixes.filter(m=>m.category==='supplement').length},{id:'domestic-guides',name:'국내 곡별 가이드',sections:['곡별 공개 가이드의 콜 표기 · 원문 출처와 구간 확인'],count:research.mixes.filter(m=>m.category==='domestic-guides').length}]};
 }
 export function coverTeams(song){return [...new Set(song.coverEvidence.map(e=>e.team))];}
 export function searchSongs(songs,query='',scope='covers',groups=[]){
@@ -114,7 +114,7 @@ export class ResearchBrowser{
         <summary><span class="song-card-heading"><span class="tags"><span class="tag ${teams.length?'accent':''}">${escape(s.creditLabel||(teams.length?`국내 ${teams.length}팀 자료`:'일본 사용 예시'))}</span>${isOfficialSong(s)?'<span class="tag official-tag">공식 선곡</span>':''}<span class="tag">${placements?'연습 연결':s.guideSourceIds.length?'원문 가이드 링크':'선곡 자료 연결'}</span></span><strong>${escape(s.title)}</strong><span class="song-subtitle">${escape(s.artist)}${s.titleJa!==s.title?' · '+escape(s.titleJa):''}</span><span class="song-teams">${escape(teams.join(' · ')||'국내 선곡 근거 미확보')}</span></span><span class="song-expand" aria-hidden="true">＋</span></summary>
         <div class="song-body">${s.note?`<p class="small-note">${escape(s.note)}</p>`:''}
         ${placements?`<ol class="song-timeline">${placements}</ol>`:`<p class="guide-note">${s.guideSourceIds.length?'믹스와 구간은 아래 원문 가이드에서 확인하세요.':'선곡 자료를 먼저 연결했습니다. 믹스 구간은 확인되는 대로 보강합니다.'}</p>`}
-        ${s.guideSourceIds.length?`<div class="song-guides"><h3>국내 팀 가이드 열기</h3>${s.guideSourceIds.map(id=>this.sourceLink(id)).join('')}<p class="small-note">공개 검색에서 가이드 안내를 확인했습니다. 이미지 전체를 옮긴 자료는 아닙니다.</p></div>`:''}
+        ${s.guideSourceIds.length?`<div class="song-guides"><h3>곡별 가이드 열기</h3>${s.guideSourceIds.map(id=>{const src=this.research.sources.find(x=>x.id===id);return `<p>${this.sourceLink(id)}</p><p class="small-note">${escape(src.note||'공개 검색에서 가이드 안내를 확인한 링크입니다.')} · 확인 ${escape(src.checkedAt)}</p>`;}).join('')}</div>`:''}
         <details class="song-evidence" ${!placements&&!s.guideSourceIds.length?'open':''}><summary>선곡 근거 ${teams.length?`· ${teams.length}팀`:''} 확인</summary>${evidence.length?evidence.map(e=>`<p>${this.groupButton(e.team)} · ${escape(e.kind)}<br>${e.sourceIds.map(id=>this.sourceLink(id)).join(' · ')}</p>`).join(''):'<p>이번 수집에서는 국내 팀의 선곡 근거를 확보하지 못했습니다.</p>'}</details>
         ${(s.referenceSourceIds||[]).length?`<p class="evidence-links">${s.referenceSourceIds.map(id=>this.sourceLink(id)).join(' · ')}</p>`:''}
         <button class="quiet song-share" data-song-share="${escape(s.id)}">이 곡 링크 복사</button></div></details>`;

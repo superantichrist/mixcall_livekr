@@ -438,6 +438,129 @@
       "note": "전주의 묘혼투스케 발동→스탠다드 믹스와 첫 간주의 일본어 믹스를 확인했습니다. 국내 공연에서 동일하게 사용되는지는 별도 확인이 필요합니다.",
       "publishedAt": "2017-11-18",
       "access": "공개 본문 확인"
+    },
+    {
+      "id": "miere-regular-sheet",
+      "label": "미에르 정규셋리 · 공개 시트",
+      "url": "https://docs.google.com/spreadsheets/d/1SdUAqshbeqXjLjXh3kWH3LMDypkp86qlAoyW8xaS70w/htmlview",
+      "kind": "국내 선곡 정리 시트",
+      "checkedAt": "2026-09-09",
+      "note": "4개 곡 행과 링크를 확인했습니다. 작성자·갱신일·공식 운영 여부는 확인되지 않았습니다. 기존 공연별 목록과 별도로 보관합니다."
+    },
+    {
+      "id": "oshi-no-mahou-guide",
+      "label": "최애의 마법 · 미에르 시트 연결 가이드",
+      "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSwhxwVfwpeze7AlsgicsRBInVpn1B-EZ5QE3JcZ-pbQk06aD52OqIEWnFJK4LrmWImI1qWFeMxQoZF/pubhtml",
+      "kind": "국내 공개 믹스 가이드",
+      "checkedAt": "2026-09-09",
+      "note": "공개 표의 파트·콜/믹스 열을 읽었습니다. 가사 전체는 옮기지 않았습니다.",
+      "access": "본문 확인"
+    },
+    {
+      "id": "oshi-no-mahou-reference-E",
+      "label": "최애의 마법 · 시트의 참고 영상",
+      "url": "https://youtu.be/yph5COoU910?si=8BgWRGJs7DL4bRFd",
+      "kind": "참고 링크",
+      "checkedAt": "2026-09-09",
+      "note": "정규셋리 시트에 연결된 참고 링크입니다. 이 링크 자체의 영상 청취·본문 대조는 수행하지 않았습니다."
+    },
+    {
+      "id": "nyandafull-life-guide",
+      "label": "냥다풀 라이프 · 미에르 시트 연결 가이드",
+      "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSJLRfhCTCM1tauvWIDMJTXFjqnhiffavr1voW0TZbDPpBoqYTiuSP-S5_naJbVr3k5lzElkAe6FWMl/pubhtml",
+      "kind": "국내 공개 믹스 가이드",
+      "checkedAt": "2026-09-09",
+      "note": "공개 표의 파트·콜/믹스 열을 읽었습니다. 가사 전체는 옮기지 않았습니다.",
+      "access": "본문 확인"
+    },
+    {
+      "id": "nyandafull-life-reference-E",
+      "label": "냥다풀 라이프 · 시트의 참고 일본 자료",
+      "url": "https://seesaawiki.jp/frkwmidolmix/d/%5b%A5%CD%A5%B3%A5%D7%A5%E9%5d%20%A4%CB%A4%E3%A4%F3%A4%C0%A4%D5%A4%EB%A4%E9%A4%A4%A4%D5",
+      "kind": "참고 링크",
+      "checkedAt": "2026-09-09",
+      "note": "정규셋리 시트에 연결된 참고 링크입니다. 이 링크 자체의 영상 청취·본문 대조는 수행하지 않았습니다."
+    },
+    {
+      "id": "nyandafull-life-reference-F",
+      "label": "냥다풀 라이프 · 시트의 참고 영상",
+      "url": "https://youtu.be/IiWDxaE72Sw?si=eA1UG0MrOb-0d-_C",
+      "kind": "참고 링크",
+      "checkedAt": "2026-09-09",
+      "note": "정규셋리 시트에 연결된 참고 링크입니다. 이 링크 자체의 영상 청취·본문 대조는 수행하지 않았습니다."
+    },
+    {
+      "id": "churaran-racer-guide",
+      "label": "츄라란 레이서 · 미에르 시트 연결 가이드",
+      "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vR3fYmnItm0bH81N1XtjB900roILllkA2OOtIjoai_vLeMezIdRHikrdmVY2nar2PaCBPmlbY91ejgn/pubhtml",
+      "kind": "국내 공개 믹스 가이드",
+      "checkedAt": "2026-09-09",
+      "note": "공개 표의 파트·콜/믹스 열을 읽었습니다. 가사 전체는 옮기지 않았습니다.",
+      "access": "본문 확인"
+    },
+    {
+      "id": "churaran-racer-reference-E",
+      "label": "츄라란 레이서 · 시트의 참고 일본 자료",
+      "url": "https://seesaawiki.jp/frkwmidolmix/d/%5BchuLa%5D%20%A4%C1%A4%E5%A4%E9%A4%E9%A4%F3%A5%EC%A1%BC%A5%B5%A1%BC",
+      "kind": "참고 링크",
+      "checkedAt": "2026-09-09",
+      "note": "정규셋리 시트에 연결된 참고 링크입니다. 이 링크 자체의 영상 청취·본문 대조는 수행하지 않았습니다."
+    },
+    {
+      "id": "zzz-2025-0913",
+      "label": "절대전력Z · 2025-09-13 세트리스트 안내",
+      "url": "https://x.com/zzzmixcall/status/1966560587053253017",
+      "kind": "국내 팬 세트리스트",
+      "checkedAt": "2026-09-09",
+      "note": "공개 게시물 본문에서 4곡과 가이드 모음 링크를 확인했습니다. 2025년 공연 자료이며 최신 레퍼토리라는 뜻은 아닙니다.",
+      "publishedAt": "2025-09-12",
+      "eventDate": "2025-09-13",
+      "access": "본문 확인"
+    },
+    {
+      "id": "zzz-index",
+      "label": "ZZZ 가이드 모음",
+      "url": "https://docs.google.com/spreadsheets/d/1H4E3LqjjofEUMeKCREEmbrPPseUheoceKvvaQ2FtRjA/edit?gid=272973456#gid=272973456",
+      "kind": "국내 공개 믹스 가이드",
+      "checkedAt": "2026-09-09",
+      "note": "게시물에서 연결된 공개 워크북의 해당 4곡 가이드 열을 확인했습니다. 모음의 모든 곡을 절대전력Z 공연곡으로 간주하지 않습니다.",
+      "access": "본문 확인"
+    },
+    {
+      "id": "zzz-flame-guide",
+      "label": "FLAME · ZZZ 가이드",
+      "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTHvYvxvro_8DN37cCOKr6-p0ZqPRcr9jWKv2csZHGfBtwkhaFVSbF1rT21-HU4e7tpHIRI1NwXlfBC/pubhtml?gid=0&single=true",
+      "kind": "국내 공개 믹스 가이드",
+      "checkedAt": "2026-09-09",
+      "note": "ZZZ 공개 워크북의 플레임 탭 가이드·텍스트 열 확인. 구간 시각은 미검증입니다.",
+      "access": "본문 확인"
+    },
+    {
+      "id": "zzz-transcend-guide",
+      "label": "초월 · ZZZ 가이드",
+      "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vT-XY2sekzBoEhDjSwzUgVMQ5B5Jg0kYnoJZBD7VPaty0SaAw_hMOcW5ES1FxBN7XW0H_Kz6vkScuqC/pubhtml?gid=0&single=true",
+      "kind": "국내 공개 믹스 가이드",
+      "checkedAt": "2026-09-09",
+      "note": "ZZZ 공개 워크북의 초월 탭 가이드·텍스트 열 확인. 구간 시각은 미검증입니다.",
+      "access": "본문 확인"
+    },
+    {
+      "id": "dai-zero-kan-guide",
+      "label": "제제로감 · ZZZ 가이드",
+      "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRRrkTUgvK2MtI_MznkQ9SImS5StQ9r7uDMEsWuc9TQj7VfPDbhPZjd_xVSw9-dArTlok5cj0jKDVHv/pubhtml?gid=0&single=true",
+      "kind": "국내 공개 믹스 가이드",
+      "checkedAt": "2026-09-09",
+      "note": "ZZZ 공개 워크북의 제제로감 탭 가이드·텍스트 열 확인. 구간 시각은 미검증입니다.",
+      "access": "본문 확인"
+    },
+    {
+      "id": "stardust-story-guide",
+      "label": "Stardust story · ZZZ 가이드",
+      "url": "https://docs.google.com/spreadsheets/d/1H4E3LqjjofEUMeKCREEmbrPPseUheoceKvvaQ2FtRjA/edit?gid=272973456#gid=272973456",
+      "kind": "국내 공개 믹스 가이드",
+      "checkedAt": "2026-09-09",
+      "note": "ZZZ 공개 워크북의 Stardust story 탭 가이드·텍스트 열 확인. 구간 시각은 미검증입니다.",
+      "access": "본문 확인"
     }
   ],
   "accounts": [
@@ -586,6 +709,18 @@
       "checkedAt": "2026-09-09",
       "sourceIds": [
         "kr-directory"
+      ]
+    },
+    {
+      "name": "절대전력Z 믹스 콜 가이드",
+      "handle": "zzzmixcall",
+      "url": "https://x.com/zzzmixcall",
+      "status": "공개 게시물·연결 시트 확인",
+      "note": "2025-09-13 공연 안내의 4곡과 공개 가이드를 연결했습니다. 팬 정리 자료입니다.",
+      "checkedAt": "2026-09-09",
+      "sourceIds": [
+        "zzz-2025-0913",
+        "zzz-index"
       ]
     }
   ],
@@ -815,6 +950,482 @@
         "タケミンオリジナル",
         "타케민 오리지널",
         "타케밍 긴 형태"
+      ],
+      "bars": null,
+      "transcription": true
+    },
+    {
+      "id": "oshi-no-mahou-call-4",
+      "name": "최애의 마법 · 1절 믹스",
+      "text": "(우랴! 오이!) × 4\n아 요사이쿠죠!\n타이가 화이야 사이바 화이바\n다이바 바이바 쟈쟈",
+      "category": "domestic-guides",
+      "section": "국내 곡별 가이드",
+      "sourceNumber": 4,
+      "sourceRow": null,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSwhxwVfwpeze7AlsgicsRBInVpn1B-EZ5QE3JcZ-pbQk06aD52OqIEWnFJK4LrmWImI1qWFeMxQoZF/pubhtml",
+      "sourceRef": "oshi-no-mahou-guide",
+      "origin": "최애의 마법 · 미에르 시트 연결 가이드",
+      "note": "공개 가이드의 콜 표기를 보존하고 빈 줄만 정리했습니다. 팀별 편성과 발음 표기가 다를 수 있습니다. ",
+      "referenceLabel": "최애의 마법 · 미에르 시트 연결 가이드",
+      "resources": [
+        {
+          "label": "최애의 마법 · 미에르 시트 연결 가이드",
+          "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSwhxwVfwpeze7AlsgicsRBInVpn1B-EZ5QE3JcZ-pbQk06aD52OqIEWnFJK4LrmWImI1qWFeMxQoZF/pubhtml"
+        }
+      ],
+      "ingredients": [],
+      "example": "",
+      "aliases": [
+        "최애의 마법",
+        "推しの魔法"
+      ],
+      "bars": null,
+      "transcription": true
+    },
+    {
+      "id": "oshi-no-mahou-call-17",
+      "name": "최애의 마법 · 2절 믹스",
+      "text": "(우랴! 오이!) × 4\n(아- 요사이쿠죠!)\n토라 히 진조 셍이\n아마 신도 캇센",
+      "category": "domestic-guides",
+      "section": "국내 곡별 가이드",
+      "sourceNumber": 17,
+      "sourceRow": null,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSwhxwVfwpeze7AlsgicsRBInVpn1B-EZ5QE3JcZ-pbQk06aD52OqIEWnFJK4LrmWImI1qWFeMxQoZF/pubhtml",
+      "sourceRef": "oshi-no-mahou-guide",
+      "origin": "최애의 마법 · 미에르 시트 연결 가이드",
+      "note": "공개 가이드의 콜 표기를 보존하고 빈 줄만 정리했습니다. 팀별 편성과 발음 표기가 다를 수 있습니다. ",
+      "referenceLabel": "최애의 마법 · 미에르 시트 연결 가이드",
+      "resources": [
+        {
+          "label": "최애의 마법 · 미에르 시트 연결 가이드",
+          "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSwhxwVfwpeze7AlsgicsRBInVpn1B-EZ5QE3JcZ-pbQk06aD52OqIEWnFJK4LrmWImI1qWFeMxQoZF/pubhtml"
+        }
+      ],
+      "ingredients": [],
+      "example": "",
+      "aliases": [
+        "최애의 마법",
+        "推しの魔法"
+      ],
+      "bars": null,
+      "transcription": true
+    },
+    {
+      "id": "oshi-no-mahou-call-28",
+      "name": "최애의 마법 · 간주 (가치코이~ 와루도 카오스)",
+      "text": "이이타이 코토가 아룬다요\n얏빠리 미에르 카와이이요\n스키스키 다이스키 얏빠 스키",
+      "category": "domestic-guides",
+      "section": "국내 곡별 가이드",
+      "sourceNumber": 28,
+      "sourceRow": null,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSwhxwVfwpeze7AlsgicsRBInVpn1B-EZ5QE3JcZ-pbQk06aD52OqIEWnFJK4LrmWImI1qWFeMxQoZF/pubhtml",
+      "sourceRef": "oshi-no-mahou-guide",
+      "origin": "최애의 마법 · 미에르 시트 연결 가이드",
+      "note": "공개 가이드의 콜 표기를 보존하고 빈 줄만 정리했습니다. 팀별 편성과 발음 표기가 다를 수 있습니다. ",
+      "referenceLabel": "최애의 마법 · 미에르 시트 연결 가이드",
+      "resources": [
+        {
+          "label": "최애의 마법 · 미에르 시트 연결 가이드",
+          "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSwhxwVfwpeze7AlsgicsRBInVpn1B-EZ5QE3JcZ-pbQk06aD52OqIEWnFJK4LrmWImI1qWFeMxQoZF/pubhtml"
+        }
+      ],
+      "ingredients": [],
+      "example": "",
+      "aliases": [
+        "최애의 마법",
+        "推しの魔法"
+      ],
+      "bars": null,
+      "transcription": true
+    },
+    {
+      "id": "oshi-no-mahou-call-30",
+      "name": "최애의 마법 · 간주 · 혼돈 믹스",
+      "text": "와 와 와 와 와 와 와루도 카오스\n쇼교 쿄구레 시구레 카쿠라\n콘고산 쇼슈샤 코쿤 무죠-\n세카이 콘돈",
+      "category": "domestic-guides",
+      "section": "국내 곡별 가이드",
+      "sourceNumber": 30,
+      "sourceRow": null,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSwhxwVfwpeze7AlsgicsRBInVpn1B-EZ5QE3JcZ-pbQk06aD52OqIEWnFJK4LrmWImI1qWFeMxQoZF/pubhtml",
+      "sourceRef": "oshi-no-mahou-guide",
+      "origin": "최애의 마법 · 미에르 시트 연결 가이드",
+      "note": "공개 가이드의 콜 표기를 보존하고 빈 줄만 정리했습니다. 팀별 편성과 발음 표기가 다를 수 있습니다. ",
+      "referenceLabel": "최애의 마법 · 미에르 시트 연결 가이드",
+      "resources": [
+        {
+          "label": "최애의 마법 · 미에르 시트 연결 가이드",
+          "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSwhxwVfwpeze7AlsgicsRBInVpn1B-EZ5QE3JcZ-pbQk06aD52OqIEWnFJK4LrmWImI1qWFeMxQoZF/pubhtml"
+        }
+      ],
+      "ingredients": [],
+      "example": "",
+      "aliases": [
+        "최애의 마법",
+        "推しの魔法"
+      ],
+      "bars": null,
+      "transcription": true
+    },
+    {
+      "id": "oshi-no-mahou-call-35",
+      "name": "최애의 마법 · 아웃트로 믹스",
+      "text": "(우랴! 오이!) × 4\n(아- 요사이쿠죠!)\n챠페 아페 카라 키나\n라라 투스케 묘혼투스케",
+      "category": "domestic-guides",
+      "section": "국내 곡별 가이드",
+      "sourceNumber": 35,
+      "sourceRow": null,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSwhxwVfwpeze7AlsgicsRBInVpn1B-EZ5QE3JcZ-pbQk06aD52OqIEWnFJK4LrmWImI1qWFeMxQoZF/pubhtml",
+      "sourceRef": "oshi-no-mahou-guide",
+      "origin": "최애의 마법 · 미에르 시트 연결 가이드",
+      "note": "공개 가이드의 콜 표기를 보존하고 빈 줄만 정리했습니다. 팀별 편성과 발음 표기가 다를 수 있습니다. ",
+      "referenceLabel": "최애의 마법 · 미에르 시트 연결 가이드",
+      "resources": [
+        {
+          "label": "최애의 마법 · 미에르 시트 연결 가이드",
+          "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSwhxwVfwpeze7AlsgicsRBInVpn1B-EZ5QE3JcZ-pbQk06aD52OqIEWnFJK4LrmWImI1qWFeMxQoZF/pubhtml"
+        }
+      ],
+      "ingredients": [],
+      "example": "",
+      "aliases": [
+        "최애의 마법",
+        "推しの魔法"
+      ],
+      "bars": null,
+      "transcription": true
+    },
+    {
+      "id": "nyandafull-life-call-4",
+      "name": "냥다풀 라이프 · 1절 A멜로",
+      "text": "(이름) ! x 3\n오-레-노 (이름) !",
+      "category": "domestic-guides",
+      "section": "국내 곡별 가이드",
+      "sourceNumber": 4,
+      "sourceRow": null,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSJLRfhCTCM1tauvWIDMJTXFjqnhiffavr1voW0TZbDPpBoqYTiuSP-S5_naJbVr3k5lzElkAe6FWMl/pubhtml",
+      "sourceRef": "nyandafull-life-guide",
+      "origin": "냥다풀 라이프 · 미에르 시트 연결 가이드",
+      "note": "공개 가이드의 콜 표기를 보존하고 빈 줄만 정리했습니다. 팀별 편성과 발음 표기가 다를 수 있습니다. 멤버 이름은 원하는 이름으로 바꿔 연습하세요.",
+      "referenceLabel": "냥다풀 라이프 · 미에르 시트 연결 가이드",
+      "resources": [
+        {
+          "label": "냥다풀 라이프 · 미에르 시트 연결 가이드",
+          "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSJLRfhCTCM1tauvWIDMJTXFjqnhiffavr1voW0TZbDPpBoqYTiuSP-S5_naJbVr3k5lzElkAe6FWMl/pubhtml"
+        }
+      ],
+      "ingredients": [],
+      "example": "",
+      "aliases": [
+        "냥다풀 라이프",
+        "にゃんだふるらいふ"
+      ],
+      "bars": null,
+      "transcription": true
+    },
+    {
+      "id": "nyandafull-life-call-6",
+      "name": "냥다풀 라이프 · 1절 프리코러스",
+      "text": "(이름) × 2\n(이름) × 2\n이엣, 이엣, 이엣, 이엣\n이야이야 이야이야 👏\n이엣타이가!",
+      "category": "domestic-guides",
+      "section": "국내 곡별 가이드",
+      "sourceNumber": 6,
+      "sourceRow": null,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSJLRfhCTCM1tauvWIDMJTXFjqnhiffavr1voW0TZbDPpBoqYTiuSP-S5_naJbVr3k5lzElkAe6FWMl/pubhtml",
+      "sourceRef": "nyandafull-life-guide",
+      "origin": "냥다풀 라이프 · 미에르 시트 연결 가이드",
+      "note": "공개 가이드의 콜 표기를 보존하고 빈 줄만 정리했습니다. 팀별 편성과 발음 표기가 다를 수 있습니다. 멤버 이름은 원하는 이름으로 바꿔 연습하세요.",
+      "referenceLabel": "냥다풀 라이프 · 미에르 시트 연결 가이드",
+      "resources": [
+        {
+          "label": "냥다풀 라이프 · 미에르 시트 연결 가이드",
+          "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSJLRfhCTCM1tauvWIDMJTXFjqnhiffavr1voW0TZbDPpBoqYTiuSP-S5_naJbVr3k5lzElkAe6FWMl/pubhtml"
+        }
+      ],
+      "ingredients": [],
+      "example": "",
+      "aliases": [
+        "냥다풀 라이프",
+        "にゃんだふるらいふ"
+      ],
+      "bars": null,
+      "transcription": true
+    },
+    {
+      "id": "nyandafull-life-call-9",
+      "name": "냥다풀 라이프 · 2절 A멜로 (비스마르크)",
+      "text": "타카마루요\n타카마루요\n타카마루 \n히쿠마루\n비스마르크!\n시지마루! \n아루신도!\n카즈단스!\n니하이 오하이!\n칸츄하이! \n우롱하이!\n나츄라루하이!\n아이 캔 후라이!",
+      "category": "domestic-guides",
+      "section": "국내 곡별 가이드",
+      "sourceNumber": 9,
+      "sourceRow": null,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSJLRfhCTCM1tauvWIDMJTXFjqnhiffavr1voW0TZbDPpBoqYTiuSP-S5_naJbVr3k5lzElkAe6FWMl/pubhtml",
+      "sourceRef": "nyandafull-life-guide",
+      "origin": "냥다풀 라이프 · 미에르 시트 연결 가이드",
+      "note": "공개 가이드의 콜 표기를 보존하고 빈 줄만 정리했습니다. 팀별 편성과 발음 표기가 다를 수 있습니다. ",
+      "referenceLabel": "냥다풀 라이프 · 미에르 시트 연결 가이드",
+      "resources": [
+        {
+          "label": "냥다풀 라이프 · 미에르 시트 연결 가이드",
+          "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSJLRfhCTCM1tauvWIDMJTXFjqnhiffavr1voW0TZbDPpBoqYTiuSP-S5_naJbVr3k5lzElkAe6FWMl/pubhtml"
+        }
+      ],
+      "ingredients": [],
+      "example": "",
+      "aliases": [
+        "냥다풀 라이프",
+        "にゃんだふるらいふ"
+      ],
+      "bars": null,
+      "transcription": true
+    },
+    {
+      "id": "nyandafull-life-call-13",
+      "name": "냥다풀 라이프 · C멜로",
+      "text": "(이름) × 4\n이엣! 망게! 에타나루!",
+      "category": "domestic-guides",
+      "section": "국내 곡별 가이드",
+      "sourceNumber": 13,
+      "sourceRow": null,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSJLRfhCTCM1tauvWIDMJTXFjqnhiffavr1voW0TZbDPpBoqYTiuSP-S5_naJbVr3k5lzElkAe6FWMl/pubhtml",
+      "sourceRef": "nyandafull-life-guide",
+      "origin": "냥다풀 라이프 · 미에르 시트 연결 가이드",
+      "note": "공개 가이드의 콜 표기를 보존하고 빈 줄만 정리했습니다. 팀별 편성과 발음 표기가 다를 수 있습니다. 멤버 이름은 원하는 이름으로 바꿔 연습하세요.",
+      "referenceLabel": "냥다풀 라이프 · 미에르 시트 연결 가이드",
+      "resources": [
+        {
+          "label": "냥다풀 라이프 · 미에르 시트 연결 가이드",
+          "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSJLRfhCTCM1tauvWIDMJTXFjqnhiffavr1voW0TZbDPpBoqYTiuSP-S5_naJbVr3k5lzElkAe6FWMl/pubhtml"
+        }
+      ],
+      "ingredients": [],
+      "example": "",
+      "aliases": [
+        "냥다풀 라이프",
+        "にゃんだふるらいふ"
+      ],
+      "bars": null,
+      "transcription": true
+    },
+    {
+      "id": "churaran-racer-call-3",
+      "name": "츄라란 레이서 · 1절 믹스",
+      "text": "(우랴! 오이!) × 4\n👏 👏👏 👏👏 쟈 이쿠죠!\n타이가 화이야 사이바 화이바\n다이바 바이바 쟈쟈",
+      "category": "domestic-guides",
+      "section": "국내 곡별 가이드",
+      "sourceNumber": 3,
+      "sourceRow": null,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vR3fYmnItm0bH81N1XtjB900roILllkA2OOtIjoai_vLeMezIdRHikrdmVY2nar2PaCBPmlbY91ejgn/pubhtml",
+      "sourceRef": "churaran-racer-guide",
+      "origin": "츄라란 레이서 · 미에르 시트 연결 가이드",
+      "note": "공개 가이드의 콜 표기를 보존하고 빈 줄만 정리했습니다. 팀별 편성과 발음 표기가 다를 수 있습니다. ",
+      "referenceLabel": "츄라란 레이서 · 미에르 시트 연결 가이드",
+      "resources": [
+        {
+          "label": "츄라란 레이서 · 미에르 시트 연결 가이드",
+          "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vR3fYmnItm0bH81N1XtjB900roILllkA2OOtIjoai_vLeMezIdRHikrdmVY2nar2PaCBPmlbY91ejgn/pubhtml"
+        }
+      ],
+      "ingredients": [],
+      "example": "",
+      "aliases": [
+        "츄라란 레이서",
+        "ちゅららんレーサー"
+      ],
+      "bars": null,
+      "transcription": true
+    },
+    {
+      "id": "churaran-racer-call-7",
+      "name": "츄라란 레이서 · 2절 믹스",
+      "text": "(우랴! 오이!) × 4\n(아- 👏👏쟈 이쿠죠!)\n토라 히 진조 셍이\n아마 신도 캇센",
+      "category": "domestic-guides",
+      "section": "국내 곡별 가이드",
+      "sourceNumber": 7,
+      "sourceRow": null,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vR3fYmnItm0bH81N1XtjB900roILllkA2OOtIjoai_vLeMezIdRHikrdmVY2nar2PaCBPmlbY91ejgn/pubhtml",
+      "sourceRef": "churaran-racer-guide",
+      "origin": "츄라란 레이서 · 미에르 시트 연결 가이드",
+      "note": "공개 가이드의 콜 표기를 보존하고 빈 줄만 정리했습니다. 팀별 편성과 발음 표기가 다를 수 있습니다. ",
+      "referenceLabel": "츄라란 레이서 · 미에르 시트 연결 가이드",
+      "resources": [
+        {
+          "label": "츄라란 레이서 · 미에르 시트 연결 가이드",
+          "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vR3fYmnItm0bH81N1XtjB900roILllkA2OOtIjoai_vLeMezIdRHikrdmVY2nar2PaCBPmlbY91ejgn/pubhtml"
+        }
+      ],
+      "ingredients": [],
+      "example": "",
+      "aliases": [
+        "츄라란 레이서",
+        "ちゅららんレーサー"
+      ],
+      "bars": null,
+      "transcription": true
+    },
+    {
+      "id": "churaran-racer-call-13",
+      "name": "츄라란 레이서 · 막렴 (가사 콜)",
+      "text": "칸 젠 세이 이키\n젯타이 료이키\n니하이 오하이\n칸츄하이 우롱하이\n나츄라루하이 아푸르 파이\n산가쿠 초코파이\n엔제루 파이\n타오파이파이 파울플라이\n피쳐 플라이 캐쳐 플라이\n센터 플라이 아이 캔 플라이",
+      "category": "domestic-guides",
+      "section": "국내 곡별 가이드",
+      "sourceNumber": 13,
+      "sourceRow": null,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vR3fYmnItm0bH81N1XtjB900roILllkA2OOtIjoai_vLeMezIdRHikrdmVY2nar2PaCBPmlbY91ejgn/pubhtml",
+      "sourceRef": "churaran-racer-guide",
+      "origin": "츄라란 레이서 · 미에르 시트 연결 가이드",
+      "note": "공개 가이드의 콜 표기를 보존하고 빈 줄만 정리했습니다. 팀별 편성과 발음 표기가 다를 수 있습니다. ",
+      "referenceLabel": "츄라란 레이서 · 미에르 시트 연결 가이드",
+      "resources": [
+        {
+          "label": "츄라란 레이서 · 미에르 시트 연결 가이드",
+          "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vR3fYmnItm0bH81N1XtjB900roILllkA2OOtIjoai_vLeMezIdRHikrdmVY2nar2PaCBPmlbY91ejgn/pubhtml"
+        }
+      ],
+      "ingredients": [],
+      "example": "",
+      "aliases": [
+        "츄라란 레이서",
+        "ちゅららんレーサー"
+      ],
+      "bars": null,
+      "transcription": true
+    },
+    {
+      "id": "churaran-racer-call-15",
+      "name": "츄라란 레이서 · 아웃트로 믹스 (독일어 캔슬)",
+      "text": "(우랴! 오이!) × 4\n👏 👏👏 👏👏 게-엔비아\n티거 호이엘 쿤스트 휘바\n(캔슬)",
+      "category": "domestic-guides",
+      "section": "국내 곡별 가이드",
+      "sourceNumber": 15,
+      "sourceRow": null,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vR3fYmnItm0bH81N1XtjB900roILllkA2OOtIjoai_vLeMezIdRHikrdmVY2nar2PaCBPmlbY91ejgn/pubhtml",
+      "sourceRef": "churaran-racer-guide",
+      "origin": "츄라란 레이서 · 미에르 시트 연결 가이드",
+      "note": "공개 가이드의 콜 표기를 보존하고 빈 줄만 정리했습니다. 팀별 편성과 발음 표기가 다를 수 있습니다. 가이드에 기재된 지점에서 중간에 멈춥니다.",
+      "referenceLabel": "츄라란 레이서 · 미에르 시트 연결 가이드",
+      "resources": [
+        {
+          "label": "츄라란 레이서 · 미에르 시트 연결 가이드",
+          "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vR3fYmnItm0bH81N1XtjB900roILllkA2OOtIjoai_vLeMezIdRHikrdmVY2nar2PaCBPmlbY91ejgn/pubhtml"
+        }
+      ],
+      "ingredients": [],
+      "example": "",
+      "aliases": [
+        "츄라란 레이서",
+        "ちゅららんレーサー"
+      ],
+      "bars": null,
+      "transcription": true
+    },
+    {
+      "id": "churaran-racer-call-17",
+      "name": "츄라란 레이서 · 아웃트로 믹스 (이탈리아어)",
+      "text": "안티아모\n티구레 포코 레플리칸테 휘브라\n바론바로 비브라멘토\n테크노보라레\n아스트랏- 시오네",
+      "category": "domestic-guides",
+      "section": "국내 곡별 가이드",
+      "sourceNumber": 17,
+      "sourceRow": null,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vR3fYmnItm0bH81N1XtjB900roILllkA2OOtIjoai_vLeMezIdRHikrdmVY2nar2PaCBPmlbY91ejgn/pubhtml",
+      "sourceRef": "churaran-racer-guide",
+      "origin": "츄라란 레이서 · 미에르 시트 연결 가이드",
+      "note": "공개 가이드의 콜 표기를 보존하고 빈 줄만 정리했습니다. 팀별 편성과 발음 표기가 다를 수 있습니다. ",
+      "referenceLabel": "츄라란 레이서 · 미에르 시트 연결 가이드",
+      "resources": [
+        {
+          "label": "츄라란 레이서 · 미에르 시트 연결 가이드",
+          "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vR3fYmnItm0bH81N1XtjB900roILllkA2OOtIjoai_vLeMezIdRHikrdmVY2nar2PaCBPmlbY91ejgn/pubhtml"
+        }
+      ],
+      "ingredients": [],
+      "example": "",
+      "aliases": [
+        "츄라란 레이서",
+        "ちゅららんレーサー"
+      ],
+      "bars": null,
+      "transcription": true
+    },
+    {
+      "id": "zzz-flame-call-5",
+      "name": "묘혼투스케 발동 예고 · ZZZ 표기",
+      "text": "묘혼투스케가 하지마루요~!",
+      "category": "domestic-guides",
+      "section": "국내 곡별 가이드",
+      "sourceNumber": 5,
+      "sourceRow": null,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTHvYvxvro_8DN37cCOKr6-p0ZqPRcr9jWKv2csZHGfBtwkhaFVSbF1rT21-HU4e7tpHIRI1NwXlfBC/pubhtml?gid=0&single=true",
+      "sourceRef": "zzz-flame-guide",
+      "origin": "FLAME · ZZZ 가이드",
+      "note": "공개 가이드의 콜 표기를 보존하고 빈 줄만 정리했습니다. 팀별 편성과 발음 표기가 다를 수 있습니다. 원문의 콜 이름: 묘혼투스케 발동 예고",
+      "referenceLabel": "FLAME · ZZZ 가이드",
+      "resources": [
+        {
+          "label": "FLAME · ZZZ 가이드",
+          "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTHvYvxvro_8DN37cCOKr6-p0ZqPRcr9jWKv2csZHGfBtwkhaFVSbF1rT21-HU4e7tpHIRI1NwXlfBC/pubhtml?gid=0&single=true"
+        }
+      ],
+      "ingredients": [],
+      "example": "",
+      "aliases": [
+        "FLAME",
+        "FLAME"
+      ],
+      "bars": null,
+      "transcription": true
+    },
+    {
+      "id": "zzz-transcend-call-12",
+      "name": "치키파 믹스(제제젯 변형) · ZZZ 표기",
+      "text": "라이온 토라 치타! 라타라타 라토라타!\n사이 고릴라 죠! 사고죠~ 사고죠~\n에요(에요) 에요(에요) 에요(에요) 에요(에요) 제제젯톳데 싯떼루?",
+      "category": "domestic-guides",
+      "section": "국내 곡별 가이드",
+      "sourceNumber": 12,
+      "sourceRow": null,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vT-XY2sekzBoEhDjSwzUgVMQ5B5Jg0kYnoJZBD7VPaty0SaAw_hMOcW5ES1FxBN7XW0H_Kz6vkScuqC/pubhtml?gid=0&single=true",
+      "sourceRef": "zzz-transcend-guide",
+      "origin": "초월 · ZZZ 가이드",
+      "note": "공개 가이드의 콜 표기를 보존하고 빈 줄만 정리했습니다. 팀별 편성과 발음 표기가 다를 수 있습니다. 원문의 콜 이름: 치키파 믹스(제제젯 변형)",
+      "referenceLabel": "초월 · ZZZ 가이드",
+      "resources": [
+        {
+          "label": "초월 · ZZZ 가이드",
+          "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vT-XY2sekzBoEhDjSwzUgVMQ5B5Jg0kYnoJZBD7VPaty0SaAw_hMOcW5ES1FxBN7XW0H_Kz6vkScuqC/pubhtml?gid=0&single=true"
+        }
+      ],
+      "ingredients": [],
+      "example": "",
+      "aliases": [
+        "초월",
+        "超越"
+      ],
+      "bars": null,
+      "transcription": true
+    },
+    {
+      "id": "dai-zero-kan-call-6",
+      "name": "묘혼투스케 발동 · ZZZ 표기",
+      "text": "하이세노! 묘혼투스케! 캇센토비죠쿄! 쟈쟈! 화이보! 와이파!",
+      "category": "domestic-guides",
+      "section": "국내 곡별 가이드",
+      "sourceNumber": 6,
+      "sourceRow": null,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRRrkTUgvK2MtI_MznkQ9SImS5StQ9r7uDMEsWuc9TQj7VfPDbhPZjd_xVSw9-dArTlok5cj0jKDVHv/pubhtml?gid=0&single=true",
+      "sourceRef": "dai-zero-kan-guide",
+      "origin": "제제로감 · ZZZ 가이드",
+      "note": "공개 가이드의 콜 표기를 보존하고 빈 줄만 정리했습니다. 팀별 편성과 발음 표기가 다를 수 있습니다. 원문의 콜 이름: 묘혼투스케 발동",
+      "referenceLabel": "제제로감 · ZZZ 가이드",
+      "resources": [
+        {
+          "label": "제제로감 · ZZZ 가이드",
+          "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRRrkTUgvK2MtI_MznkQ9SImS5StQ9r7uDMEsWuc9TQj7VfPDbhPZjd_xVSw9-dArTlok5cj0jKDVHv/pubhtml?gid=0&single=true"
+        }
+      ],
+      "ingredients": [],
+      "example": "",
+      "aliases": [
+        "제제로감",
+        "第ゼロ感"
       ],
       "bars": null,
       "transcription": true
@@ -2480,6 +3091,763 @@
       ],
       "guideSourceIds": [],
       "note": "국내 선곡 근거는 공식 계정의 검색 발췌입니다. 연습 연결은 2017년 일본 콜 가이드 기준이며, 미에르의 실제 콜 편성을 확인한 것은 아닙니다."
+    },
+    {
+      "id": "new-kawaii",
+      "title": "NEW KAWAII",
+      "titleJa": "NEW KAWAII",
+      "artist": "FRUITS ZIPPER",
+      "aliases": [
+        "뉴 카와이",
+        "뉴카와이"
+      ],
+      "coverEvidence": [
+        {
+          "team": "미에르",
+          "sourceIds": [
+            "miere-regular-sheet"
+          ],
+          "kind": "공개 정리 시트에 기재된 선곡"
+        }
+      ],
+      "placements": [],
+      "guideSourceIds": [],
+      "referenceSourceIds": [],
+      "note": "미에르 정규셋리 시트에 기재된 곡입니다. 시트의 작성일·공식 여부는 미확인입니다. 원본 행에 믹스 링크가 없어 콜 구간은 아직 연결하지 않았습니다."
+    },
+    {
+      "id": "oshi-no-mahou",
+      "title": "최애의 마법",
+      "titleJa": "推しの魔法",
+      "artist": "高嶺のなでしこ",
+      "aliases": [
+        "오시노 마호우",
+        "타카네노 나데시코"
+      ],
+      "coverEvidence": [
+        {
+          "team": "미에르",
+          "sourceIds": [
+            "miere-regular-sheet"
+          ],
+          "kind": "공개 정리 시트에 기재된 선곡"
+        }
+      ],
+      "placements": [
+        {
+          "section": "1절 믹스",
+          "mixIds": [
+            "oshi-no-mahou-call-4"
+          ],
+          "sourceIds": [
+            "oshi-no-mahou-guide"
+          ],
+          "note": ""
+        },
+        {
+          "section": "2절 믹스",
+          "mixIds": [
+            "oshi-no-mahou-call-17"
+          ],
+          "sourceIds": [
+            "oshi-no-mahou-guide"
+          ],
+          "note": ""
+        },
+        {
+          "section": "간주 (가치코이~ 와루도 카오스)",
+          "mixIds": [
+            "oshi-no-mahou-call-28"
+          ],
+          "sourceIds": [
+            "oshi-no-mahou-guide"
+          ],
+          "note": ""
+        },
+        {
+          "section": "간주 · 혼돈 믹스",
+          "mixIds": [
+            "oshi-no-mahou-call-30"
+          ],
+          "sourceIds": [
+            "oshi-no-mahou-guide"
+          ],
+          "note": ""
+        },
+        {
+          "section": "아웃트로 믹스",
+          "mixIds": [
+            "oshi-no-mahou-call-35"
+          ],
+          "sourceIds": [
+            "oshi-no-mahou-guide"
+          ],
+          "note": ""
+        }
+      ],
+      "guideSourceIds": [
+        "oshi-no-mahou-guide"
+      ],
+      "referenceSourceIds": [
+        "oshi-no-mahou-reference-E"
+      ],
+      "note": "미에르 정규셋리 시트에 기재된 곡입니다. 시트의 작성일·공식 여부는 미확인입니다. 파트 명칭과 콜 표기는 연결된 공개 가이드 기준입니다. 가사 합창과 일부 짧은 추임새는 원문에서 확인하세요."
+    },
+    {
+      "id": "nyandafull-life",
+      "title": "냥다풀 라이프",
+      "titleJa": "にゃんだふるらいふ",
+      "artist": "ネコプラ",
+      "aliases": [
+        "냥더풀 라이프",
+        "냥다후루 라이후",
+        "네코프라"
+      ],
+      "coverEvidence": [
+        {
+          "team": "미에르",
+          "sourceIds": [
+            "miere-regular-sheet"
+          ],
+          "kind": "공개 정리 시트에 기재된 선곡"
+        }
+      ],
+      "placements": [
+        {
+          "section": "1절 A멜로",
+          "mixIds": [
+            "nyandafull-life-call-4"
+          ],
+          "sourceIds": [
+            "nyandafull-life-guide"
+          ],
+          "note": "멤버 이름은 원하는 이름으로 바꿔 연습하세요."
+        },
+        {
+          "section": "1절 프리코러스",
+          "mixIds": [
+            "nyandafull-life-call-6"
+          ],
+          "sourceIds": [
+            "nyandafull-life-guide"
+          ],
+          "note": "멤버 이름은 원하는 이름으로 바꿔 연습하세요."
+        },
+        {
+          "section": "2절 A멜로 (비스마르크)",
+          "mixIds": [
+            "nyandafull-life-call-9"
+          ],
+          "sourceIds": [
+            "nyandafull-life-guide"
+          ],
+          "note": ""
+        },
+        {
+          "section": "2절 프리코러스",
+          "mixIds": [
+            "nyandafull-life-call-6"
+          ],
+          "sourceIds": [
+            "nyandafull-life-guide"
+          ],
+          "note": "멤버 이름은 원하는 이름으로 바꿔 연습하세요."
+        },
+        {
+          "section": "C멜로",
+          "mixIds": [
+            "nyandafull-life-call-13"
+          ],
+          "sourceIds": [
+            "nyandafull-life-guide"
+          ],
+          "note": "멤버 이름은 원하는 이름으로 바꿔 연습하세요."
+        }
+      ],
+      "guideSourceIds": [
+        "nyandafull-life-guide"
+      ],
+      "referenceSourceIds": [
+        "nyandafull-life-reference-E",
+        "nyandafull-life-reference-F"
+      ],
+      "note": "미에르 정규셋리 시트에 기재된 곡입니다. 시트의 작성일·공식 여부는 미확인입니다. 파트 명칭과 콜 표기는 연결된 공개 가이드 기준입니다. 가사 합창과 일부 짧은 추임새는 원문에서 확인하세요."
+    },
+    {
+      "id": "churaran-racer",
+      "title": "츄라란 레이서",
+      "titleJa": "ちゅららんレーサー",
+      "artist": "chuLa",
+      "aliases": [
+        "츄라란 레이사",
+        "츄라란레이서"
+      ],
+      "coverEvidence": [
+        {
+          "team": "미에르",
+          "sourceIds": [
+            "miere-regular-sheet"
+          ],
+          "kind": "공개 정리 시트에 기재된 선곡"
+        }
+      ],
+      "placements": [
+        {
+          "section": "인트로",
+          "mixIds": [
+            "beginner-12"
+          ],
+          "sourceIds": [
+            "churaran-racer-guide"
+          ],
+          "note": ""
+        },
+        {
+          "section": "1절 믹스",
+          "mixIds": [
+            "churaran-racer-call-3"
+          ],
+          "sourceIds": [
+            "churaran-racer-guide"
+          ],
+          "note": ""
+        },
+        {
+          "section": "2절 믹스",
+          "mixIds": [
+            "churaran-racer-call-7"
+          ],
+          "sourceIds": [
+            "churaran-racer-guide"
+          ],
+          "note": ""
+        },
+        {
+          "section": "간주 믹스 (와이퍼)",
+          "mixIds": [
+            "dedicated-37"
+          ],
+          "sourceIds": [
+            "churaran-racer-guide"
+          ],
+          "note": ""
+        },
+        {
+          "section": "막렴 (가사 콜)",
+          "mixIds": [
+            "churaran-racer-call-13"
+          ],
+          "sourceIds": [
+            "churaran-racer-guide"
+          ],
+          "note": ""
+        },
+        {
+          "section": "아웃트로 믹스 (독일어 캔슬)",
+          "mixIds": [
+            "churaran-racer-call-15"
+          ],
+          "sourceIds": [
+            "churaran-racer-guide"
+          ],
+          "note": "가이드에 기재된 지점에서 중간에 멈춥니다."
+        },
+        {
+          "section": "아웃트로 믹스 (독일어 캔슬 2)",
+          "mixIds": [
+            "churaran-racer-call-15"
+          ],
+          "sourceIds": [
+            "churaran-racer-guide"
+          ],
+          "note": "가이드에 기재된 지점에서 중간에 멈춥니다."
+        },
+        {
+          "section": "아웃트로 믹스 (이탈리아어)",
+          "mixIds": [
+            "churaran-racer-call-17"
+          ],
+          "sourceIds": [
+            "churaran-racer-guide"
+          ],
+          "note": ""
+        }
+      ],
+      "guideSourceIds": [
+        "churaran-racer-guide"
+      ],
+      "referenceSourceIds": [
+        "churaran-racer-reference-E"
+      ],
+      "note": "미에르 정규셋리 시트에 기재된 곡입니다. 시트의 작성일·공식 여부는 미확인입니다. 파트 명칭과 콜 표기는 연결된 공개 가이드 기준입니다. 가사 합창과 일부 짧은 추임새는 원문에서 확인하세요."
+    },
+    {
+      "id": "zzz-flame",
+      "title": "FLAME",
+      "titleJa": "FLAME",
+      "artist": "절대전력Z",
+      "aliases": [
+        "ZZZ",
+        "젯타이젠료쿠Z"
+      ],
+      "coverEvidence": [],
+      "placements": [
+        {
+          "section": "구간 미표기 · 원문 5행",
+          "mixIds": [
+            "zzz-flame-call-5"
+          ],
+          "sourceIds": [
+            "zzz-flame-guide"
+          ],
+          "note": "원문의 콜 이름: 묘혼투스케 발동 예고"
+        },
+        {
+          "section": "구간 미표기 · 원문 6행",
+          "mixIds": [
+            "beginner-6"
+          ],
+          "sourceIds": [
+            "zzz-flame-guide"
+          ],
+          "note": "원문의 콜 이름: 묘혼투스케 발동"
+        },
+        {
+          "section": "구간 미표기 · 원문 7행",
+          "mixIds": [
+            "beginner-7"
+          ],
+          "sourceIds": [
+            "zzz-flame-guide"
+          ],
+          "note": "원문의 콜 이름: 기본 믹스 발동"
+        },
+        {
+          "section": "구간 미표기 · 원문 8행",
+          "mixIds": [
+            "beginner-8"
+          ],
+          "sourceIds": [
+            "zzz-flame-guide"
+          ],
+          "note": "원문의 콜 이름: 스탠다드 믹스"
+        },
+        {
+          "section": "구간 미표기 · 원문 9행",
+          "mixIds": [
+            "intermediate-33"
+          ],
+          "sourceIds": [
+            "zzz-flame-guide"
+          ],
+          "note": "원문의 콜 이름: 이엣타이가 단축형"
+        },
+        {
+          "section": "구간 미표기 · 원문 10행",
+          "mixIds": [
+            "beginner-21"
+          ],
+          "sourceIds": [
+            "zzz-flame-guide"
+          ],
+          "note": "원문의 콜 이름: 아이시테루 아이아이"
+        },
+        {
+          "section": "구간 미표기 · 원문 11행",
+          "mixIds": [
+            "beginner-7"
+          ],
+          "sourceIds": [
+            "zzz-flame-guide"
+          ],
+          "note": "원문의 콜 이름: 기본 믹스 발동"
+        },
+        {
+          "section": "구간 미표기 · 원문 12행",
+          "mixIds": [
+            "beginner-9"
+          ],
+          "sourceIds": [
+            "zzz-flame-guide"
+          ],
+          "note": "원문의 콜 이름: 일본어 믹스"
+        },
+        {
+          "section": "구간 미표기 · 원문 13행",
+          "mixIds": [
+            "intermediate-33"
+          ],
+          "sourceIds": [
+            "zzz-flame-guide"
+          ],
+          "note": "원문의 콜 이름: 이엣타이가 단축형"
+        },
+        {
+          "section": "구간 미표기 · 원문 14행",
+          "mixIds": [
+            "beginner-21"
+          ],
+          "sourceIds": [
+            "zzz-flame-guide"
+          ],
+          "note": "원문의 콜 이름: 아이시테루 아이아이"
+        },
+        {
+          "section": "구간 미표기 · 원문 15행",
+          "mixIds": [
+            "beginner-21"
+          ],
+          "sourceIds": [
+            "zzz-flame-guide"
+          ],
+          "note": "원문의 콜 이름: 아이시테루 아이아이"
+        },
+        {
+          "section": "구간 미표기 · 원문 16행",
+          "mixIds": [
+            "beginner-13"
+          ],
+          "sourceIds": [
+            "zzz-flame-guide"
+          ],
+          "note": "원문의 콜 이름: 가치코이 코죠"
+        }
+      ],
+      "guideSourceIds": [
+        "zzz-flame-guide"
+      ],
+      "referenceSourceIds": [],
+      "note": "2025-09-13 공연의 팬 세트리스트 안내에 기재된 곡입니다. 콜은 연결된 가이드의 확인일 현재 내용이며, 당시 공연에서 그대로 사용되었는지는 영상 대조하지 않았습니다. 원문 행 순서대로 연결했습니다. 시간 수치의 기준을 검증하지 않아 재생 시각은 표시하지 않습니다.",
+      "stageEvidence": [
+        {
+          "team": "절대전력Z",
+          "sourceIds": [
+            "zzz-2025-0913"
+          ],
+          "kind": "공개 정리 시트에 기재된 선곡"
+        }
+      ],
+      "creditLabel": "절대전력Z 명의곡"
+    },
+    {
+      "id": "zzz-transcend",
+      "title": "초월",
+      "titleJa": "超越",
+      "artist": "절대전력Z",
+      "aliases": [
+        "ZZZ",
+        "젯타이젠료쿠Z"
+      ],
+      "coverEvidence": [],
+      "placements": [
+        {
+          "section": "구간 미표기 · 원문 5행",
+          "mixIds": [
+            "zzz-flame-call-5"
+          ],
+          "sourceIds": [
+            "zzz-transcend-guide"
+          ],
+          "note": "원문의 콜 이름: 묘혼투스케 발동 예고"
+        },
+        {
+          "section": "구간 미표기 · 원문 6행",
+          "mixIds": [
+            "beginner-6"
+          ],
+          "sourceIds": [
+            "zzz-transcend-guide"
+          ],
+          "note": "원문의 콜 이름: 묘혼투스케 발동"
+        },
+        {
+          "section": "구간 미표기 · 원문 7행",
+          "mixIds": [
+            "intermediate-31"
+          ],
+          "sourceIds": [
+            "zzz-transcend-guide"
+          ],
+          "note": "원문의 콜 이름: 이엣타이가 반복형"
+        },
+        {
+          "section": "구간 미표기 · 원문 8행",
+          "mixIds": [
+            "beginner-19"
+          ],
+          "sourceIds": [
+            "zzz-transcend-guide"
+          ],
+          "note": "원문의 콜 이름: 아이아이 추임새"
+        },
+        {
+          "section": "구간 미표기 · 원문 9행",
+          "mixIds": [
+            "beginner-7"
+          ],
+          "sourceIds": [
+            "zzz-transcend-guide"
+          ],
+          "note": "원문의 콜 이름: 기본 믹스 발동"
+        },
+        {
+          "section": "구간 미표기 · 원문 10행",
+          "mixIds": [
+            "beginner-9"
+          ],
+          "sourceIds": [
+            "zzz-transcend-guide"
+          ],
+          "note": "원문의 콜 이름: 일본어 믹스"
+        },
+        {
+          "section": "구간 미표기 · 원문 11행",
+          "mixIds": [
+            "beginner-19"
+          ],
+          "sourceIds": [
+            "zzz-transcend-guide"
+          ],
+          "note": "원문의 콜 이름: 아이아이 추임새"
+        },
+        {
+          "section": "구간 미표기 · 원문 12행",
+          "mixIds": [
+            "zzz-transcend-call-12"
+          ],
+          "sourceIds": [
+            "zzz-transcend-guide"
+          ],
+          "note": "원문의 콜 이름: 치키파 믹스(제제젯 변형)"
+        },
+        {
+          "section": "구간 미표기 · 원문 13행",
+          "mixIds": [
+            "beginner-19"
+          ],
+          "sourceIds": [
+            "zzz-transcend-guide"
+          ],
+          "note": "원문의 콜 이름: 아이아이 추임새"
+        },
+        {
+          "section": "구간 미표기 · 원문 14행",
+          "mixIds": [
+            "beginner-7"
+          ],
+          "sourceIds": [
+            "zzz-transcend-guide"
+          ],
+          "note": "원문의 콜 이름: 기본 믹스 발동"
+        },
+        {
+          "section": "구간 미표기 · 원문 15행",
+          "mixIds": [
+            "advanced-35"
+          ],
+          "sourceIds": [
+            "zzz-transcend-guide"
+          ],
+          "note": "원문의 콜 이름: 도이치어 믹스 풀"
+        }
+      ],
+      "guideSourceIds": [
+        "zzz-transcend-guide"
+      ],
+      "referenceSourceIds": [],
+      "note": "2025-09-13 공연의 팬 세트리스트 안내에 기재된 곡입니다. 콜은 연결된 가이드의 확인일 현재 내용이며, 당시 공연에서 그대로 사용되었는지는 영상 대조하지 않았습니다. 원문 행 순서대로 연결했습니다. 시간 수치의 기준을 검증하지 않아 재생 시각은 표시하지 않습니다.",
+      "stageEvidence": [
+        {
+          "team": "절대전력Z",
+          "sourceIds": [
+            "zzz-2025-0913"
+          ],
+          "kind": "공개 정리 시트에 기재된 선곡"
+        }
+      ],
+      "creditLabel": "절대전력Z 명의곡"
+    },
+    {
+      "id": "dai-zero-kan",
+      "title": "제제로감",
+      "titleJa": "第ゼロ感",
+      "artist": "10-FEET · 仮面女子 커버 버전",
+      "aliases": [
+        "ZZZ",
+        "젯타이젠료쿠Z"
+      ],
+      "coverEvidence": [
+        {
+          "team": "절대전력Z",
+          "sourceIds": [
+            "zzz-2025-0913"
+          ],
+          "kind": "공개 정리 시트에 기재된 선곡"
+        }
+      ],
+      "placements": [
+        {
+          "section": "구간 미표기 · 원문 6행",
+          "mixIds": [
+            "dai-zero-kan-call-6"
+          ],
+          "sourceIds": [
+            "dai-zero-kan-guide"
+          ],
+          "note": "원문의 콜 이름: 묘혼투스케 발동"
+        },
+        {
+          "section": "구간 미표기 · 원문 7행",
+          "mixIds": [
+            "beginner-7"
+          ],
+          "sourceIds": [
+            "dai-zero-kan-guide"
+          ],
+          "note": "원문의 콜 이름: 기본 믹스 발동"
+        },
+        {
+          "section": "구간 미표기 · 원문 8행",
+          "mixIds": [
+            "beginner-8"
+          ],
+          "sourceIds": [
+            "dai-zero-kan-guide"
+          ],
+          "note": "원문의 콜 이름: 스탠다드 믹스"
+        },
+        {
+          "section": "구간 미표기 · 원문 9행",
+          "mixIds": [
+            "intermediate-7"
+          ],
+          "sourceIds": [
+            "dai-zero-kan-guide"
+          ],
+          "note": "원문의 콜 이름: 일본어 믹스"
+        },
+        {
+          "section": "구간 미표기 · 원문 10행",
+          "mixIds": [
+            "advanced-6"
+          ],
+          "sourceIds": [
+            "dai-zero-kan-guide"
+          ],
+          "note": "원문의 콜 이름: 캡틴 츠바사"
+        },
+        {
+          "section": "구간 미표기 · 원문 11행",
+          "mixIds": [
+            "intermediate-10"
+          ],
+          "sourceIds": [
+            "dai-zero-kan-guide"
+          ],
+          "note": "원문의 콜 이름: 혼돈 믹스 풀"
+        },
+        {
+          "section": "구간 미표기 · 원문 13행",
+          "mixIds": [
+            "intermediate-15"
+          ],
+          "sourceIds": [
+            "dai-zero-kan-guide"
+          ],
+          "note": "원문의 콜 이름: 아이누어 일본어 가변 풀"
+        },
+        {
+          "section": "구간 미표기 · 원문 14행",
+          "mixIds": [
+            "beginner-7"
+          ],
+          "sourceIds": [
+            "dai-zero-kan-guide"
+          ],
+          "note": "원문의 콜 이름: 기본 믹스 발동"
+        },
+        {
+          "section": "구간 미표기 · 원문 15행",
+          "mixIds": [
+            "beginner-11"
+          ],
+          "sourceIds": [
+            "dai-zero-kan-guide"
+          ],
+          "note": "원문의 콜 이름: 아이누어 믹스 풀"
+        }
+      ],
+      "guideSourceIds": [
+        "dai-zero-kan-guide"
+      ],
+      "referenceSourceIds": [],
+      "note": "2025-09-13 공연의 팬 세트리스트 안내에 기재된 곡입니다. 콜은 연결된 가이드의 확인일 현재 내용이며, 당시 공연에서 그대로 사용되었는지는 영상 대조하지 않았습니다. 원문 행 순서대로 연결했습니다. 시간 수치의 기준을 검증하지 않아 재생 시각은 표시하지 않습니다."
+    },
+    {
+      "id": "stardust-story",
+      "title": "Stardust story",
+      "titleJa": "Stardust story",
+      "artist": "衛星とカラテア",
+      "aliases": [
+        "ZZZ",
+        "젯타이젠료쿠Z"
+      ],
+      "coverEvidence": [
+        {
+          "team": "절대전력Z",
+          "sourceIds": [
+            "zzz-2025-0913"
+          ],
+          "kind": "공개 정리 시트에 기재된 선곡"
+        }
+      ],
+      "placements": [
+        {
+          "section": "구간 미표기 · 원문 5행",
+          "mixIds": [
+            "beginner-7"
+          ],
+          "sourceIds": [
+            "stardust-story-guide"
+          ],
+          "note": "원문의 콜 이름: 기본 믹스 발동"
+        },
+        {
+          "section": "구간 미표기 · 원문 6행",
+          "mixIds": [
+            "beginner-8"
+          ],
+          "sourceIds": [
+            "stardust-story-guide"
+          ],
+          "note": "원문의 콜 이름: 스탠다드 믹스"
+        },
+        {
+          "section": "구간 미표기 · 원문 13행",
+          "mixIds": [
+            "beginner-7"
+          ],
+          "sourceIds": [
+            "stardust-story-guide"
+          ],
+          "note": "원문의 콜 이름: 기본 믹스 발동"
+        },
+        {
+          "section": "구간 미표기 · 원문 14행",
+          "mixIds": [
+            "beginner-11"
+          ],
+          "sourceIds": [
+            "stardust-story-guide"
+          ],
+          "note": "원문의 콜 이름: 아이누어 믹스 풀"
+        }
+      ],
+      "guideSourceIds": [
+        "stardust-story-guide"
+      ],
+      "referenceSourceIds": [],
+      "note": "2025-09-13 공연의 팬 세트리스트 안내에 기재된 곡입니다. 콜은 연결된 가이드의 확인일 현재 내용이며, 당시 공연에서 그대로 사용되었는지는 영상 대조하지 않았습니다. 원문 행 순서대로 연결했습니다. 시간 수치의 기준을 검증하지 않아 재생 시각은 표시하지 않습니다."
     }
   ],
   "methodology": "국내 커버 증거와 믹스 사용 예시를 각각 확인해 연결했습니다. 팀 수는 수집한 자료에 기재된 서로 다른 팀 수이며 전체 공연 빈도나 인기 순위가 아닙니다. 공개 X는 검색으로 확인된 제목·안내와 원문 링크를 통합했으며 미열람 이미지·비공개 본문은 전사하지 않았습니다.",

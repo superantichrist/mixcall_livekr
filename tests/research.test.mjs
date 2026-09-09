@@ -79,9 +79,9 @@ test('group snapshots preserve conflicting source spellings and videos do not im
 
 test('official setlists preserve order and distinguish credited songs, covers and partial evidence',()=>{
   const miere=groupForTeam(research.groups,'미에르');
-  assert.equal(songsForGroup(miere,research.songs).length,8);
+  assert.equal(songsForGroup(miere,research.songs).length,12);
   assert.equal(searchSongs(research.songs,'미에르','official',research.groups).length,8);
-  assert.equal(searchSongs(research.songs,'해온','repertoire',research.groups).length,8);
+  assert.equal(searchSongs(research.songs,'해온','repertoire',research.groups).length,12);
   for(const id of ['miere-ready-go','miere-candy-pop']){
     const song=research.songs.find(s=>s.id===id);
     assert.deepEqual(coverTeams(song),[]);
@@ -101,4 +101,21 @@ test('official setlists preserve order and distinguish credited songs, covers an
   const invalid=structuredClone(research);
   invalid.setlists[0].entries.push({songId:'extra',listedTitle:'unrelated',listedArtist:'test'});
   assert(validateResearch(invalid,original).some(e=>e.includes('missing song evidence')));
+});
+
+ test('regular sheets retain provenance and song-specific endings for practice',()=>{
+  for(const id of ['new-kawaii','oshi-no-mahou','nyandafull-life','churaran-racer']){
+    const song=research.songs.find(s=>s.id===id);
+    assert.deepEqual(coverTeams(song),['미에르']);
+    assert(!song.coverEvidence.some(e=>e.official));
+  }
+  assert.equal(research.songs.find(s=>s.id==='new-kawaii').placements.length,0);
+  const racer=research.songs.find(s=>s.id==='churaran-racer');
+  assert.equal(racer.placements.filter(p=>p.section.includes('독일어 캔슬')).length,2);
+  const records=groupRecords(prepareCatalog(original,research));
+  assert(searchRecords(records,{query:'츄라란',category:'domestic-guides'}).length);
+  assert(searchRecords(records,{query:'냥다풀'}).length);
+  assert.equal(searchSongs(research.songs,'절대전력Z','repertoire').length,4);
+  assert.equal(searchSongs(research.songs,'절대전력Z','covers').length,2);
+  assert.equal(searchSongs(research.songs,'절대전력Z','official').length,0);
 });
