@@ -683,6 +683,14 @@
       "kind": "국내 공개 믹스 가이드",
       "checkedAt": "2026-09-09",
       "note": "ZZZ 공개 워크북의 IRIS 탭 콜 열을 확인했습니다. 원문 행 순서로 연결하며 시간 수치는 영상과 대조하지 않았습니다."
+    },
+    {
+      "id": "majikyun-2127036121645457770",
+      "label": "마지큥 세트리스트 · X 원본 사진",
+      "url": "https://x.com/MAJIKYUN_OFCL/status/2127036121645457770/photo/1",
+      "kind": "제공된 세트리스트",
+      "checkedAt": "2026-12-20",
+      "note": "제공된 곡 목록 순서입니다. X 원본 이미지와 공연일은 직접 확인하지 못했습니다."
     }
   ],
   "accounts": [
@@ -1857,7 +1865,8 @@
       "artist": "iLiFE!",
       "aliases": [
         "사이클론라이프",
-        "사이쿠론"
+        "사이쿠론",
+        "サイクロンライフ！"
       ],
       "coverEvidence": [
         {
@@ -1873,6 +1882,13 @@
             "kr-directory"
           ],
           "kind": "정리 목록"
+        },
+        {
+          "team": "마지큥",
+          "sourceIds": [
+            "majikyun-2127036121645457770"
+          ],
+          "kind": "제공 목록 10번 · X 사진 미대조"
         }
       ],
       "placements": [
@@ -1928,7 +1944,7 @@
         }
       ],
       "guideSourceIds": [],
-      "note": "일본 원문이 전주 발동에 물음표를 붙여 해당 발동은 확정하지 않았습니다."
+      "note": "일본 원문이 전주 발동에 물음표를 붙여 해당 발동은 확정하지 않았습니다. 기존 일본 가이드의 믹스이며 마지큥 공연에서의 사용 여부는 미확인입니다."
     },
     {
       "id": "kisshug",
@@ -2949,7 +2965,15 @@
         "키미센",
         "너가센터"
       ],
-      "coverEvidence": [],
+      "coverEvidence": [
+        {
+          "team": "마지큥",
+          "sourceIds": [
+            "majikyun-2127036121645457770"
+          ],
+          "kind": "제공 목록 2번 · X 사진 미대조"
+        }
+      ],
       "placements": [
         {
           "section": "간주",
@@ -2963,7 +2987,7 @@
         }
       ],
       "guideSourceIds": [],
-      "note": "치스파 가변을 연결해 찾아볼 수 있는 일본 사용 예시입니다."
+      "note": "치스파 가변을 연결해 찾아볼 수 있는 일본 사용 예시입니다. 기존 일본 가이드의 믹스이며 마지큥 공연에서의 사용 여부는 미확인입니다."
     },
     {
       "id": "melon-soda",
@@ -4781,6 +4805,248 @@
         "encore-iris-guide"
       ],
       "note": " 2025-12-13 앙코루 시테 -!의 ZZZ 구간에 기재되었습니다."
+    },
+    {
+      "id": "mero-mero",
+      "title": "메로메로",
+      "titleJa": "メロメロ",
+      "artist": "마지큥",
+      "aliases": [
+        "메로메로"
+      ],
+      "coverEvidence": [],
+      "placements": [],
+      "guideSourceIds": [],
+      "note": "이 목록에서 확인할 수 있는 정보는 선곡까지입니다.",
+      "creditLabel": "마지큥 명의곡",
+      "stageEvidence": [
+        {
+          "team": "마지큥",
+          "sourceIds": [
+            "majikyun-2127036121645457770"
+          ],
+          "kind": "제공 목록 1번 · X 사진 미대조"
+        }
+      ]
+    },
+    {
+      "id": "tokimeki-cherry",
+      "title": "토키메키 체리",
+      "titleJa": "トキメキCherry",
+      "artist": "chuLa",
+      "aliases": [
+        "토키메키 체리"
+      ],
+      "coverEvidence": [
+        {
+          "team": "마지큥",
+          "sourceIds": [
+            "majikyun-2127036121645457770"
+          ],
+          "kind": "제공 목록 3번 · X 사진 미대조"
+        }
+      ],
+      "placements": [],
+      "guideSourceIds": [],
+      "note": "이 목록에서 확인할 수 있는 정보는 선곡까지입니다."
+    },
+    {
+      "id": "shijo-saikyo-weapon",
+      "title": "사상최강 웨폰",
+      "titleJa": "史上最強うぇぽん",
+      "artist": "chuLa",
+      "aliases": [
+        "사상최강 웨폰",
+        "시죠 사이쿄 우에폰"
+      ],
+      "coverEvidence": [
+        {
+          "team": "마지큥",
+          "sourceIds": [
+            "majikyun-2127036121645457770"
+          ],
+          "kind": "제공 목록 4번 · X 사진 미대조"
+        }
+      ],
+      "placements": [],
+      "guideSourceIds": [],
+      "note": "이 목록에서 확인할 수 있는 정보는 선곡까지입니다."
+    },
+    {
+      "id": "na-jiemei",
+      "title": "나?",
+      "titleJa": "な？",
+      "artist": "JIEMEI",
+      "aliases": [
+        "나?"
+      ],
+      "coverEvidence": [
+        {
+          "team": "마지큥",
+          "sourceIds": [
+            "majikyun-2127036121645457770"
+          ],
+          "kind": "제공 목록 5번 · X 사진 미대조"
+        }
+      ],
+      "placements": [],
+      "guideSourceIds": [],
+      "note": "이 목록에서 확인할 수 있는 정보는 선곡까지입니다."
+    },
+    {
+      "id": "lala-ringwanderung",
+      "title": "La La",
+      "titleJa": "La La",
+      "artist": "Ringwanderung",
+      "aliases": [
+        "라라"
+      ],
+      "coverEvidence": [
+        {
+          "team": "마지큥",
+          "sourceIds": [
+            "majikyun-2127036121645457770"
+          ],
+          "kind": "제공 목록 6번 · X 사진 미대조"
+        }
+      ],
+      "placements": [],
+      "guideSourceIds": [],
+      "note": "이 목록에서 확인할 수 있는 정보는 선곡까지입니다."
+    },
+    {
+      "id": "aikatsu-idol",
+      "title": "아이돌 활동!",
+      "titleJa": "アイドル活動！",
+      "artist": "アイカツ！アンコール",
+      "aliases": [
+        "아이돌 활동!",
+        "아이카츠 앙코르"
+      ],
+      "coverEvidence": [
+        {
+          "team": "마지큥",
+          "sourceIds": [
+            "majikyun-2127036121645457770"
+          ],
+          "kind": "제공 목록 7번 · X 사진 미대조"
+        }
+      ],
+      "placements": [],
+      "guideSourceIds": [],
+      "note": "이 목록에서 확인할 수 있는 정보는 선곡까지입니다."
+    },
+    {
+      "id": "calendar-girl",
+      "title": "캘린더 걸",
+      "titleJa": "カレンダーガール",
+      "artist": "アイカツ！アンコール",
+      "aliases": [
+        "캘린더 걸",
+        "아이카츠 앙코르"
+      ],
+      "coverEvidence": [
+        {
+          "team": "마지큥",
+          "sourceIds": [
+            "majikyun-2127036121645457770"
+          ],
+          "kind": "제공 목록 8번 · X 사진 미대조"
+        }
+      ],
+      "placements": [],
+      "guideSourceIds": [],
+      "note": "이 목록에서 확인할 수 있는 정보는 선곡까지입니다."
+    },
+    {
+      "id": "oidemase",
+      "title": "OIDEMASE!! ～極楽～",
+      "titleJa": "OIDEMASE!! ～極楽～",
+      "artist": "FES☆TIVE",
+      "aliases": [
+        "오이데마세!! 극락",
+        "고쿠라쿠"
+      ],
+      "coverEvidence": [
+        {
+          "team": "마지큥",
+          "sourceIds": [
+            "majikyun-2127036121645457770"
+          ],
+          "kind": "제공 목록 9번 · X 사진 미대조"
+        }
+      ],
+      "placements": [],
+      "guideSourceIds": [],
+      "note": "이 목록에서 확인할 수 있는 정보는 선곡까지입니다."
+    },
+    {
+      "id": "happy-honeyspice",
+      "title": "Happy",
+      "titleJa": "Happy",
+      "artist": "HoneySpiceRe.",
+      "aliases": [
+        "해피"
+      ],
+      "coverEvidence": [
+        {
+          "team": "마지큥",
+          "sourceIds": [
+            "majikyun-2127036121645457770"
+          ],
+          "kind": "제공 목록 11번 · X 사진 미대조"
+        }
+      ],
+      "placements": [],
+      "guideSourceIds": [],
+      "note": "이 목록에서 확인할 수 있는 정보는 선곡까지입니다."
+    },
+    {
+      "id": "kahen-song",
+      "title": "가변 3연 MIX를 외우는 노래",
+      "titleJa": "可変3連MIXをおぼえる歌",
+      "artist": "iLiFE!",
+      "aliases": [
+        "가변 3연 MIX를 외우는 노래",
+        "가변삼연 믹스",
+        "가변3연믹스",
+        "카헨 산렌"
+      ],
+      "coverEvidence": [
+        {
+          "team": "마지큥",
+          "sourceIds": [
+            "majikyun-2127036121645457770"
+          ],
+          "kind": "제공 목록 12번 · X 사진 미대조"
+        }
+      ],
+      "placements": [],
+      "guideSourceIds": [],
+      "note": "이 목록에서 확인할 수 있는 정보는 선곡까지입니다."
+    },
+    {
+      "id": "magical-girl",
+      "title": "매지컬☆마법소녀",
+      "titleJa": "매지컬☆마법소녀",
+      "artist": "마지큥",
+      "aliases": [
+        "매지컬 마법소녀"
+      ],
+      "coverEvidence": [],
+      "placements": [],
+      "guideSourceIds": [],
+      "note": "이 목록에서 확인할 수 있는 정보는 선곡까지입니다.",
+      "creditLabel": "마지큥 명의곡",
+      "stageEvidence": [
+        {
+          "team": "마지큥",
+          "sourceIds": [
+            "majikyun-2127036121645457770"
+          ],
+          "kind": "제공 목록 13번 · X 사진 미대조"
+        }
+      ]
     }
   ],
   "methodology": "국내 커버 증거와 믹스 사용 예시를 각각 확인해 연결했습니다. 팀 수는 수집한 자료에 기재된 서로 다른 팀 수이며 전체 공연 빈도나 인기 순위가 아닙니다. 공개 X는 검색으로 확인된 제목·안내와 원문 링크를 통합했으며 미열람 이미지·비공개 본문은 전사하지 않았습니다.",
@@ -5318,7 +5584,11 @@
       "id": "majiqun",
       "name": "마지큥",
       "aliases": [
-        "MajiQun"
+        "MajiQun",
+        "마지콩",
+        "マジキュン",
+        "MAJIKYUN",
+        "MAJIKYUN_OFCL"
       ],
       "agency": null,
       "members": [
@@ -5465,6 +5735,106 @@
   ],
   "setlistMethodology": "공식 세트리스트는 선곡 공지의 근거입니다. 본문 전체 확인과 검색 발췌를 구분하고, 게시일과 공연일도 따로 기록합니다. MIERE 명의로 표기된 곡은 국내 커버곡 집계에서 제외합니다. 수집한 세트리스트가 전체 공연 기록을 대표하거나 실제 콜 편성을 확정하지 않습니다.",
   "eventArchives": [
+    {
+      "id": "majikyun-2127036121645457770",
+      "sourceId": "majikyun-2127036121645457770",
+      "title": "마지큥 세트리스트",
+      "eventDate": null,
+      "entries": [
+        {
+          "number": 1,
+          "section": "마지큥",
+          "songId": "mero-mero",
+          "listedTitle": "メロメロ",
+          "listedArtist": "마지콩"
+        },
+        {
+          "number": 2,
+          "section": "마지큥",
+          "songId": "kimisen",
+          "listedTitle": "君セン！",
+          "listedArtist": "iLiFE!"
+        },
+        {
+          "number": 3,
+          "section": "마지큥",
+          "songId": "tokimeki-cherry",
+          "listedTitle": "トキメキCherry",
+          "listedArtist": "chuLa"
+        },
+        {
+          "number": 4,
+          "section": "마지큥",
+          "songId": "shijo-saikyo-weapon",
+          "listedTitle": "史上最強うぇぽん",
+          "listedArtist": "chuLa"
+        },
+        {
+          "number": 5,
+          "section": "마지큥",
+          "songId": "na-jiemei",
+          "listedTitle": "な？",
+          "listedArtist": "JIEMEI"
+        },
+        {
+          "number": 6,
+          "section": "마지큥",
+          "songId": "lala-ringwanderung",
+          "listedTitle": "La La",
+          "listedArtist": "Ringwanderung"
+        },
+        {
+          "number": 7,
+          "section": "마지큥",
+          "songId": "aikatsu-idol",
+          "listedTitle": "アイドル活動！",
+          "listedArtist": "アイカツ！アンコール"
+        },
+        {
+          "number": 8,
+          "section": "마지큥",
+          "songId": "calendar-girl",
+          "listedTitle": "カレンダーガール",
+          "listedArtist": "アイカツ！アンコール"
+        },
+        {
+          "number": 9,
+          "section": "마지큥",
+          "songId": "oidemase",
+          "listedTitle": "OIDEMASE!! ～極楽～",
+          "listedArtist": "FES☆TIVE"
+        },
+        {
+          "number": 10,
+          "section": "마지큥",
+          "songId": "cyclone",
+          "listedTitle": "サイクロンライフ！",
+          "listedArtist": "iLiFE!"
+        },
+        {
+          "number": 11,
+          "section": "마지큥",
+          "songId": "happy-honeyspice",
+          "listedTitle": "Happy",
+          "listedArtist": "HoneySpiceRe."
+        },
+        {
+          "number": 12,
+          "section": "마지큥",
+          "songId": "kahen-song",
+          "listedTitle": "可変3連MIXをおぼえる歌",
+          "listedArtist": "iLiFE!"
+        },
+        {
+          "number": 13,
+          "section": "마지큥",
+          "songId": "magical-girl",
+          "listedTitle": "매지컬☆마법소녀",
+          "listedArtist": "마지콩"
+        }
+      ],
+      "note": "제공된 곡 목록 순서입니다. X 원본 이미지와 공연일은 직접 확인하지 못했습니다."
+    },
     {
       "id": "encore-2025-1213",
       "sourceId": "zzz-encore-2025-1213",

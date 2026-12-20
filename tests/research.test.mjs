@@ -12,7 +12,7 @@ test('external evidence links resolve and no original source text is changed',()
   assert.equal(JSON.stringify(original),before);
   for(const row of original.records)assert.equal(catalog.records.find(r=>r.id===row.id).text,row.text);
   assert.equal(groupRecords(catalog).length,groupRecords(original).length+research.mixes.length);
-  assert(research.sources.every(s=>s.checkedAt==='2026-09-09'&&new URL(s.url).protocol==='https:'));
+  assert(research.sources.every(s=>/^\d{4}-\d{2}-\d{2}$/.test(s.checkedAt)&&new URL(s.url).protocol==='https:'));
   const invalid=structuredClone(research);
   invalid.songs[0].placements[0].mixIds=['missing-record'];
   assert(validateResearch(invalid,original).some(e=>e.includes('unknown mix')));
@@ -135,4 +135,19 @@ test('encore archive retains missing numbering and unknown UNIT identities',()=>
       assert.equal(searchSongs([song],'','repertoire').length,1);
     }
   }
+});
+
+test('Majikyun list reuses Japanese guides without claiming local calls',()=>{
+  const archive=research.eventArchives.find(a=>a.id.startsWith('majikyun-'));
+  const ids=archive.entries.map(e=>e.songId);
+  assert.equal(new Set(ids).size,13);
+  assert.equal(ids[1],'kimisen');
+  assert.equal(ids[9],'cyclone');
+  for(const name of ['마지콩','마지큥','MAJIKYUN']){
+    assert.deepEqual(new Set(searchSongs(research.songs,name,'repertoire',research.groups).map(s=>s.id)),new Set(ids));
+  }
+  const songs=research.songs.filter(s=>ids.includes(s.id));
+  assert.equal(searchSongs(songs,'','credited').length,2);
+  assert.equal(searchSongs(songs,'','covers').length,11);
+  assert.deepEqual(songs.filter(s=>s.placements.length).map(s=>s.id).sort(),['cyclone','kimisen']);
 });

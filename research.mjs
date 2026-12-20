@@ -120,8 +120,8 @@ export class ResearchBrowser{
         ${(s.referenceSourceIds||[]).length?`<p class="evidence-links">${s.referenceSourceIds.map(id=>this.sourceLink(id)).join(' · ')}</p>`:''}
         <button class="quiet song-share" data-song-share="${escape(s.id)}">이 곡 링크 복사</button></div></details>`;
     }).join('');
-    const archives=(this.research.eventArchives||[]).filter(a=>!query.trim()||textMatches(a.title+' '+a.eventDate,query)||a.entries.some(e=>songs.some(s=>s.id===e.songId)));
-    document.querySelector('#song-results').innerHTML+=archives.map(a=>`<details class="setlist-collection"><summary>${escape(a.eventDate)} ${escape(a.title)} · ${a.entries.length}곡 원문 순서</summary><p class="small-note">${escape(a.note)}</p><ol>${a.entries.map(e=>`<li value="${e.number}"><span class="tag">${escape(e.section==='ZZZ'?'절대전력Z':'UNIT · 팀 미상')}</span> <button data-song="${escape(e.songId)}">${escape(e.listedTitle)}</button> <small>${escape(e.listedArtist)}</small></li>`).join('')}</ol><p>${this.sourceLink(a.sourceId)}</p></details>`).join('');
+    const archives=(this.research.eventArchives||[]).filter(a=>a.entries.some(e=>songs.some(s=>s.id===e.songId)));
+    document.querySelector('#song-results').innerHTML+=archives.map(a=>`<details class="setlist-collection"><summary>${escape(a.eventDate||"")} ${escape(a.title)} · ${a.entries.length}곡 목록 순서</summary><p class="small-note">${escape(a.note)}</p><ol>${a.entries.map(e=>`<li value="${e.number}"><span class="tag">${escape(e.section==='ZZZ'?'절대전력Z':e.section==='UNIT'?'UNIT · 팀 미상':e.section)}</span> <button data-song="${escape(e.songId)}">${escape(e.listedTitle)}</button> <small>${escape(e.listedArtist)}</small></li>`).join('')}</ol><p>${this.sourceLink(a.sourceId)}</p></details>`).join('');
   }
   renderGroups(query,scope='all',agency='all'){
     const groups=searchGroups(this.research.groups||[],this.research.songs,query,scope,agency);
