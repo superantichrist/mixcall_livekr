@@ -73,6 +73,8 @@ function render() {
   if(view==='songs'){researchBrowser.renderSongs(filters.query,songScope);return;}
   if(view==='groups'){researchBrowser.renderGroups(filters.query,groupScope,groupAgency);return;}
   if(view==='sources'){researchBrowser.renderSources(filters.query);return;}
+  drawRecent();
+  $('#course').hidden=!!filters.query||filters.savedOnly||filters.category!=='all'||filters.kind!=='all'||!courseItems.length;
   const suggestedGroups=filters.query?searchGroups(research.groups||[],research.songs,filters.query):[];
   $('#group-suggestions').hidden=!suggestedGroups.length;
   $('#group-suggestions').innerHTML='<span>관련 팀</span>'+suggestedGroups.slice(0,5).map(g=>`<button data-group="${escapeHTML(g.id)}">${escapeHTML(g.name)} ↗</button>`).join('');
@@ -116,16 +118,80 @@ function updateReaderSave() {
   $('#reader-save').setAttribute('aria-pressed',isSaved(current));
 }
 function safeURL(url) { try { const u = new URL(url); return /^https?:$/.test(u.protocol)?escapeHTML(u.href):'#'; } catch { return '#'; } }
-function openReader(id, changeURL=true) {
+const recentKey='mixcall.recent.v1';
+const storedRecent=readLocal(recentKey,[]);
+let recent=Array.isArray(storedRecent)?storedRecent.slice(0,20):[];
+function drawRecent(){
+  const rows=recent.map(id=>records.find(r=>r.id===id)).filter(Boolean);
+  $('#recent').hidden=!rows.length||!!filters.query||filters.savedOnly||filters.category!=='all'||filters.kind!=='all';
+  $('#recent-list').innerHTML=rows.map(r=>`<button data-open="${escapeHTML(r.id)}">${escapeHTML(r.name)}</button>`).join('');
+  $('#recent-list').scrollLeft=0;
+}
+$('#recent-clear').onclick=()=>{recent=[];persist(recentKey,recent);drawRecent();};
+const levels={beginner:['초심자',7,8,9,11,6,12,13],intermediate:['중급',9,10,11,12,13,14,15,16],advanced:['심화',5,6,7,8,9,11,12]};
+const resume=readLocal('mixcall.course.v1',{});
+const cursor={...resume?.cursor};
+let level=Object.hasOwn(levels,resume?.level)?resume.level:'beginner';
+let courseItems=[],inCourse=false;
+function drawCourse(){
+  const [label,...order]=levels[level];
+  const pool=records.filter(r=>r.categories.includes(level));
+  courseItems=[...new Set([...order.map(n=>pool.find(r=>r.sourceIds.includes(level+'-'+n))).filter(Boolean),...pool])];
+  if(!courseItems.length)return;
+  const lesson=$('#lesson');
+  lesson.innerHTML=courseItems.map((r,i)=>`<option value="${r.id}">${i+1}. ${escapeHTML(r.name)}</option>`).join('');
+  if(courseItems.some(r=>r.id===cursor[level]))lesson.value=cursor[level];
+  document.querySelectorAll('[data-level]').forEach(el=>el.setAttribute('aria-pressed',el.dataset.level===level));
+  $('#course-step').textContent=(lesson.value===cursor[level]?'이어하기 · ':'')+(lesson.selectedIndex+1)+' / '+courseItems.length;
+}
+function rememberLesson(){
+  cursor[level]=$('#lesson').value;
+  persist('mixcall.course.v1',{level,cursor});
+  drawCourse();
+}
+function startLesson(mode){
+  rememberLesson();
+  openReader(cursor[level],true,true);
+  history.replaceState({...history.state,lessonMode:mode},'',location.href);
+  $('#'+mode+'-mode').click();
+  $('#reader-scroll').scrollTop=0;
+}
+$('#levels').onclick=e=>{
+  if(!e.target.dataset.level)return;
+  level=e.target.dataset.level;
+  persist('mixcall.course.v1',{level,cursor});
+  drawCourse();
+};
+$('#lesson').onchange=rememberLesson;
+document.querySelectorAll('[data-start]').forEach(b=>b.onclick=()=>startLesson(b.dataset.start));
+function stepMix(delta){
+  const lesson=$('#lesson'),next=lesson.selectedIndex+delta;
+  if(!inCourse||next<0||next>=courseItems.length)return;
+  lesson.selectedIndex=next;
+  startLesson(voiceMode?'voice':practice?'practice':'read');
+}
+$('#back-mix').onclick=()=>stepMix(-1);
+$('#next-mix').onclick=()=>stepMix(1);
+function openReader(id, changeURL=true,course=false) {
   const record = records.find(r => r.sourceIds.includes(id));
   if (!record) { if (location.hash) toast('해당 항목을 찾지 못했습니다.'); return; }
+  recent=[record.id,...recent.filter(item=>item!==record.id)].slice(0,20);
+  persist(recentKey,recent);
+  inCourse=course;
+  $('#course-nav').hidden=!course;
+  if(course){
+    const i=$('#lesson').selectedIndex;
+    $('#position').textContent=levels[level][0]+' '+(i+1)+' / '+courseItems.length;
+    $('#back-mix').disabled=i===0;
+    $('#next-mix').disabled=i===courseItems.length-1;
+  }
   const wasOpen = $('#reader').open;
   voice.deactivate();voiceMode=false;voice.setText(personalized(record.text));
   current=record; practice=false; revealed=0; original=false;
   if (!wasOpen) lastFocused=document.activeElement;
   if (changeURL) {
     const url=new URL(location.href); url.hash='mix='+record.id;
-    if(wasOpen) history.replaceState(history.state,'',url); else history.pushState({mixReader:true},'',url);
+    if(wasOpen) history.replaceState({...history.state,lessonMode:null},'',url); else history.pushState({mixReader:true},'',url);
   }
   $('#reader-title').textContent=record.name;
   $('#reader-tags').innerHTML=record.categories.map(id=>`<span class="tag ${id==='korean'?'accent':''}">${escapeHTML(categoryName(id))}</span>`).join('');
@@ -153,6 +219,9 @@ function openReader(id, changeURL=true) {
 function closeReaderFromURL() {
   voice.deactivate();voiceMode=false;
   $('#reader').close(); document.body.classList.remove('modal-open'); current=null;
+  const focusId=lastFocused?.closest('#recent-list button')?.dataset.open;
+  drawRecent();
+  if(focusId)lastFocused=$('#recent-list button');
   if(lastFocused?.isConnected) lastFocused.focus({preventScroll:true});
 }
 function closeReader() {
@@ -163,7 +232,13 @@ function showFromHash() {
   let id='',song='',group=''; try{const p=new URLSearchParams(location.hash.slice(1));id=p.get('mix')||'';song=p.get('song')||'';group=p.get('group')||'';}catch{}
   if(song){openSong(song,false);return;}
   if(group){openGroup(group,false);return;}
-  if(id) openReader(id,false); else if($('#reader').open) closeReaderFromURL();
+  if(id){
+    const mode=history.state?.lessonMode;
+    if(cursor[level]===id&&['read','voice','practice'].includes(mode)){
+      openReader(id,false,true);
+      $('#'+mode+'-mode').click();
+    }else openReader(id,false);
+  } else if($('#reader').open) closeReaderFromURL();
 }
 function openGroup(id,changeURL=true){
   const group=(research.groups||[]).find(g=>g.id===id);if(!group)return;
@@ -305,7 +380,7 @@ async function load() {
       $('#research-status').hidden=false;$('#research-status').textContent='곡·외부 자료를 불러오지 못했습니다. 원본 사전은 이용할 수 있으며, 새로고침하면 다시 시도합니다.';
     }else{$('#research-status').hidden=false;$('#research-status').textContent=`추가 자료: ${(research.groups||[]).length}팀 · ${research.songs.length}곡 · 믹스 ${research.mixes.length}개 형태 · 정리계 ${research.accounts.length}곳`;}
     if(research.mixes.length)data=prepareCatalog(originalData,research);
-    records=groupRecords(data);
+    records=groupRecords(data);drawCourse();
     researchBrowser=new ResearchBrowser(research,records);
     $('#group-method-text').textContent=research.groupMethodology||'';
     const agencies=[...new Set((research.groups||[]).map(g=>g.agency).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'ko'));

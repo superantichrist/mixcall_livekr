@@ -41,6 +41,13 @@
     </section>
     <p id="research-status" class="research-status" hidden></p>
     <section class="browse" id="mix-view" aria-label="콜·믹스 찾아보기">
+      <section id="recent" aria-label="최근 본 믹스" hidden><div class="course-row"><strong>최근 본 믹스</strong><button id="recent-clear" class="quiet">기록 지우기</button></div><div id="recent-list"></div></section>
+      <section id="course" hidden aria-label="레벨별 연습">
+        <div class="course-row"><strong>레벨별 연습</strong><small id="course-step"></small></div>
+        <div id="levels" role="group" aria-label="연습 난이도"><button data-level="beginner">초심자</button><button data-level="intermediate">중급</button><button data-level="advanced">심화</button></div>
+        <label class="sr-only" for="lesson">연습할 믹스</label><select id="lesson"></select>
+        <div class="course-row"><button class="primary" data-start="voice">말로 연습</button><button data-start="practice">한 줄 암기</button><button data-start="read">읽기</button></div>
+      </section>
       <div id="group-suggestions" class="song-suggestions" hidden></div>
       <div id="song-suggestions" class="song-suggestions" hidden></div>
       <div class="filterbar">
@@ -82,6 +89,7 @@
   <dialog id="reader" class="reader" aria-labelledby="reader-title">
     <header class="reader-top"><span class="reader-label">콜 읽기</span><div class="reader-top-actions"><button id="reader-settings" class="quiet" aria-label="읽기 설정 열기">Aa 설정</button><button id="reader-close" class="close-button" aria-label="읽기 닫기">닫기 <span aria-hidden="true">×</span></button></div></header>
     <div class="reader-scroll" id="reader-scroll"><div class="reader-content">
+      <div id="course-nav" class="course-row" hidden><button id="back-mix">이전 믹스</button><small id="position" role="status"></small><button id="next-mix">다음 믹스</button></div>
       <div id="reader-tags" class="tags"></div><h2 id="reader-title"></h2><p id="reader-origin" class="reader-origin"></p>
       <div class="reader-actions"><button id="reader-save" class="secondary">☆ 즐겨찾기</button><button id="reader-copy" class="secondary">내용 복사</button><button id="reader-share" class="secondary">공유</button></div>
       <div id="reader-components" class="components" hidden></div>
