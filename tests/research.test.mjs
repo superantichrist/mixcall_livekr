@@ -66,7 +66,7 @@ test('group snapshots preserve conflicting source spellings and videos do not im
   assert(group('amakize').members.includes('사나'));
   assert(group('amakize').profileMembers.includes('샤나'));
   assert.equal(group('mecchaparty').memberBasis,'public-directory');
-  for(const id of ['melon-soda','kawaii-dake','saku-jump']){
+  for(const id of ['melon-soda','saku-jump']){
     const song=research.songs.find(s=>s.id===id);
     assert.equal(song.placements.length,0);
     assert.equal(song.guideSourceIds.length,0);
@@ -109,7 +109,7 @@ test('official setlists preserve order and distinguish credited songs, covers an
     assert.deepEqual(coverTeams(song),['미에르']);
     assert(!song.coverEvidence.some(e=>e.official));
   }
-  assert.equal(research.songs.find(s=>s.id==='new-kawaii').placements.length,0);
+  assert(research.songs.find(s=>s.id==='new-kawaii').placements.every(p=>p.sourceIds.includes('jp-call-new-kawaii')));
   const racer=research.songs.find(s=>s.id==='churaran-racer');
   assert.equal(racer.placements.filter(p=>p.section.includes('독일어 캔슬')).length,2);
   const records=groupRecords(prepareCatalog(original,research));
@@ -149,9 +149,10 @@ test('Majikyun list reuses Japanese guides without claiming local calls',()=>{
   const songs=research.songs.filter(s=>ids.includes(s.id));
   assert.equal(searchSongs(songs,'','credited').length,2);
   assert.equal(searchSongs(songs,'','covers').length,11);
-  assert.deepEqual(songs.filter(s=>s.placements.length).map(s=>s.id).sort(),['cyclone','kimisen','magical-girl','mero-mero']);
+  assert.deepEqual(songs.filter(s=>s.placements.length).map(s=>s.id).sort(),['aikatsu-idol','calendar-girl','cyclone','kahen-song','kimisen','magical-girl','mero-mero','oidemase','shijo-saikyo-weapon','tokimeki-cherry']);
   assert.equal(searchSongs(research.songs,'君セン','repertoire').length,1);
   assert.equal(searchSongs(research.songs,'부스터','repertoire').length,0);
   assert.equal(searchSongs(research.songs,'부스터','all').length,1);
-  assert.equal(research.songs.find(s=>s.id==='snow-halation').placements.length,0);
+  assert.equal(searchSongs(research.songs,'Snow halation','practice').length,1);
+  assert.equal(searchSongs(research.songs,'메론소다','practice').length,0);
 });

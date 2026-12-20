@@ -642,7 +642,7 @@
       "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSP0XhUHFkZJ5U4E3WXOeZOFlJghh4_ctMBakfOiQJvBwCPzQygc-zkDtOxXywFV8RvHf4ppTfa7wWV/pubhtml?gid=0&single=true",
       "kind": "국내 공개 믹스 가이드",
       "checkedAt": "2026-09-09",
-      "note": "공연 시트에 기재된 링크를 확인했습니다. 연결 자료 본문이나 영상 청취까지 확인한 것은 아닙니다."
+      "note": "ZZZ 가이드 모음의 해당 곡 탭에서 확인한 구절입니다."
     },
     {
       "id": "encore-tbh-guide",
@@ -650,7 +650,7 @@
       "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSE1UlgazIkuFE0iibmZLvQuzS8jtHT6sGurSRAubSqNLfE_ifB9o905BIsDrs4M1do3NyGHq_0w2Q2/pubhtml",
       "kind": "국내 공개 믹스 가이드",
       "checkedAt": "2026-09-09",
-      "note": "공연 시트에 기재된 링크를 확인했습니다. 연결 자료 본문이나 영상 청취까지 확인한 것은 아닙니다."
+      "note": "ZZZ 가이드 모음의 해당 곡 탭에서 확인한 구절입니다."
     },
     {
       "id": "encore-watashi-cupid-guide",
@@ -682,7 +682,7 @@
       "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQxcZDvS7d99ToY8_q5JiHFXBoO6tFCDV-xz4taicDPu4VkU2W14WTAkPdw6tXIytstkUPAgUGGYavy/pubhtml?gid=0&single=true",
       "kind": "국내 공개 믹스 가이드",
       "checkedAt": "2026-09-09",
-      "note": "ZZZ 공개 워크북의 IRIS 탭 콜 열을 확인했습니다. 원문 행 순서로 연결하며 시간 수치는 영상과 대조하지 않았습니다."
+      "note": "ZZZ 가이드 모음의 해당 곡 탭에서 확인한 구절입니다."
     },
     {
       "id": "majikyun-2127036121645457770",
@@ -717,6 +717,86 @@
       "updatedAt": "2026-10-31",
       "checkedAt": "2026-12-20",
       "note": "리콜 작성 · 공개 표에서 구간과 콜을 확인했습니다. 연습 버튼은 사전의 대응 항목입니다."
+    },
+    {
+      "id": "jp-call-tokimeki-cherry",
+      "url": "https://note.com/ideal_coot5418/n/n7af02bcb2d51",
+      "label": "토키메키 체리 · chuLa 콜 · たく",
+      "kind": "일본 곡별 콜 가이드",
+      "checkedAt": "2026-12-20",
+      "note": "일본 공연 참고용. 국내 커버팀의 채택 여부는 미확인입니다."
+    },
+    {
+      "id": "jp-call-shijo-saikyo-weapon",
+      "url": "https://note.com/ideal_coot5418/n/n7af02bcb2d51",
+      "label": "사상최강 웨폰 · chuLa 콜 · たく",
+      "kind": "일본 곡별 콜 가이드",
+      "checkedAt": "2026-12-20",
+      "note": "일본 공연 참고용. 국내 커버팀의 채택 여부는 미확인입니다."
+    },
+    {
+      "id": "jp-call-new-kawaii",
+      "url": "https://note.com/renai_fruits/n/nb2bc3694e4b7",
+      "label": "NEW KAWAII · れんあい",
+      "kind": "일본 곡별 콜 가이드",
+      "checkedAt": "2026-12-20",
+      "note": "일본 공연 참고용. 국내 커버팀의 채택 여부는 미확인입니다."
+    },
+    {
+      "id": "jp-call-kahen-song",
+      "url": "https://note.com/fave_idol_life/n/nb7b954f776aa",
+      "label": "가변 3연 MIX를 외우는 노래 · おぞん",
+      "kind": "일본 곡별 콜 가이드",
+      "checkedAt": "2026-12-20",
+      "note": "일본 공연 참고용. 국내 커버팀의 채택 여부는 미확인입니다."
+    },
+    {
+      "id": "jp-call-kawaii-dake",
+      "url": "https://oshikatsu.co.jp/cutie-street/call/kawaii-dake-ja-dame-desuka/",
+      "label": "귀엽기만 하면 안 되나요? · 推し活",
+      "kind": "일본 곡별 콜 가이드",
+      "checkedAt": "2026-12-20",
+      "note": "일본 공연 참고용. 국내 커버팀의 채택 여부는 미확인입니다."
+    },
+    {
+      "id": "jp-call-oidemase",
+      "url": "https://popidolblog.com/songs/1128",
+      "label": "OIDEMASE!! ～極楽～ · アイドル情報まとめ",
+      "kind": "일본 곡별 콜 가이드",
+      "checkedAt": "2026-12-20",
+      "note": "일본 공연 참고용. 국내 커버팀의 채택 여부는 미확인입니다."
+    },
+    {
+      "id": "jp-call-uryaoi",
+      "url": "https://note.com/happy_panda605/n/n340765a45213",
+      "label": "우랴오이 · ピムスコール真剣部",
+      "kind": "일본 곡별 콜 가이드",
+      "checkedAt": "2026-12-20",
+      "note": "일본 공연 참고용. 국내 커버팀의 채택 여부는 미확인입니다."
+    },
+    {
+      "id": "jp-call-snow-halation",
+      "url": "https://lovelivecall.hatenablog.com/entry/snow_halation",
+      "label": "Snow halation · μ’s 콜표",
+      "kind": "일본 곡별 콜 가이드",
+      "checkedAt": "2026-12-20",
+      "note": "일본 공연 참고용. 국내 커버팀의 채택 여부는 미확인입니다."
+    },
+    {
+      "id": "jp-call-calendar-girl",
+      "url": "https://w.atwiki.jp/aikatsucall/pages/22.html",
+      "label": "캘린더 걸 · 아이카츠 콜 위키",
+      "kind": "일본 곡별 콜 가이드",
+      "checkedAt": "2026-12-20",
+      "note": "일본 공연 참고용. 국내 커버팀의 채택 여부는 미확인입니다."
+    },
+    {
+      "id": "jp-call-aikatsu-idol",
+      "url": "https://w.atwiki.jp/aikatsucall/pages/19.html",
+      "label": "아이돌 활동! · 아이카츠 콜 위키",
+      "kind": "일본 곡별 콜 가이드",
+      "checkedAt": "2026-12-20",
+      "note": "일본 공연 참고용. 국내 커버팀의 채택 여부는 미확인입니다."
     }
   ],
   "accounts": [
@@ -1666,6 +1746,114 @@
       "aliases": [
         "わたし勝手なキューピッド",
         "와타시 캇테나 큐피드"
+      ],
+      "bars": null,
+      "transcription": true
+    },
+    {
+      "id": "call-calendar-girl",
+      "name": "캘린더 걸 · 전주·첫 간주·아웃트로 끝",
+      "text": "후ー!",
+      "category": "supplement",
+      "section": "일본 자료 보강",
+      "sourceNumber": 29,
+      "sourceRow": null,
+      "sourceUrl": "https://w.atwiki.jp/aikatsucall/pages/22.html",
+      "sourceRef": "jp-call-calendar-girl",
+      "origin": "아이카츠 콜 위키",
+      "note": "각 구간 끝에 한 번씩. 원곡 콜 참고",
+      "referenceLabel": "아이카츠 콜 위키",
+      "resources": [
+        {
+          "label": "아이카츠 콜 위키",
+          "url": "https://w.atwiki.jp/aikatsucall/pages/22.html"
+        }
+      ],
+      "ingredients": [],
+      "example": "",
+      "aliases": [
+        "カレンダーガール"
+      ],
+      "bars": null,
+      "transcription": true
+    },
+    {
+      "id": "call-aikatsu-idol",
+      "name": "아이돌 활동! · 첫 간주",
+      "text": "하이! 하이!",
+      "category": "supplement",
+      "section": "일본 자료 보강",
+      "sourceNumber": 30,
+      "sourceRow": null,
+      "sourceUrl": "https://w.atwiki.jp/aikatsucall/pages/19.html",
+      "sourceRef": "jp-call-aikatsu-idol",
+      "origin": "아이카츠 콜 위키",
+      "note": "원투 박자에 반복 · 원곡 기준",
+      "referenceLabel": "아이카츠 콜 위키",
+      "resources": [
+        {
+          "label": "아이카츠 콜 위키",
+          "url": "https://w.atwiki.jp/aikatsucall/pages/19.html"
+        }
+      ],
+      "ingredients": [],
+      "example": "",
+      "aliases": [
+        "アイドル活動！"
+      ],
+      "bars": null,
+      "transcription": true
+    },
+    {
+      "id": "call-iris",
+      "name": "IRIS · 가이드 5행",
+      "text": "우랴오이! X16",
+      "category": "domestic-guides",
+      "section": "국내 곡별 가이드",
+      "sourceNumber": 31,
+      "sourceRow": null,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQxcZDvS7d99ToY8_q5JiHFXBoO6tFCDV-xz4taicDPu4VkU2W14WTAkPdw6tXIytstkUPAgUGGYavy/pubhtml?gid=0&single=true",
+      "sourceRef": "encore-iris-guide",
+      "origin": "ZZZ 가이드",
+      "note": "발동 없이 16회 반복 연습",
+      "referenceLabel": "ZZZ 가이드",
+      "resources": [
+        {
+          "label": "ZZZ 가이드",
+          "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQxcZDvS7d99ToY8_q5JiHFXBoO6tFCDV-xz4taicDPu4VkU2W14WTAkPdw6tXIytstkUPAgUGGYavy/pubhtml?gid=0&single=true"
+        }
+      ],
+      "ingredients": [],
+      "example": "",
+      "aliases": [
+        "IRIS"
+      ],
+      "bars": null,
+      "transcription": true
+    },
+    {
+      "id": "call-plastic-2-mercy",
+      "name": "Plastic 2 Mercy · 전용 콜 1",
+      "text": "후후! 후후! 후우 후우!\n오오키나 코에데 오이! 오이! 오이! 오이!",
+      "category": "domestic-guides",
+      "section": "국내 곡별 가이드",
+      "sourceNumber": 32,
+      "sourceRow": null,
+      "sourceUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSP0XhUHFkZJ5U4E3WXOeZOFlJghh4_ctMBakfOiQJvBwCPzQygc-zkDtOxXywFV8RvHf4ppTfa7wWV/pubhtml?gid=0&single=true",
+      "sourceRef": "encore-plastic-2-mercy-guide",
+      "origin": "ZZZ 가이드",
+      "note": "가이드 5행",
+      "referenceLabel": "ZZZ 가이드",
+      "resources": [
+        {
+          "label": "ZZZ 가이드",
+          "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSP0XhUHFkZJ5U4E3WXOeZOFlJghh4_ctMBakfOiQJvBwCPzQygc-zkDtOxXywFV8RvHf4ppTfa7wWV/pubhtml?gid=0&single=true"
+        }
+      ],
+      "ingredients": [],
+      "example": "",
+      "aliases": [
+        "Plastic 2 Mercy"
       ],
       "bars": null,
       "transcription": true
@@ -3094,9 +3282,54 @@
           "official": true
         }
       ],
-      "placements": [],
-      "guideSourceIds": [],
-      "note": "6월 21일 해온 직캠과 공식 계정의 9월 5일 세트리스트 검색 발췌를 연결했습니다. 믹스 구간은 미확인입니다.",
+      "placements": [
+        {
+          "section": "도입 대사",
+          "mixIds": [
+            "intermediate-10"
+          ],
+          "note": "",
+          "sourceIds": [
+            "jp-call-kawaii-dake"
+          ]
+        },
+        {
+          "section": "전주",
+          "mixIds": [
+            "beginner-7",
+            "beginner-8"
+          ],
+          "note": "",
+          "sourceIds": [
+            "jp-call-kawaii-dake"
+          ]
+        },
+        {
+          "section": "1절과 2절 사이",
+          "mixIds": [
+            "beginner-7",
+            "beginner-9"
+          ],
+          "note": "",
+          "sourceIds": [
+            "jp-call-kawaii-dake"
+          ]
+        },
+        {
+          "section": "C멜로 직전",
+          "mixIds": [
+            "beginner-13"
+          ],
+          "note": "",
+          "sourceIds": [
+            "jp-call-kawaii-dake"
+          ]
+        }
+      ],
+      "guideSourceIds": [
+        "jp-call-kawaii-dake"
+      ],
+      "note": "일본 가이드 기준 · 국내 편성 미확인",
       "referenceSourceIds": [
         "cutie-kawaii-official"
       ]
@@ -3390,10 +3623,43 @@
           "kind": "공개 정리 시트에 기재된 선곡"
         }
       ],
-      "placements": [],
-      "guideSourceIds": [],
+      "placements": [
+        {
+          "section": "전주",
+          "mixIds": [
+            "beginner-8"
+          ],
+          "note": "8마디",
+          "sourceIds": [
+            "jp-call-new-kawaii"
+          ]
+        },
+        {
+          "section": "2절 전 간주",
+          "mixIds": [
+            "beginner-9"
+          ],
+          "note": "8마디",
+          "sourceIds": [
+            "jp-call-new-kawaii"
+          ]
+        },
+        {
+          "section": "아웃트로",
+          "mixIds": [
+            "dedicated-24"
+          ],
+          "note": "이름을 넣는 도입 뒤에 시작",
+          "sourceIds": [
+            "jp-call-new-kawaii"
+          ]
+        }
+      ],
+      "guideSourceIds": [
+        "jp-call-new-kawaii"
+      ],
       "referenceSourceIds": [],
-      "note": "미에르 정규셋리 시트에 기재된 곡입니다. 시트의 작성일·공식 여부는 미확인입니다. 원본 행에 믹스 링크가 없어 콜 구간은 아직 연결하지 않았습니다."
+      "note": "일본 가이드 기준 · 국내 편성 미확인"
     },
     {
       "id": "oshi-no-mahou",
@@ -4538,9 +4804,23 @@
         "うりゃおい"
       ],
       "coverEvidence": [],
-      "placements": [],
-      "guideSourceIds": [],
-      "note": " 2025-12-13 앙코루 시테 -!의 UNIT 구간에 기재되었습니다. 이 구간의 출연팀은 원문에 명시되지 않아 절대전력Z 커버로 집계하지 않습니다.",
+      "placements": [
+        {
+          "section": "후반 멤버 이름 콜 직전",
+          "mixIds": [
+            "beginner-8",
+            "beginner-9"
+          ],
+          "note": "일본어는 캇센까지",
+          "sourceIds": [
+            "jp-call-uryaoi"
+          ]
+        }
+      ],
+      "guideSourceIds": [
+        "jp-call-uryaoi"
+      ],
+      "note": "일본 가이드 기준 · 국내 편성 미확인",
       "eventSourceIds": [
         "zzz-encore-2025-1213"
       ],
@@ -4559,11 +4839,22 @@
         "Plastic 2 Mercy"
       ],
       "coverEvidence": [],
-      "placements": [],
+      "placements": [
+        {
+          "section": "전용 콜 1",
+          "mixIds": [
+            "call-plastic-2-mercy"
+          ],
+          "note": "가이드 5행",
+          "sourceIds": [
+            "encore-plastic-2-mercy-guide"
+          ]
+        }
+      ],
       "guideSourceIds": [
         "encore-plastic-2-mercy-guide"
       ],
-      "note": " 2025-12-13 앙코루 시테 -!의 UNIT 구간에 기재되었습니다. 이 구간의 출연팀은 원문에 명시되지 않아 절대전력Z 커버로 집계하지 않습니다.",
+      "note": "ZZZ 가이드 기준",
       "eventSourceIds": [
         "zzz-encore-2025-1213"
       ]
@@ -4579,11 +4870,22 @@
         "고민중독"
       ],
       "coverEvidence": [],
-      "placements": [],
+      "placements": [
+        {
+          "section": "가이드 5행",
+          "mixIds": [
+            "beginner-7"
+          ],
+          "note": "",
+          "sourceIds": [
+            "encore-tbh-guide"
+          ]
+        }
+      ],
       "guideSourceIds": [
         "encore-tbh-guide"
       ],
-      "note": " 2025-12-13 앙코루 시테 -!의 UNIT 구간에 기재되었습니다. 이 구간의 출연팀은 원문에 명시되지 않아 절대전력Z 커버로 집계하지 않습니다.",
+      "note": "ZZZ 가이드 기준",
       "eventSourceIds": [
         "zzz-encore-2025-1213"
       ]
@@ -4830,11 +5132,22 @@
           "kind": "2025-12-13 공연 시트 · ZZZ 구간"
         }
       ],
-      "placements": [],
+      "placements": [
+        {
+          "section": "가이드 5행",
+          "mixIds": [
+            "call-iris"
+          ],
+          "note": "발동 없이 16회 반복 연습",
+          "sourceIds": [
+            "encore-iris-guide"
+          ]
+        }
+      ],
       "guideSourceIds": [
         "encore-iris-guide"
       ],
-      "note": " 2025-12-13 앙코루 시테 -!의 ZZZ 구간에 기재되었습니다."
+      "note": "ZZZ 가이드 기준"
     },
     {
       "id": "mero-mero",
@@ -4909,9 +5222,42 @@
           "kind": "제공 목록 3번 · X 사진 미대조"
         }
       ],
-      "placements": [],
-      "guideSourceIds": [],
-      "note": "이 목록에서 확인할 수 있는 정보는 선곡까지입니다."
+      "placements": [
+        {
+          "section": "전주",
+          "mixIds": [
+            "beginner-8"
+          ],
+          "note": "8마디",
+          "sourceIds": [
+            "jp-call-tokimeki-cherry"
+          ]
+        },
+        {
+          "section": "1·2절 후렴",
+          "mixIds": [
+            "beginner-19"
+          ],
+          "note": "아이아이 선택",
+          "sourceIds": [
+            "jp-call-tokimeki-cherry"
+          ]
+        },
+        {
+          "section": "첫 후렴 뒤",
+          "mixIds": [
+            "beginner-9"
+          ],
+          "note": "8마디",
+          "sourceIds": [
+            "jp-call-tokimeki-cherry"
+          ]
+        }
+      ],
+      "guideSourceIds": [
+        "jp-call-tokimeki-cherry"
+      ],
+      "note": "일본 가이드 기준 · 국내 편성 미확인"
     },
     {
       "id": "shijo-saikyo-weapon",
@@ -4933,9 +5279,54 @@
           "kind": "제공 목록 4번 · X 사진 미대조"
         }
       ],
-      "placements": [],
-      "guideSourceIds": [],
-      "note": "이 목록에서 확인할 수 있는 정보는 선곡까지입니다."
+      "placements": [
+        {
+          "section": "1절 A",
+          "mixIds": [
+            "beginner-8"
+          ],
+          "note": "",
+          "sourceIds": [
+            "jp-call-shijo-saikyo-weapon"
+          ]
+        },
+        {
+          "section": "1절 B",
+          "mixIds": [
+            "beginner-22",
+            "beginner-8"
+          ],
+          "note": "",
+          "sourceIds": [
+            "jp-call-shijo-saikyo-weapon"
+          ]
+        },
+        {
+          "section": "2절 A",
+          "mixIds": [
+            "intermediate-23"
+          ],
+          "note": "",
+          "sourceIds": [
+            "jp-call-shijo-saikyo-weapon"
+          ]
+        },
+        {
+          "section": "2절 후렴 전",
+          "mixIds": [
+            "beginner-22",
+            "intermediate-23"
+          ],
+          "note": "",
+          "sourceIds": [
+            "jp-call-shijo-saikyo-weapon"
+          ]
+        }
+      ],
+      "guideSourceIds": [
+        "jp-call-shijo-saikyo-weapon"
+      ],
+      "note": "일본 가이드 기준 · 국내 편성 미확인"
     },
     {
       "id": "na-jiemei",
@@ -5003,9 +5394,22 @@
           "kind": "제공 목록 7번 · X 사진 미대조"
         }
       ],
-      "placements": [],
-      "guideSourceIds": [],
-      "note": "이 목록에서 확인할 수 있는 정보는 선곡까지입니다."
+      "placements": [
+        {
+          "section": "첫 간주",
+          "mixIds": [
+            "call-aikatsu-idol"
+          ],
+          "note": "원투 박자에 반복 · 원곡 기준",
+          "sourceIds": [
+            "jp-call-aikatsu-idol"
+          ]
+        }
+      ],
+      "guideSourceIds": [
+        "jp-call-aikatsu-idol"
+      ],
+      "note": "일본 가이드 기준 · 국내 편성 미확인"
     },
     {
       "id": "calendar-girl",
@@ -5027,9 +5431,22 @@
           "kind": "제공 목록 8번 · X 사진 미대조"
         }
       ],
-      "placements": [],
-      "guideSourceIds": [],
-      "note": "이 목록에서 확인할 수 있는 정보는 선곡까지입니다."
+      "placements": [
+        {
+          "section": "전주·첫 간주·아웃트로 끝",
+          "mixIds": [
+            "call-calendar-girl"
+          ],
+          "note": "각 구간 끝에 한 번씩. 원곡 콜 참고",
+          "sourceIds": [
+            "jp-call-calendar-girl"
+          ]
+        }
+      ],
+      "guideSourceIds": [
+        "jp-call-calendar-girl"
+      ],
+      "note": "일본 가이드 기준 · 국내 편성 미확인"
     },
     {
       "id": "oidemase",
@@ -5051,9 +5468,52 @@
           "kind": "제공 목록 9번 · X 사진 미대조"
         }
       ],
-      "placements": [],
-      "guideSourceIds": [],
-      "note": "이 목록에서 확인할 수 있는 정보는 선곡까지입니다."
+      "placements": [
+        {
+          "section": "전주",
+          "mixIds": [
+            "beginner-11"
+          ],
+          "note": "",
+          "sourceIds": [
+            "jp-call-oidemase"
+          ]
+        },
+        {
+          "section": "1절 A",
+          "mixIds": [
+            "intermediate-13"
+          ],
+          "note": "라토라타 형태 · 기본형 참고",
+          "sourceIds": [
+            "jp-call-oidemase"
+          ]
+        },
+        {
+          "section": "2절 A",
+          "mixIds": [
+            "intermediate-16"
+          ],
+          "note": "",
+          "sourceIds": [
+            "jp-call-oidemase"
+          ]
+        },
+        {
+          "section": "오치사비",
+          "mixIds": [
+            "beginner-8"
+          ],
+          "note": "",
+          "sourceIds": [
+            "jp-call-oidemase"
+          ]
+        }
+      ],
+      "guideSourceIds": [
+        "jp-call-oidemase"
+      ],
+      "note": "일본 가이드 기준 · 국내 편성 미확인"
     },
     {
       "id": "happy-honeyspice",
@@ -5100,9 +5560,33 @@
           "kind": "제공 목록 12번 · X 사진 미대조"
         }
       ],
-      "placements": [],
-      "guideSourceIds": [],
-      "note": "이 목록에서 확인할 수 있는 정보는 선곡까지입니다."
+      "placements": [
+        {
+          "section": "하이세노 뒤",
+          "mixIds": [
+            "intermediate-12"
+          ],
+          "note": "함께 외치는 가변 3연",
+          "sourceIds": [
+            "jp-call-kahen-song"
+          ]
+        },
+        {
+          "section": "후반부",
+          "mixIds": [
+            "beginner-12",
+            "intermediate-12"
+          ],
+          "note": "혼돈 뒤 하이세노로 다시 진입",
+          "sourceIds": [
+            "jp-call-kahen-song"
+          ]
+        }
+      ],
+      "guideSourceIds": [
+        "jp-call-kahen-song"
+      ],
+      "note": "일본 가이드 기준 · 국내 편성 미확인"
     },
     {
       "id": "magical-girl",
@@ -5196,9 +5680,22 @@
           "kind": "12월 19일 셋리 · 제공 정보, X 미대조"
         }
       ],
-      "placements": [],
-      "guideSourceIds": [],
-      "note": "12월 19일에 알려진 선곡 1건입니다. 콜·믹스 구간은 미확인입니다."
+      "placements": [
+        {
+          "section": "B멜로",
+          "mixIds": [
+            "beginner-22"
+          ],
+          "note": "일부 관객의 오잉구 예시 · 발동 구호는 미확인",
+          "sourceIds": [
+            "jp-call-snow-halation"
+          ]
+        }
+      ],
+      "guideSourceIds": [
+        "jp-call-snow-halation"
+      ],
+      "note": "일본 가이드 기준 · 국내 편성 미확인"
     }
   ],
   "methodology": "국내 커버 증거와 믹스 사용 예시를 각각 확인해 연결했습니다. 팀 수는 수집한 자료에 기재된 서로 다른 팀 수이며 전체 공연 빈도나 인기 순위가 아닙니다. 공개 X는 검색으로 확인된 제목·안내와 원문 링크를 통합했으며 미열람 이미지·비공개 본문은 전사하지 않았습니다.",

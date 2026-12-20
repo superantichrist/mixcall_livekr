@@ -54,7 +54,7 @@ function readURL() {
   filters.savedOnly = params.get('v') === 'saved';
   filters.sort = params.get('sort') === 'name' ? 'name' : 'source';
   view=['songs','groups','sources'].includes(params.get('tab'))?params.get('tab'):'mixes';
-  songScope=['covers','credited','official','multi','guide','japan','all'].includes(params.get('scope'))?params.get('scope'):'repertoire';
+  songScope=['practice','covers','credited','official','multi','guide','japan','all'].includes(params.get('scope'))?params.get('scope'):'repertoire';
   groupScope=params.get('groups')==='covers'?'covers':'all';
   groupAgency=['none',...(research.groups||[]).map(g=>g.agency)].includes(params.get('agency'))?params.get('agency'):'all';
   if(!groupAgency)groupAgency='all';
