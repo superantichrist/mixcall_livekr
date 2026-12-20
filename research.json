@@ -691,6 +691,32 @@
       "kind": "제공된 세트리스트",
       "checkedAt": "2026-12-20",
       "note": "제공된 곡 목록 순서입니다. X 원본 이미지와 공연일은 직접 확인하지 못했습니다."
+    },
+    {
+      "id": "majikyun-snow",
+      "label": "마지큥 · 12월 19일 셋리 X 원문",
+      "url": "https://x.com/MAJIKYUN_OFCL/status/2133589544213897633",
+      "kind": "제공된 세트리스트",
+      "checkedAt": "2026-12-20",
+      "note": "제공된 한 곡만 기록. X 본문 미대조."
+    },
+    {
+      "id": "recall-mero-mero",
+      "label": "메로메로 · 리콜의 콜/믹스 표",
+      "url": "https://mix-call-editor.vercel.app/sheet/cmtw8gjt0000332jn8wt37b21",
+      "kind": "국내 공개 믹스 가이드",
+      "updatedAt": "2026-10-19",
+      "checkedAt": "2026-12-20",
+      "note": "리콜 작성 · 공개 표에서 구간과 콜을 확인했습니다. 연습 버튼은 사전의 대응 항목입니다."
+    },
+    {
+      "id": "recall-magical-girl",
+      "label": "매지컬☆마법소녀 · 리콜의 콜/믹스 표",
+      "url": "https://mix-call-editor.vercel.app/sheet/cmtw86wk70003rhdj2z2sc7e3",
+      "kind": "국내 공개 믹스 가이드",
+      "updatedAt": "2026-10-31",
+      "checkedAt": "2026-12-20",
+      "note": "리콜 작성 · 공개 표에서 구간과 콜을 확인했습니다. 연습 버튼은 사전의 대응 항목입니다."
     }
   ],
   "accounts": [
@@ -1866,7 +1892,9 @@
       "aliases": [
         "사이클론라이프",
         "사이쿠론",
-        "サイクロンライフ！"
+        "サイクロンライフ！",
+        "백일 셋리",
+        "100일"
       ],
       "coverEvidence": [
         {
@@ -2963,7 +2991,9 @@
       "artist": "iLiFE!",
       "aliases": [
         "키미센",
-        "너가센터"
+        "너가센터",
+        "백일 셋리",
+        "100일"
       ],
       "coverEvidence": [
         {
@@ -4812,13 +4842,44 @@
       "titleJa": "メロメロ",
       "artist": "마지큥",
       "aliases": [
-        "메로메로"
+        "메로메로",
+        "백일 셋리",
+        "100일"
       ],
       "coverEvidence": [],
-      "placements": [],
-      "guideSourceIds": [],
-      "note": "이 목록에서 확인할 수 있는 정보는 선곡까지입니다.",
-      "creditLabel": "마지큥 명의곡",
+      "placements": [
+        {
+          "section": "사비",
+          "mixIds": [],
+          "note": "하이하이세노 이후 오이 응답.",
+          "sourceIds": [
+            "recall-mero-mero"
+          ]
+        },
+        {
+          "section": "첫 간주",
+          "mixIds": [],
+          "note": "토라를 길게 끌고 토라히로 진입해 토비·죠쿄까지 이어집니다.",
+          "sourceIds": [
+            "recall-mero-mero"
+          ]
+        },
+        {
+          "section": "두 번째 간주",
+          "mixIds": [
+            "intermediate-16"
+          ],
+          "note": "빵 믹스",
+          "sourceIds": [
+            "recall-mero-mero"
+          ]
+        }
+      ],
+      "guideSourceIds": [
+        "recall-mero-mero"
+      ],
+      "note": "리콜의 마지큥 콜표 기준입니다. 일부 구간은 원문 표에서 연습하세요.",
+      "creditLabel": "마지큥 오리지널",
       "stageEvidence": [
         {
           "team": "마지큥",
@@ -4835,7 +4896,9 @@
       "titleJa": "トキメキCherry",
       "artist": "chuLa",
       "aliases": [
-        "토키메키 체리"
+        "토키메키 체리",
+        "백일 셋리",
+        "100일"
       ],
       "coverEvidence": [
         {
@@ -4857,7 +4920,9 @@
       "artist": "chuLa",
       "aliases": [
         "사상최강 웨폰",
-        "시죠 사이쿄 우에폰"
+        "시죠 사이쿄 우에폰",
+        "백일 셋리",
+        "100일"
       ],
       "coverEvidence": [
         {
@@ -4878,7 +4943,9 @@
       "titleJa": "な？",
       "artist": "JIEMEI",
       "aliases": [
-        "나?"
+        "나?",
+        "백일 셋리",
+        "100일"
       ],
       "coverEvidence": [
         {
@@ -4899,7 +4966,9 @@
       "titleJa": "La La",
       "artist": "Ringwanderung",
       "aliases": [
-        "라라"
+        "라라",
+        "백일 셋리",
+        "100일"
       ],
       "coverEvidence": [
         {
@@ -4921,7 +4990,9 @@
       "artist": "アイカツ！アンコール",
       "aliases": [
         "아이돌 활동!",
-        "아이카츠 앙코르"
+        "아이카츠 앙코르",
+        "백일 셋리",
+        "100일"
       ],
       "coverEvidence": [
         {
@@ -4943,7 +5014,9 @@
       "artist": "アイカツ！アンコール",
       "aliases": [
         "캘린더 걸",
-        "아이카츠 앙코르"
+        "아이카츠 앙코르",
+        "백일 셋리",
+        "100일"
       ],
       "coverEvidence": [
         {
@@ -4965,7 +5038,9 @@
       "artist": "FES☆TIVE",
       "aliases": [
         "오이데마세!! 극락",
-        "고쿠라쿠"
+        "고쿠라쿠",
+        "백일 셋리",
+        "100일"
       ],
       "coverEvidence": [
         {
@@ -4986,7 +5061,9 @@
       "titleJa": "Happy",
       "artist": "HoneySpiceRe.",
       "aliases": [
-        "해피"
+        "해피",
+        "백일 셋리",
+        "100일"
       ],
       "coverEvidence": [
         {
@@ -5010,7 +5087,9 @@
         "가변 3연 MIX를 외우는 노래",
         "가변삼연 믹스",
         "가변3연믹스",
-        "카헨 산렌"
+        "카헨 산렌",
+        "백일 셋리",
+        "100일"
       ],
       "coverEvidence": [
         {
@@ -5031,13 +5110,57 @@
       "titleJa": "매지컬☆마법소녀",
       "artist": "마지큥",
       "aliases": [
-        "매지컬 마법소녀"
+        "매지컬 마법소녀",
+        "백일 셋리",
+        "100일"
       ],
       "coverEvidence": [],
-      "placements": [],
-      "guideSourceIds": [],
-      "note": "이 목록에서 확인할 수 있는 정보는 선곡까지입니다.",
-      "creditLabel": "마지큥 명의곡",
+      "placements": [
+        {
+          "section": "전주",
+          "mixIds": [
+            "beginner-7",
+            "beginner-8"
+          ],
+          "note": "기본 발동 후 스탠다드. 표에는 자 이쿠죠·자자로 표기됩니다.",
+          "sourceIds": [
+            "recall-magical-girl"
+          ]
+        },
+        {
+          "section": "첫 간주 · 택 1",
+          "mixIds": [
+            "intermediate-14"
+          ],
+          "note": "쟈파 3배 가변 또는 아이누어 일본어 가변 중 하나를 선택합니다. 버튼은 후자입니다.",
+          "sourceIds": [
+            "recall-magical-girl"
+          ]
+        },
+        {
+          "section": "오치사비 뒤 간주 · 택 1",
+          "mixIds": [],
+          "note": "치스파 가변 풀 또는 치키파 3연. 세부 변형은 원문 표를 참고하세요.",
+          "sourceIds": [
+            "recall-magical-girl"
+          ]
+        },
+        {
+          "section": "아웃트로",
+          "mixIds": [
+            "beginner-13"
+          ],
+          "note": "가치코이 코죠 · 이름을 넣어 연습하세요.",
+          "sourceIds": [
+            "recall-magical-girl"
+          ]
+        }
+      ],
+      "guideSourceIds": [
+        "recall-magical-girl"
+      ],
+      "note": "리콜의 마지큥 콜표 기준입니다. 일부 구간은 원문 표에서 연습하세요.",
+      "creditLabel": "마지큥 오리지널",
       "stageEvidence": [
         {
           "team": "마지큥",
@@ -5047,6 +5170,35 @@
           "kind": "제공 목록 13번 · X 사진 미대조"
         }
       ]
+    },
+    {
+      "id": "snow-halation",
+      "title": "Snow halation",
+      "titleJa": "Snow halation",
+      "artist": "μ’s",
+      "aliases": [
+        "스노우 할레이션",
+        "스노 할레이션",
+        "뮤즈",
+        "뮤즈 스노하레",
+        "スノハレ",
+        "スノーハレーション",
+        "Muse",
+        "12월 19일",
+        "2026-12-19"
+      ],
+      "coverEvidence": [
+        {
+          "team": "마지큥",
+          "sourceIds": [
+            "majikyun-snow"
+          ],
+          "kind": "12월 19일 셋리 · 제공 정보, X 미대조"
+        }
+      ],
+      "placements": [],
+      "guideSourceIds": [],
+      "note": "12월 19일에 알려진 선곡 1건입니다. 콜·믹스 구간은 미확인입니다."
     }
   ],
   "methodology": "국내 커버 증거와 믹스 사용 예시를 각각 확인해 연결했습니다. 팀 수는 수집한 자료에 기재된 서로 다른 팀 수이며 전체 공연 빈도나 인기 순위가 아닙니다. 공개 X는 검색으로 확인된 제목·안내와 원문 링크를 통합했으며 미열람 이미지·비공개 본문은 전사하지 않았습니다.",
@@ -5738,7 +5890,7 @@
     {
       "id": "majikyun-2127036121645457770",
       "sourceId": "majikyun-2127036121645457770",
-      "title": "마지큥 세트리스트",
+      "title": "마지큥 백일 세트리스트",
       "eventDate": null,
       "entries": [
         {
@@ -5746,7 +5898,7 @@
           "section": "마지큥",
           "songId": "mero-mero",
           "listedTitle": "メロメロ",
-          "listedArtist": "마지콩"
+          "listedArtist": "마지큥"
         },
         {
           "number": 2,
@@ -5830,7 +5982,7 @@
           "section": "마지큥",
           "songId": "magical-girl",
           "listedTitle": "매지컬☆마법소녀",
-          "listedArtist": "마지콩"
+          "listedArtist": "마지큥"
         }
       ],
       "note": "제공된 곡 목록 순서입니다. X 원본 이미지와 공연일은 직접 확인하지 못했습니다."

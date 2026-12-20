@@ -57,10 +57,10 @@
     </section>
     <section id="songs-view" class="research-view" aria-label="곡으로 찾기" hidden>
       <div class="section-heading"><h2>이 곡에서 뭘 외치지?</h2><p>곡이나 국내 팀을 검색하고, 필요한 믹스를 눌러 연습하세요.</p></div>
-      <div class="kind-filters" role="group" aria-label="곡 범위"><button data-song-scope="repertoire" aria-pressed="true">국내 선곡</button><button data-song-scope="official" aria-pressed="false">공식 세트리스트</button><button data-song-scope="covers" aria-pressed="false">커버곡</button><button data-song-scope="credited" aria-pressed="false">팀 명의곡</button><button data-song-scope="multi" aria-pressed="false">여러 팀 커버</button><button data-song-scope="guide" aria-pressed="false">X 콜 가이드</button><button data-song-scope="japan" aria-pressed="false">일본 사용 예시</button><button data-song-scope="all" aria-pressed="false">전체 곡</button></div>
+      <div class="kind-filters" role="group" aria-label="곡 범위"><button data-song-scope="repertoire" aria-pressed="true">국내 선곡</button><button data-song-scope="official" aria-pressed="false">공식 세트리스트</button><button data-song-scope="covers" aria-pressed="false">커버곡</button><button data-song-scope="credited" aria-pressed="false">팀 명의곡</button><button data-song-scope="multi" aria-pressed="false">여러 팀 커버</button><button data-song-scope="guide" aria-pressed="false">콜 가이드</button><button data-song-scope="japan" aria-pressed="false">일본 사용 예시</button><button data-song-scope="all" aria-pressed="false">전체 곡</button></div>
       <p class="small-note song-method">팀 수는 수집한 자료에서 확인한 수입니다. 공연 횟수나 인기 순위가 아닙니다. 일본 가이드의 구간·콜은 국내 공연과 다를 수 있습니다.</p>
       <p id="song-count" class="research-count" role="status" aria-live="polite"></p><div id="song-results" class="song-results"></div>
-      <div id="song-empty" class="empty" hidden><h3>이 범위에서 찾은 곡이 없습니다.</h3><p>‘전체 곡’을 선택하거나 검색어를 짧게 바꿔보세요.</p></div>
+      <div id="song-empty" class="empty" role="status" hidden><h3></h3><p></p><button type="button" class="primary" data-song-scope="all" hidden></button></div>
     </section>
     <section id="groups-view" class="research-view" aria-label="국내 아이돌 그룹" hidden>
       <div class="section-heading"><h2>멤버 이름에서, 연습할 곡까지</h2><p>팀·멤버·소속·커버곡으로 찾고, 팀 카드를 열어 연결된 자료를 확인하세요.</p></div>

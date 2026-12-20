@@ -106,12 +106,22 @@ export class ResearchBrowser{
     const songs=searchSongs(this.research.songs,query,scope,this.research.groups||[]);
     const openIds=[...document.querySelectorAll('#song-results details[open]')].map(el=>el.dataset.songId);
     document.querySelector('#song-count').textContent=`${songs.length}곡 · 수집 자료의 국내 팀 수 순`;
-    document.querySelector('#song-empty').hidden=!!songs.length;
+    const empty=document.querySelector('#song-empty');
+    empty.hidden=!!songs.length;
+    if(!songs.length){
+      const label=document.querySelector('.kind-filters [data-song-scope="'+scope+'"]').textContent;
+      const total=scope==='all'?0:searchSongs(this.research.songs,query,'all',this.research.groups||[]).length;
+      empty.querySelector('h3').textContent='‘'+label+'’에서 찾은 곡이 없습니다.';
+      empty.querySelector('p').textContent=total?'다른 범위에 일치하는 곡이 있습니다.':'전체 곡에도 일치하는 결과가 없습니다. 검색어를 줄여 보세요.';
+      const button=empty.querySelector('button');
+      button.hidden=!total;
+      button.textContent='전체 곡에서 '+total+'건 보기';
+    }
     document.querySelector('#song-results').innerHTML=songs.map(s=>{
       const teams=repertoireTeams(s),evidence=songEvidence(s);
       const placements=s.placements.map(p=>`<li><h3>${escape(p.section)}</h3><div class="related-list">${p.mixIds.map(id=>this.mixButton(id)).join('<span class="chain-arrow" aria-hidden="true">→</span>')}</div>${p.note?`<p class="small-note">${escape(p.note)}</p>`:''}<p class="evidence-links">${p.sourceIds.length?p.sourceIds.map(id=>this.sourceLink(id)).join(' · '):p.mixIds.map(id=>`<a href="${safe(this.record(id).sourceUrl)}" target="_blank" rel="noopener noreferrer">시트의 곡 전용·콤보 원문 ↗</a>`).join(' · ')}</p></li>`).join('');
       return `<details class="song-card" id="song-${escape(s.id)}" data-song-id="${escape(s.id)}" ${openIds.includes(s.id)?'open':''}>
-        <summary><span class="song-card-heading"><span class="tags"><span class="tag ${teams.length?'accent':''}">${escape(s.creditLabel||(teams.length?`국내 ${teams.length}팀 자료`:s.eventSourceIds?.length?'국내 공연 UNIT 자료':'일본 사용 예시'))}</span>${isOfficialSong(s)?'<span class="tag official-tag">공식 선곡</span>':''}<span class="tag">${placements?'연습 연결':s.guideSourceIds.length?'원문 가이드 링크':'선곡 자료 연결'}</span></span><strong>${escape(s.title)}</strong><span class="song-subtitle">${escape(s.artist)}${s.titleJa!==s.title?' · '+escape(s.titleJa):''}</span><span class="song-teams">${escape(teams.join(' · ')||(s.eventSourceIds?.length?'공연 UNIT · 출연팀 미상':'국내 선곡 근거 미확보'))}</span></span><span class="song-expand" aria-hidden="true">＋</span></summary>
+        <summary><span class="song-card-heading"><span class="tags"><span class="tag ${teams.length?'accent':''}">${escape(s.creditLabel||(teams.length?`국내 ${teams.length}팀 자료`:s.eventSourceIds?.length?'국내 공연 UNIT 자료':'일본 사용 예시'))}</span>${isOfficialSong(s)?'<span class="tag official-tag">공식 선곡</span>':''}<span class="tag">${s.placements.some(p=>p.mixIds.length)?'연습 연결':s.guideSourceIds.length?'원문 가이드 링크':'선곡 자료 연결'}</span></span><strong>${escape(s.title)}</strong><span class="song-subtitle">${escape(s.artist)}${s.titleJa!==s.title?' · '+escape(s.titleJa):''}</span><span class="song-teams">${escape(teams.join(' · ')||(s.eventSourceIds?.length?'공연 UNIT · 출연팀 미상':'국내 선곡 근거 미확보'))}</span></span><span class="song-expand" aria-hidden="true">＋</span></summary>
         <div class="song-body">${s.note?`<p class="small-note">${escape(s.note)}</p>`:''}
         ${placements?`<ol class="song-timeline">${placements}</ol>`:`<p class="guide-note">${s.guideSourceIds.length?'믹스와 구간은 아래 원문 가이드에서 확인하세요.':'선곡 자료를 먼저 연결했습니다. 믹스 구간은 확인되는 대로 보강합니다.'}</p>`}
         ${s.guideSourceIds.length?`<div class="song-guides"><h3>곡별 가이드 열기</h3>${s.guideSourceIds.map(id=>{const src=this.research.sources.find(x=>x.id===id);return `<p>${this.sourceLink(id)}</p><p class="small-note">${escape(src.note||'공개 검색에서 가이드 안내를 확인한 링크입니다.')} · 확인 ${escape(src.checkedAt)}</p>`;}).join('')}</div>`:''}

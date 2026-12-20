@@ -144,10 +144,14 @@ test('Majikyun list reuses Japanese guides without claiming local calls',()=>{
   assert.equal(ids[1],'kimisen');
   assert.equal(ids[9],'cyclone');
   for(const name of ['마지콩','마지큥','MAJIKYUN']){
-    assert.deepEqual(new Set(searchSongs(research.songs,name,'repertoire',research.groups).map(s=>s.id)),new Set(ids));
+    assert.deepEqual(new Set(searchSongs(research.songs,name,'repertoire',research.groups).map(s=>s.id)),new Set([...ids,'snow-halation']));
   }
   const songs=research.songs.filter(s=>ids.includes(s.id));
   assert.equal(searchSongs(songs,'','credited').length,2);
   assert.equal(searchSongs(songs,'','covers').length,11);
-  assert.deepEqual(songs.filter(s=>s.placements.length).map(s=>s.id).sort(),['cyclone','kimisen']);
+  assert.deepEqual(songs.filter(s=>s.placements.length).map(s=>s.id).sort(),['cyclone','kimisen','magical-girl','mero-mero']);
+  assert.equal(searchSongs(research.songs,'君セン','repertoire').length,1);
+  assert.equal(searchSongs(research.songs,'부스터','repertoire').length,0);
+  assert.equal(searchSongs(research.songs,'부스터','all').length,1);
+  assert.equal(research.songs.find(s=>s.id==='snow-halation').placements.length,0);
 });
