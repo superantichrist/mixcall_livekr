@@ -102,9 +102,9 @@ export class ResearchBrowser{
     if(!lists.length)return '';
     return `<details class="setlist-collection"><summary>공식 세트리스트 ${lists.length}건</summary><p class="small-note">공연일과 게시일, 전체 확인과 일부 발췌를 구분했습니다.</p>${lists.map(sl=>`<article class="setlist-item"><span class="tag ${sl.complete?'accent':''}">${sl.complete?'본문 전체 확인':'검색 발췌 · 일부'}</span><h4>${escape(sl.eventDate||sl.publishedAt)} ${sl.eventDate?'공연':'게시'}</h4><p class="small-note">${escape(sl.eventLabel)}${sl.venue?' · '+escape(sl.venue):''}</p><ol>${sl.entries.map(entry=>{const song=this.research.songs.find(s=>s.id===entry.songId);return `<li><button data-song="${escape(song.id)}"><span>${escape(song.title)}</span><small>${escape(entry.listedArtist)}</small></button></li>`;}).join('')}</ol><p class="small-note">${escape(sl.note)}</p><p class="evidence-links">${this.sourceLink(sl.sourceId)}</p></article>`).join('')}</details>`;
   }
-  renderSongs(query,scope){
-    const songs=searchSongs(this.research.songs,query,scope,this.research.groups||[]);
-    const openIds=[...document.querySelectorAll('#song-results details[open]')].map(el=>el.dataset.songId);
+  renderSongs(query,scope,selected=null){
+    const songs=selected?[selected]:searchSongs(this.research.songs,query,scope,this.research.groups||[]);
+    const openIds=selected?[selected.id]:[];
     document.querySelector('#song-count').textContent=`${songs.length}곡 · 수집 자료의 국내 팀 수 순`;
     const empty=document.querySelector('#song-empty');
     empty.hidden=!!songs.length;
@@ -131,6 +131,7 @@ export class ResearchBrowser{
         ${(s.referenceSourceIds||[]).length?`<p class="evidence-links">${s.referenceSourceIds.map(id=>this.sourceLink(id)).join(' · ')}</p>`:''}
         <button class="quiet song-share" data-song-share="${escape(s.id)}">이 곡 링크 복사</button></div></details>`;
     }).join('');
+    if(selected)return;
     const archives=(this.research.eventArchives||[]).filter(a=>a.entries.some(e=>songs.some(s=>s.id===e.songId)));
     document.querySelector('#song-results').innerHTML+=archives.map(a=>`<details class="setlist-collection"><summary>${escape(a.eventDate||"")} ${escape(a.title)} · ${a.entries.length}곡 목록 순서</summary><p class="small-note">${escape(a.note)}</p><ol>${a.entries.map(e=>`<li value="${e.number}"><span class="tag">${escape(e.section==='ZZZ'?'절대전력Z':e.section==='UNIT'?'UNIT · 팀 미상':e.section)}</span> <button data-song="${escape(e.songId)}">${escape(e.listedTitle)}</button> <small>${escape(e.listedArtist)}</small></li>`).join('')}</ol><p>${this.sourceLink(a.sourceId)}</p></details>`).join('');
   }

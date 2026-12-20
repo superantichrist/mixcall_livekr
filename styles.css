@@ -46,3 +46,7 @@ dialog{color:var(--text);background:var(--surface);border:1px solid var(--line);
 #course-nav:not([hidden])~#reader-tags{display:none}
 #recent-clear{min-height:44px}
 }
+
+.single-song>.section-heading,.single-song>.kind-filters,.single-song>.song-method,.single-song>#song-count,#reader-songs[hidden]{display:none}
+#song-back{margin:0 0 .85rem;min-height:44px;scroll-margin-top:1rem}
+.single-song .song-card>summary .song-expand{display:none}
